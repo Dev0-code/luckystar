@@ -9,6 +9,7 @@ import { Canvas } from "@react-three/fiber";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
   const imgRef = useRef(null);
+  const textRef = useRef(null);
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -26,13 +27,29 @@ function Section2() {
         },
       }
     );
+    gsap.fromTo(
+      textRef.current,
+      { scale: 1.5, opacity: 0 }, // Start with larger scale and hidden
+      {
+        scale: 1, // End with normal scale
+        opacity: 1, // Fully visible
+        scrollTrigger: {
+          trigger: textRef.current,
+          start: "top 80%", // Trigger animation when element is 80% from the top
+          end: "top 30%", // End animation when element is 30% from the top
+          scrub: true, // Sync animation with scroll position
+        },
+        ease: "power3.out", // Animation easing
+        duration: 1.4, // Duration of the animation
+      }
+    );
   }, []);
   return (
     <section className="section-2">
       <div ref={imgRef} className="container section-padding">
         <div className="row">
           <div className="col-lg-5 d-flex flex-column justify-content-center">
-            <div>
+            <div ref={textRef}>
               <h3 className="fw-bold">
                 Make Your <br /> Own Jwellery
               </h3>
@@ -46,12 +63,17 @@ function Section2() {
                 service, you can wear the jewelry you've always dreamed of,
                 tailored just for you.
               </p>
+              <img
+                src="/gold-oldpaper.png"
+                className="img-fluid w-100"
+                alt="Bracelet"
+              />
+              <div className="d-flex justify-content-start mt-lg-5">
+                <button className="home-btn p-2 px-4 rounded-pill align-self-start ">
+                  Send Design
+                </button>
+              </div>
             </div>
-            <img
-              src="/gold-oldpaper.png"
-              className="img-fluid w-100"
-              alt="Bracelet"
-            />
           </div>
           <div className="col-lg-7">
             {/* <ModelViewer modelUrl="/bracelet.glb" /> */}

@@ -6,6 +6,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 function VideoSection() {
   const imgRef = useRef(null);
+  const newRef = useRef(null);
   useEffect(() => {
     const img: any = imgRef.current;
 
@@ -63,6 +64,23 @@ function VideoSection() {
         hoverAnimation.reverse(); // Reverse hover animation
         bounceAnimation.restart(); // Restart bounce animation on mouse out
       });
+
+    //   gsap.fromTo(
+    //     newRef.current,
+    //     { y: 0, opacity: 0 },
+    //     {
+    //       y: 0,
+    //       opacity: 1,
+    //       ease: "power3.out",
+    //       scrollTrigger: {
+    //         trigger: newRef.current,
+    //         start: "top 40%",
+    //         end: "top 0%",
+    //         scrub: 2,
+    //         markers: false,
+    //       },
+    //     }
+    //   );
     }
   }, []);
   return (
@@ -77,7 +95,7 @@ function VideoSection() {
         <source type="video/mp4" src="/video.mp4" />
       </video>
 
-      <div className="Home-videoHover d-flex flex-column gap-0">
+      <div className="Home-videoHover d-flex flex-column gap-0" ref={newRef}>
         <img
           className="Home-videoHover-img"
           src="/gold.png"
