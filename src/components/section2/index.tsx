@@ -4,6 +4,8 @@ import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ModelViewer from "../3d/view";
+import { BraceletModel } from "../3d/Bracelet";
+import { Canvas } from "@react-three/fiber";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
   const imgRef = useRef(null);
@@ -45,11 +47,17 @@ function Section2() {
                 tailored just for you.
               </p>
             </div>
+            <img
+              src="/gold-oldpaper.png"
+              className="img-fluid w-100"
+              alt="Bracelet"
+            />
           </div>
           <div className="col-lg-7">
-            <div className="row">
+            {/* <ModelViewer modelUrl="/bracelet.glb" /> */}
+            {/* <div className="row">
               <div className="col-lg-7">
-                <ModelViewer modelUrl="/bracelet.glb" />
+              
               </div>
               <div className="col-lg-5 d-flex align-items-center">
                 <img
@@ -58,7 +66,7 @@ function Section2() {
                   alt="Bracelet"
                 />
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </div>

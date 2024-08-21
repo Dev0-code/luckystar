@@ -1,10 +1,10 @@
 import React from "react";
 import { Canvas } from "@react-three/fiber";
-import { OrbitControls, useGLTF } from "@react-three/drei";
+import { Environment, OrbitControls, useGLTF } from "@react-three/drei";
 
 const Model = ({ url }: any) => {
   const { scene }: any = useGLTF(url);
-  scene.scale.set(3.5, 3.5, 3.5); // Adjust the values to your needs
+  scene.scale.set(3, 3, 3); // Adjust the values to your needs
   return <primitive object={scene} />;
 };
 
@@ -13,16 +13,17 @@ const ModelViewer = ({ modelUrl }: any) => {
     <Canvas>
       {/* Increase intensity for better lighting */}
       <ambientLight intensity={1.0} /> {/* Brighter ambient light */}
-      <directionalLight position={[10, 10, 10]} intensity={1.5} />{" "}
+      <directionalLight position={[20, 50, 100]} intensity={2.5} />{" "}
       {/* Brighter directional light */}
+      <Environment preset="forest" />
       <spotLight
-        position={[0, 10, 10]}
+        position={[10, 10, 10]}
         angle={0.3}
         penumbra={1}
-        intensity={2.5}
+        intensity={10}
         castShadow
       />
-      <OrbitControls />
+      <OrbitControls minZoom={1.1} maxZoom={1.4} autoRotate />
       <Model url={modelUrl} />
     </Canvas>
   );

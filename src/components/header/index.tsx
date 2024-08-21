@@ -19,7 +19,7 @@ function Header() {
     };
   }, []);
   return (
-    <nav className={`navbar navbar-expand-lg  pt-lg-5 fixed-top ${isScroled?'bg-dark':''}`}>
+    <nav className={`navbar navbar-expand-lg  pt-lg-5 fixed-top ${isScroled?'d-none':''}`}>
       <div className="container">
         <a className="navbar-brand" href="#">
           <img src="/applogo.png" className="navbar-logo" alt="Logo" />
