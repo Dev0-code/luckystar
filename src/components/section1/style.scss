@@ -2,10 +2,22 @@
   height: 100%;
   background-image: url("../../../public/bgimg.png");
   background-size: cover;
-  padding-block: 10rem !important;
 }
 .section-1-title {
   font-size: 6rem;
   color: #f5d568 !important;
   font-family: "Gruppo", sans-serif;
+}
+.box-main {
+  .hover {
+    display: none;
+  }
+  &:hover .active {
+    display: none;
+  }
+
+  &:hover .hover {
+    display: block;
+    scale: 1.1;
+  }
 }

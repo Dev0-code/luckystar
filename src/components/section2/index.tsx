@@ -1,11 +1,36 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import img1 from "../../assets/images/box.png";
 import "./style.scss";
-
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
 function Section2() {
+
+    const imgRef = useRef(null);
+    useEffect(() => {
+        gsap.fromTo(
+          imgRef.current,
+          { y: 200, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: imgRef.current,
+              start: "top 80%",
+              end: "top 20%",
+              scrub: 2,
+              markers: false,
+            
+            },
+          }
+        );
+    
+       
+    }, []);
   return (
     <section className="section-2">
-      <div className="container">
+      <div ref={imgRef} className="container section-padding">
         <div className="row">
           <div className="col-lg-5 d-flex flex-column justify-content-center">
             <div>

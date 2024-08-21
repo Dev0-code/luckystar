@@ -1,14 +1,40 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import "./style.scss";
 
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger)
+
 function Section4() {
+
+
+    const imgRef = useRef(null);
+    useEffect(() => {
+      gsap.fromTo(
+        imgRef.current,
+        { y: 200, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          ease: "power3.out",
+          scrollTrigger: {
+            trigger: imgRef.current,
+            start: "top 100%",
+            end: "top 20%",
+            scrub: 2,
+            markers:false
+          },
+        }
+      );
+    }, []);
   return (
     <section className="section-4">
-      <div className="container">
+      <div  ref={imgRef} className="container section-padding">
         <h4 className="text-center fw-bold">Purchase Our Collection</h4>
         <div className="row mt-3 mt-lg-5">
           <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3  text-center  pt-3 ">
-            {" "}
+         
             <img src="/card-img1.png" className="w-75" alt="Bracelet" />
             <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
               <span>
@@ -23,7 +49,7 @@ function Section4() {
             </div>
           </div>
           <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-            {" "}
+           
             <img src="/card-img2.png" className="w-75" alt="Bracelet" />
             <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
               <span>
@@ -38,7 +64,7 @@ function Section4() {
             </div>
           </div>
           <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-            {" "}
+       
             <img src="/card-img3.png" className="w-75" alt="Bracelet" />
             <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
               <span>
@@ -53,7 +79,7 @@ function Section4() {
             </div>
           </div>
           <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-            {" "}
+           
             <img src="/card-img4.png" className="w-75" alt="Bracelet" />
             <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
               <span>

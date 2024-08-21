@@ -1,24 +1,83 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import "./style.scss";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
 function Section1() {
+  const imgRef = useRef(null);
+  useEffect(() => {
+    gsap.fromTo(
+      imgRef.current,
+      { y: 200, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: imgRef.current,
+          start: "top 100%",
+          end: "top 20%",
+          scrub: 2,
+          markers: false,
+        },
+      }
+    );
+  }, []);
   return (
     <section className="section-1">
-      <div className="container">
+      <div className="container section-padding" ref={imgRef}>
         <h3 className="text-center section-1-title fw-bold">
           Customize Our <br className="d-none d-lg-block" /> Collection
         </h3>
         <div className="row mt-lg-5 pt-lg-5 w-75 mx-auto">
-          <div className="col-lg-3 d-flex justify-content-center">
-            <img src="/img11.png" className="img-fluid w-75 align-self-center" alt="Image1" />
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center">
+            <img
+              src="/ring22-gold.svg"
+              color="red"
+              className="img-fluid w-75 align-self-center filter-green hover"
+              alt="Image1"
+            />
+            <img
+              src="/ring22.svg"
+              className="img-fluid w-75 align-self-center  filter-green active"
+              alt="Image1"
+            />
           </div>
-          <div className="col-lg-3 d-flex justify-content-center">
-            <img src="/img11-gold.png" className="img-fluid w-75 align-self-center" alt="Image1" />
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center">
+            <img
+              src="/ring.svg"
+              className="img-fluid w-75 align-self-center filter-green hover"
+              alt="Image1"
+            />
+            <img
+              src="/ring-white.svg"
+              className="img-fluid w-75 align-self-center filter-green active"
+              alt="Image1"
+            />
           </div>
-          <div className="col-lg-3 d-flex justify-content-center">
-            <img src="/img33.png" className="img-fluid w-75 align-self-center" alt="Image1" />
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center">
+            <img
+              src="/neclace-gold.svg"
+              className="img-fluid w-75 align-self-center filter-green hover"
+              alt="Image1"
+            />
+            <img
+              src="/neclace.svg"
+              className="img-fluid w-75 align-self-center filter-green active"
+              alt="Image1"
+            />
           </div>
-          <div className="col-lg-3 d-flex justify-content-center">
-            <img src="/img44.png" className="img-fluid w-75 align-self-center" alt="Image1" />
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center">
+            <img
+              src="/bangle-gold.svg"
+              className="img-fluid w-75 align-self-center filter-green hover"
+              alt="Image1"
+            />
+            <img
+              src="/bangle.svg"
+              className="img-fluid w-75 align-self-center filter-green active"
+              alt="Image1"
+            />
           </div>
         </div>
       </div>
