@@ -7,57 +7,65 @@ function Section4() {
       <div className="container">
         <h4 className="text-center fw-bold">Purchase Our Collection</h4>
         <div className="row mt-3 mt-lg-5">
-          <div className="col-lg-3 d-flex flex-column align-items-center  gap-3 gap-lg-5 text-center px-lg-4 py-3 pb-lg-4">
+          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3  text-center  pt-3 ">
             {" "}
             <img src="/card-img1.png" className="w-75" alt="Bracelet" />
-            <span>
-              Halo No.1 – a full <br />
-              set ring.
-            </span>
-            <span>
-              40 beautiful, colourless, triple excellent cut diamonds set in a
-              slim band of solid gold.
-            </span>
-            <span className="price">$334.55</span>
+            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
+              <span>
+                Halo No.1 – a full <br />
+                set ring.
+              </span>
+              <span>
+                40 beautiful, colourless, triple excellent cut diamonds set in a
+                slim band of solid gold.
+              </span>
+              <span className="price">$334.55</span>
+            </div>
           </div>
-          <div className="col-lg-3 d-flex flex-column align-items-center  gap-3 gap-lg-5 text-center px-lg-4 py-3 pb-lg-4">
+          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
             {" "}
             <img src="/card-img2.png" className="w-75" alt="Bracelet" />
-            <span>
-              Halo No.1 – a full <br />
-              set ring.
-            </span>
-            <span>
-              40 beautiful, colourless, triple excellent cut diamonds set in a
-              slim band of solid gold.
-            </span>
-            <span className="price">$334.55</span>
+            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
+              <span>
+                Halo No.1 – a full <br />
+                set ring.
+              </span>
+              <span>
+                40 beautiful, colourless, triple excellent cut diamonds set in a
+                slim band of solid gold.
+              </span>
+              <span className="price">$334.55</span>
+            </div>
           </div>
-          <div className="col-lg-3 d-flex flex-column align-items-center  gap-3 gap-lg-5 text-center px-lg-4 py-3 pb-lg-4">
+          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
             {" "}
             <img src="/card-img3.png" className="w-75" alt="Bracelet" />
-            <span>
-              Halo No.1 – a full <br />
-              set ring.
-            </span>
-            <span>
-              40 beautiful, colourless, triple excellent cut diamonds set in a
-              slim band of solid gold.
-            </span>
-            <span className="price">$334.55</span>
+            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
+              <span>
+                Halo No.1 – a full <br />
+                set ring.
+              </span>
+              <span>
+                40 beautiful, colourless, triple excellent cut diamonds set in a
+                slim band of solid gold.
+              </span>
+              <span className="price">$334.55</span>
+            </div>
           </div>
-          <div className="col-lg-3 d-flex flex-column align-items-center  gap-3 gap-lg-5 text-center px-lg-4 py-3 pb-lg-4">
+          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
             {" "}
             <img src="/card-img4.png" className="w-75" alt="Bracelet" />
-            <span>
-              Halo No.1 – a full <br />
-              set ring.
-            </span>
-            <span>
-              40 beautiful, colourless, triple excellent cut diamonds set in a
-              slim band of solid gold.
-            </span>
-            <span className="price">$334.55</span>
+            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
+              <span>
+                Halo No.1 – a full <br />
+                set ring.
+              </span>
+              <span>
+                40 beautiful, colourless, triple excellent cut diamonds set in a
+                slim band of solid gold.
+              </span>
+              <span className="price">$334.55</span>
+            </div>
           </div>
         </div>
         <div className="d-flex justify-content-center mt-lg-5">
