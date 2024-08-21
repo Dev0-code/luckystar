@@ -69,7 +69,7 @@ function Section4() {
           </div>
         </div>
         <div className="d-flex justify-content-center mt-lg-5">
-          <button className="home-btn p-2 px-4 rounded-pill align-self-start">
+          <button className="home-btn p-2 px-4 rounded-pill align-self-start ">
             Visit Store
           </button>
         </div>
