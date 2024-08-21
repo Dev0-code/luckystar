@@ -7,7 +7,6 @@
 .head-text-color:hover {
   background-color: transparent;
   color: white;
-  text-decoration: underline;
   border: none;
   cursor: pointer;
   @media screen and (max-width: 576px) {
@@ -17,4 +16,8 @@
 
 .navbar-logo {
   width: 200px;
+}
+.nav-link:hover {
+  background-color: #f5d568 !important;
+  color: black !important;
 }

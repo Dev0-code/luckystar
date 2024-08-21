@@ -39,7 +39,7 @@ function Header() {
           <ul className="navbar-nav flex-grow-1">
             <li className="nav-item ms-auto px-3">
               <a
-                className="nav-link  head-text-color"
+                className="nav-link  head-text-color rounded-pill"
                 aria-current="page"
                 href="#"
               >
@@ -47,22 +47,22 @@ function Header() {
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color" href="#">
+              <a className="nav-link head-text-color rounded-pill" href="#">
                 Contact Us
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color" href="#">
+              <a className="nav-link head-text-color rounded-pill" href="#">
                 Store
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color" href="#">
+              <a className="nav-link head-text-color rounded-pill" href="#">
                 Customization
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color" href="#">
+              <a className="nav-link head-text-color rounded-pill" href="#">
                 Digital Gold
               </a>
             </li>

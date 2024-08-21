@@ -3,31 +3,28 @@ import img1 from "../../assets/images/box.png";
 import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import ModelViewer from "../3d/view";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
-
-    const imgRef = useRef(null);
-    useEffect(() => {
-        gsap.fromTo(
-          imgRef.current,
-          { y: 200, opacity: 0 },
-          {
-            y: 0,
-            opacity: 1,
-            ease: "power3.out",
-            scrollTrigger: {
-              trigger: imgRef.current,
-              start: "top 80%",
-              end: "top 20%",
-              scrub: 2,
-              markers: false,
-            
-            },
-          }
-        );
-    
-       
-    }, []);
+  const imgRef = useRef(null);
+  useEffect(() => {
+    gsap.fromTo(
+      imgRef.current,
+      { y: 200, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: imgRef.current,
+          start: "top 80%",
+          end: "top 20%",
+          scrub: 2,
+          markers: false,
+        },
+      }
+    );
+  }, []);
   return (
     <section className="section-2">
       <div ref={imgRef} className="container section-padding">
@@ -52,10 +49,14 @@ function Section2() {
           <div className="col-lg-7">
             <div className="row">
               <div className="col-lg-7">
-                <img src="/bracelet.png" className="img-fluid" alt="Bracelet" />
+                <ModelViewer modelUrl="/bracelet.glb" />
               </div>
               <div className="col-lg-5 d-flex align-items-center">
-              <img src="/gold-oldpaper.png" className="img-fluid" alt="Bracelet" />
+                <img
+                  src="/gold-oldpaper.png"
+                  className="img-fluid"
+                  alt="Bracelet"
+                />
               </div>
             </div>
           </div>
