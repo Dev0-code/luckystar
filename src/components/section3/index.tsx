@@ -1,0 +1,72 @@
+import React from "react";
+import "./style.scss";
+
+function Section3() {
+  return (
+    <section className="section-3">
+      <div className="">
+        <div className="row mx-0">
+          <div className="col-lg-3 pe-lg-5 ps-0">
+            <img
+              src="/gold-coin.png"
+              className="img-fluid img1"
+              alt="Bracelet"
+            />
+          </div>
+          <div className="col-lg-6 d-flex align-items-center justify-content-center">
+            <h3 className="text-center fw-bold">
+              Invest In Gold <br /> Physically
+            </h3>
+          </div>
+          <div className="col-lg-3 ps-lg-5">
+            <img
+              src="/gold-inhand.png"
+              className="img-fluid"
+              alt="Bracelet"
+            />
+          </div>
+        </div>
+        <div className="row mt-lg-3 mx-0">
+          <div className="col-lg-4 d-flex justify-content-end">
+            {" "}
+            <img
+              src="/gold-bar.png"
+              className="img-fluid align-self-center"
+              alt="Bracelet"
+            />
+          </div>
+          <div className="col-lg-4 d-flex justify-content-center">
+            {" "}
+            <img
+              src="/gold-stone.png"
+              className="img-fluid align-self-center"
+              alt="Bracelet"
+            />
+          </div>
+          <div className="col-lg-4 d-flex justify-content-end pe-0">
+            {" "}
+            <img
+              src="/gold-bars.png"
+              className="img-fluid align-self-end"
+              alt="Bracelet"
+            />
+          </div>
+        </div>
+        <div>
+          <p className="w-75 mx-auto mt-lg-5">
+            With our platform, you can purchase digital gold that is backed by
+            real, physical gold. When you buy digital gold through our website,
+            you're not just making a virtual transaction; you're actually
+            acquiring ownership of physical gold that we securely store for you.
+            This offers the convenience of digital transactions with the
+            security and assurance of owning tangible gold. Whether you want to
+            trade or eventually convert it into physical gold, our service gives
+            you the flexibility to manage your gold investments with ease.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Section3;
