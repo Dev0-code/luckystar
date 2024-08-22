@@ -1,0 +1,11 @@
+/* CustomCursor.css */
+.custom-cursor {
+  position: fixed;
+  width: 80px; /* Size of the cursor */
+  height: 80px; /* Size of the cursor */
+  background: url("../../../public/arrow.png") no-repeat center center;
+  background-size: contain;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+}

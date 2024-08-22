@@ -9,10 +9,12 @@ import Section2 from "./components/section2";
 import Section3 from "./components/section3";
 import Section4 from "./components/section4";
 import Footer from "./components/footer";
+import CustomCursor from "./components/cursor";
 
 function App() {
   return (
     <>
+      <CustomCursor />
       <Header />
       <VideoSection />
       <main className="bg-dark">
