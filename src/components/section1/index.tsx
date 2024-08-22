@@ -122,12 +122,17 @@ function Section1() {
           </div>
         </div>
         <div className="d-flex justify-content-center mt-3 mt-lg-5">
-          <button
-            className="home-btn rounded-pill align-self-start "
-            ref={buttonRef}
+          <a
+            href="https://master.d3idru9xq6bjpt.amplifyapp.com/"
+            target="_blank"
           >
-            Customize
-          </button>
+            <button
+              className="home-btn rounded-pill align-self-start "
+              ref={buttonRef}
+            >
+              Customize
+            </button>
+          </a>
         </div>
       </div>
     </section>

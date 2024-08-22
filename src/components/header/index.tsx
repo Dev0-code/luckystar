@@ -45,23 +45,36 @@ function Header() {
               <a
                 className="nav-link  head-text-color rounded-pill"
                 aria-current="page"
-                href="#"
+                href="https://digigold.luckystargold.com/about"
+                target="_blank"
               >
                 About
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color rounded-pill" href="#">
+              <a
+                className="nav-link head-text-color rounded-pill"
+                href="https://digigold.luckystargold.com/contact"
+                target="_blank"
+              >
                 Contact Us
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color rounded-pill" href="#">
+              <a
+                className="nav-link head-text-color rounded-pill"
+                href="https://digigold.luckystargold.com/"
+                target="_blank"
+              >
                 Store
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color rounded-pill" href="#">
+              <a
+                className="nav-link head-text-color rounded-pill"
+                href="https://master.d3idru9xq6bjpt.amplifyapp.com/"
+                target="_blank"
+              >
                 Customization
               </a>
             </li>
