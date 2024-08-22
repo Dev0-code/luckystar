@@ -76,7 +76,7 @@ function Section2() {
             </div>
           </div>
           <div className="col-lg-7">
-            {/* <ModelViewer modelUrl="/bracelet.glb" /> */}
+            <ModelViewer modelUrl="/bracelet.glb" />
             {/* <div className="row">
               <div className="col-lg-7">
               
