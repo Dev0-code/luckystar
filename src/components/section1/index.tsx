@@ -68,7 +68,7 @@ function Section1() {
           Customize Our <br className="d-none d-lg-block" /> Collection
         </h3>
         <div
-          className="row mt-lg-5 pt-lg-5  mx-auto px-lg-5 w-90"
+          className="row mt-lg-5 pt-lg-5  mx-auto px-lg-5 w-90 gy-3"
           ref={elementRef}
         >
           <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-lg-4">
@@ -121,7 +121,7 @@ function Section1() {
             />
           </div>
         </div>
-        <div className="d-flex justify-content-center mt-lg-5">
+        <div className="d-flex justify-content-center mt-3 mt-lg-5">
           <button
             className="home-btn rounded-pill align-self-start "
             ref={buttonRef}

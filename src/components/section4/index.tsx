@@ -129,7 +129,7 @@ function Section4() {
             </div>
           </div>
         </div>
-        <div className="d-flex justify-content-center mt-lg-5">
+        <div className="d-flex justify-content-center mt-3 mt-lg-5">
           <button
             className="home-btn rounded-pill align-self-start "
             ref={buttonRef}

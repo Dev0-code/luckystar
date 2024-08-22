@@ -5,27 +5,44 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(ScrollTrigger);
 
 function VideoSection() {
-  const imgRef = useRef(null);
   const newRef = useRef(null);
+  const imgRef = useRef(null);
+  const titleRef = useRef(null);
+  const subtextRef = useRef(null);
+  const buttonRef = useRef(null);
   useEffect(() => {
-    const img: any = imgRef.current;
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: newRef.current,
+        start: "top top+=50", // Start animation after scrolling 100 pixels
+        end: "+=200",
+        scrub: 1,
+      },
+    });
 
-    if (img) {
-      // GSAP timeline for hover effect
-      const hoverAnimation = gsap.timeline({ paused: true });
-
-      hoverAnimation.to(img, {
-        scale: 1.3, // Scale up by 30%
-        x: 50, // Move right by 50px
-        y: -50, // Move up by 50px
-        rotation: 15, // Rotate 15 degrees
-        opacity: 0.7, // Fade to 70% opacity
-        duration: 0.4, // Duration of the animation
-        ease: "power3.out", // Easing function
-      });
-
-      // GSAP timeline for bounce effect
-    }
+    tl.fromTo(
+      imgRef.current,
+      { y: 0, opacity: 1 }, // Initially visible
+      { y: -50, opacity: 1, duration: 1, ease: "power3.out" } // Slight upward movement
+    )
+      .fromTo(
+        titleRef.current,
+        { y: 0, opacity: 1 },
+        { y: -50, opacity: 1, duration: 1, ease: "power3.out" },
+        "-=0.8"
+      )
+      .fromTo(
+        subtextRef.current,
+        { y: 0, opacity: 1 },
+        { y: -40, opacity: 1, duration: 1, ease: "power3.out" },
+        "-=0.8"
+      )
+      .fromTo(
+        buttonRef.current,
+        { y: 0, opacity: 1 },
+        { y: -60, opacity: 1, duration: 1, ease: "power3.out" },
+        "-=0.8"
+      );
   }, []);
   return (
     <div className="Home-Parallax1 h-100">
@@ -46,12 +63,17 @@ function VideoSection() {
           alt="Overlay"
           ref={imgRef}
         />
-        <h3 className="banner-text">Making Charge</h3>
-        <div className="banner-subtext">
+        <h3 className="banner-text" ref={titleRef}>
+          Making Charge
+        </h3>
+        <div className="banner-subtext" ref={subtextRef}>
           Craft Gold Jewelery With Zero <br />
           Making Charges!
         </div>
-        <button className="home-btn rounded-pill align-self-start mt-lg-3">
+        <button
+          className="home-btn rounded-pill align-self-start mt-lg-3"
+          ref={buttonRef}
+        >
           Visit Store
         </button>
       </div>

@@ -14,6 +14,9 @@
   position: absolute;
   top: 25%;
   left: 10rem;
+  @media (max-width:992px) {
+    left: 3rem;
+  }
   img {
     width: 20rem;
     @media screen and (min-width: 300px) and (max-width: 576px) {

@@ -62,7 +62,11 @@ function Section3() {
   }, []);
   return (
     <section className="section-3">
-      <div ref={imgRef} className="section-padding">
+      <div
+        ref={imgRef}
+        className="section-padding"
+        style={{ overflow: "hidden" }}
+      >
         <div className="row mx-0">
           <div className="col-lg-3 pe-lg-5 ps-0">
             {/* <img
@@ -120,7 +124,7 @@ function Section3() {
         </div>
         <div className="d-flex justify-content-center mt-lg-5">
           <button
-            className="home-btn rounded-pill align-self-start mt-lg-5"
+            className="home-btn rounded-pill align-self-start mt-3 mt-lg-5"
             ref={buttonRef}
           >
             Investment Plans

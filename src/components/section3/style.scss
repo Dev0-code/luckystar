@@ -6,6 +6,9 @@
     font-size: 6rem;
     color: #f5d568 !important;
     font-family: "Gruppo", sans-serif;
+    @media (max-width: 992px) {
+      font-size: 3rem;
+    }
   }
   .img1 {
     margin-top: 7rem;

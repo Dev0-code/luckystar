@@ -78,7 +78,11 @@ function Section2() {
   }, []);
   return (
     <section className="section-2">
-      <div ref={imgRef} className="container section-padding">
+      <div
+        ref={imgRef}
+        className="container section-padding"
+        style={{ overflow: "hidden" }}
+      >
         <div className="row">
           <div className="col-lg-5 d-flex flex-column justify-content-center">
             <div ref={textRef}>
@@ -101,7 +105,7 @@ function Section2() {
                 className="img-fluid w-100"
                 alt="Bracelet"
               />
-              <div className="d-flex justify-content-start mt-lg-5">
+              <div className="d-flex justify-content-start mt-3 mt-lg-5">
                 <button
                   className="home-btn rounded-pill align-self-start "
                   ref={buttonRef}

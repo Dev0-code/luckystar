@@ -8,7 +8,7 @@ import "./style.scss";
 
 function Footer() {
   return (
-    <footer className="py-lg-5 bg-dark">
+    <footer className="py-3 py-lg-5 bg-dark">
       <div className="container">
         <div className="row">
           <div className="col-lg-8">
