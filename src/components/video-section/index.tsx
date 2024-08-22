@@ -70,12 +70,14 @@ function VideoSection() {
           Craft Gold Jewelery With Zero <br />
           Making Charges!
         </div>
-        <button
-          className="home-btn rounded-pill align-self-start mt-lg-3"
-          ref={buttonRef}
-        >
-          Visit Store
-        </button>
+        <a href="https://digigold.luckystargold.com/" target="_blank">
+          <button
+            className="home-btn rounded-pill align-self-start mt-lg-3"
+            ref={buttonRef}
+          >
+            Visit Store
+          </button>
+        </a>
       </div>
     </div>
   );

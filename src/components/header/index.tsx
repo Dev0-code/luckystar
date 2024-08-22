@@ -19,7 +19,11 @@ function Header() {
     };
   }, []);
   return (
-    <nav className={`navbar navbar-expand-lg  pt-lg-5 fixed-top ${isScroled?'d-none':''}`}>
+    <nav
+      className={`navbar navbar-expand-lg  pt-lg-5 fixed-top ${
+        isScroled ? "d-none" : ""
+      }`}
+    >
       <div className="container">
         <a className="navbar-brand" href="#">
           <img src="/logo-gold.svg" className="navbar-logo" alt="Logo" />
@@ -62,7 +66,11 @@ function Header() {
               </a>
             </li>
             <li className="nav-item px-3">
-              <a className="nav-link head-text-color rounded-pill" href="#">
+              <a
+                className="nav-link head-text-color rounded-pill"
+                href="https://digigold.luckystargold.com/"
+                target="_blank"
+              >
                 Digital Gold
               </a>
             </li>
