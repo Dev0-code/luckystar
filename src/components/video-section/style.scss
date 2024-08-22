@@ -15,7 +15,7 @@
   top: 25%;
   left: 10rem;
   img {
-    width: 14rem;
+    width: 20rem;
     @media screen and (min-width: 300px) and (max-width: 576px) {
       width: 3rem;
     }
@@ -29,7 +29,7 @@
   color: #f5d568 !important;
   font-weight: 400;
   width: 100%;
-  font-size: 4rem;
+  font-size: 5rem;
 
   @media screen and (min-width: 300px) and (max-width: 576px) {
     font-size: 30px;
@@ -44,9 +44,10 @@
 .banner-subtext {
   font-family: "Gruppo", sans-serif;
   color: #f5d568 !important;
-  font-size: 2rem;
+  font-size: 3rem;
   font-weight: 500;
   width: 100%;
+  line-height: 3rem;
   @media screen and (min-width: 300px) and (max-width: 576px) {
     font-size: 15px;
   }

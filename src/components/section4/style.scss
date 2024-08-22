@@ -18,10 +18,10 @@
   }
   .col-lg-3 {
     transition: gap 0.4s ease; /* Smooth transition */
-    border: 1px solid rgb(29, 29, 29);
+    border: 1px solid rgb(15, 15, 15);
     gap: 3rem !important;
     &:hover .box {
-      background-color: rgb(36, 36, 36);
+      // background-color: rgb(36, 36, 36);
     }
     img {
       transition: scale 0.4s ease;

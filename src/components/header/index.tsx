@@ -22,7 +22,7 @@ function Header() {
     <nav className={`navbar navbar-expand-lg  pt-lg-5 fixed-top ${isScroled?'d-none':''}`}>
       <div className="container">
         <a className="navbar-brand" href="#">
-          <img src="/applogo.png" className="navbar-logo" alt="Logo" />
+          <img src="/logo-gold.svg" className="navbar-logo" alt="Logo" />
         </a>
         <button
           className="navbar-toggler"

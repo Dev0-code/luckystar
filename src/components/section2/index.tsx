@@ -9,7 +9,11 @@ import { Canvas } from "@react-three/fiber";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
   const imgRef = useRef(null);
+  const buttonRef = useRef(null);
   const textRef = useRef(null);
+  const titleRef = useRef(null);
+  const paragraphRef = useRef(null);
+  const imageRef = useRef(null);
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -27,22 +31,50 @@ function Section2() {
         },
       }
     );
+
     gsap.fromTo(
-      textRef.current,
-      { scale: 1.5, opacity: 0 }, // Start with larger scale and hidden
+      buttonRef.current,
+      { x: "100%", opacity: 0 }, // Start 30% to the left with opacity 0
       {
-        scale: 1, // End with normal scale
+        x: "0%", // End at the original position
         opacity: 1, // Fully visible
+        duration: 1.5, // Duration of the animation
+        ease: "power3.out", // Smooth easing
         scrollTrigger: {
-          trigger: textRef.current,
-          start: "top 80%", // Trigger animation when element is 80% from the top
-          end: "top 30%", // End animation when element is 30% from the top
-          scrub: true, // Sync animation with scroll position
+          trigger: buttonRef.current,
+          start: "top 90%", // Trigger animation when element is 70% from the top
+          end: "top 60%", // End when the top of the button is 50% from the top of the viewport
+          scrub: 2, // Smooth animation synced with scroll
         },
-        ease: "power3.out", // Animation easing
-        duration: 1.4, // Duration of the animation
       }
     );
+
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: textRef.current,
+        start: "top 90%", // Start when the top of the section is 80% from the top of the viewport
+        end: "top 20%", // End when the top of the section is 20% from the top of the viewport
+        scrub: 1,
+      },
+    });
+
+    tl.fromTo(
+      titleRef.current,
+      { scale: 2, opacity: 0 },
+      { scale: 1, opacity: 1, duration: 1.2, ease: "power3.out" }
+    )
+      .fromTo(
+        paragraphRef.current,
+        { scale: 2, opacity: 0 },
+        { scale: 1, opacity: 1, duration: 1.2, ease: "power3.out" },
+        "-=0.6" // Overlap the animation with the previous by 0.6 seconds
+      )
+      .fromTo(
+        imageRef.current,
+        { scale: 2, opacity: 0 },
+        { scale: 1, opacity: 1, duration: 1.2, ease: "power3.out" },
+        "-=0.6" // Overlap the animation with the previous by 0.6 seconds
+      );
   }, []);
   return (
     <section className="section-2">
@@ -50,10 +82,10 @@ function Section2() {
         <div className="row">
           <div className="col-lg-5 d-flex flex-column justify-content-center">
             <div ref={textRef}>
-              <h3 className="fw-bold">
+              <h3 className="" ref={titleRef}>
                 Make Your <br /> Own Jwellery
               </h3>
-              <p className="mt-lg-4">
+              <p className="mt-lg-4" ref={paragraphRef}>
                 If you've ever seen a piece of jewelry in an old photo or online
                 that you wished you could own, now you can make it a reality.
                 Simply send us the image, and we'll craft the jewelry exactly to
@@ -64,19 +96,23 @@ function Section2() {
                 tailored just for you.
               </p>
               <img
+                ref={imageRef}
                 src="/gold-oldpaper.png"
                 className="img-fluid w-100"
                 alt="Bracelet"
               />
               <div className="d-flex justify-content-start mt-lg-5">
-                <button className="home-btn p-2 px-4 rounded-pill align-self-start ">
+                <button
+                  className="home-btn rounded-pill align-self-start "
+                  ref={buttonRef}
+                >
                   Send Design
                 </button>
               </div>
             </div>
           </div>
           <div className="col-lg-7">
-            <ModelViewer modelUrl="/bracelet.glb" />
+            {/* <ModelViewer modelUrl="/bracelet.glb" /> */}
             {/* <div className="row">
               <div className="col-lg-7">
               

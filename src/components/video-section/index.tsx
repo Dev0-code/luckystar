@@ -25,62 +25,6 @@ function VideoSection() {
       });
 
       // GSAP timeline for bounce effect
-      const bounceAnimation = gsap.timeline({ paused: true });
-
-      bounceAnimation
-        .to(img, {
-          y: -10, // Move slightly up
-          duration: 0.1,
-          ease: "power1.in",
-        })
-        .to(img, {
-          y: 10, // Move slightly down
-          duration: 0.1,
-          ease: "power1.out",
-        })
-        .to(img, {
-          y: -5, // Slight bounce up
-          duration: 0.1,
-          ease: "power1.in",
-        })
-        .to(img, {
-          y: 5, // Slight bounce down
-          duration: 0.1,
-          ease: "power1.out",
-        })
-        .to(img, {
-          y: 0, // Reset position
-          duration: 0.1,
-          ease: "power1.out",
-        });
-
-      // Event listeners for hover effects
-      img.addEventListener("mouseover", () => {
-        hoverAnimation.play(); // Play hover animation
-        bounceAnimation.pause(); // Pause bounce animation when hovered
-      });
-
-      img.addEventListener("mouseout", () => {
-        hoverAnimation.reverse(); // Reverse hover animation
-        bounceAnimation.restart(); // Restart bounce animation on mouse out
-      });
-
-    //   gsap.fromTo(
-    //     newRef.current,
-    //     { y: 0, opacity: 0 },
-    //     {
-    //       y: 0,
-    //       opacity: 1,
-    //       ease: "power3.out",
-    //       scrollTrigger: {
-    //         trigger: newRef.current,
-    //         start: "top 40%",
-    //         end: "top 0%",
-    //         scrub: 2,
-    //         markers: false,
-    //       },
-    //     }
-    //   );
     }
   }, []);
   return (
@@ -102,13 +46,13 @@ function VideoSection() {
           alt="Overlay"
           ref={imgRef}
         />
-        <h3 className="banner-text fw-bold">Making Charge</h3>
+        <h3 className="banner-text">Making Charge</h3>
         <div className="banner-subtext">
           Craft Gold Jewelery With Zero <br />
           Making Charges!
         </div>
-        <button className="home-btn p-2 px-4 rounded-pill align-self-start">
-          Get in Touch
+        <button className="home-btn rounded-pill align-self-start mt-lg-3">
+          Visit Store
         </button>
       </div>
     </div>

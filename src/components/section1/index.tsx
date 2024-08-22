@@ -6,6 +6,7 @@ gsap.registerPlugin(ScrollTrigger);
 function Section1() {
   const imgRef = useRef(null);
   const elementRef = useRef(null);
+  const buttonRef = useRef(null);
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -25,18 +26,34 @@ function Section1() {
     );
     gsap.fromTo(
       elementRef.current,
-      { scaleX: 2, opacity: 0 }, // Start with a large width and hidden
+      { scale: 2, opacity: 0 }, // Start with a large scale and hidden
       {
-        scaleX: 1, // End with normal width
+        scale: 1, // End with normal scale
         opacity: 1, // Fully visible
         scrollTrigger: {
           trigger: elementRef.current,
-          start: "top 80%", // Trigger animation when element is 80% from the top
-          end: "top 30%", // End animation when element is 30% from the top
-          scrub: true, // Sync animation with scroll position
+          start: "top 70%", // Trigger animation when element is 70% from the top
+          end: "top 40%", // End animation when element is 50% from the top
+          scrub: 1, // Smooth syncing with scroll position
         },
-        ease: "power3.out", // Animation easing
-        duration: 1, // Duration of the animation
+        ease: "power3.out", // Smooth easing
+        duration: 1.5, // Slightly longer duration for smoother effect
+      }
+    );
+    gsap.fromTo(
+      buttonRef.current,
+      { x: "-100%", opacity: 0 }, // Start 30% to the left with opacity 0
+      {
+        x: "0%", // End at the original position
+        opacity: 1, // Fully visible
+        duration: 1.5, // Duration of the animation
+        ease: "power3.out", // Smooth easing
+        scrollTrigger: {
+          trigger: buttonRef.current,
+          start: "top 90%", // Trigger animation when element is 70% from the top
+          end: "top 60%", // End when the top of the button is 50% from the top of the viewport
+          scrub: 2, // Smooth animation synced with scroll
+        },
       }
     );
   }, []);
@@ -47,10 +64,13 @@ function Section1() {
         ref={imgRef}
         style={{ overflow: "hidden" }}
       >
-        <h3 className="text-center section-1-title fw-bold">
+        <h3 className="text-center section-1-title">
           Customize Our <br className="d-none d-lg-block" /> Collection
         </h3>
-        <div className="row mt-lg-5 pt-lg-5  mx-auto px-lg-5" ref={elementRef}>
+        <div
+          className="row mt-lg-5 pt-lg-5  mx-auto px-lg-5 w-90"
+          ref={elementRef}
+        >
           <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-lg-4">
             <img
               src="/ring22-gold.svg"
@@ -59,7 +79,7 @@ function Section1() {
               alt="Image1"
             />
             <img
-              src="/ring22.svg"
+              src="/img11.png"
               className="img-fluid w-75 align-self-center  filter-green active"
               alt="Image1"
             />
@@ -71,7 +91,7 @@ function Section1() {
               alt="Image1"
             />
             <img
-              src="/ring-white.svg"
+              src="/ring.png"
               className="img-fluid w-75 align-self-center filter-green active"
               alt="Image1"
             />
@@ -83,7 +103,7 @@ function Section1() {
               alt="Image1"
             />
             <img
-              src="/neclace.svg"
+              src="/img33.png"
               className="img-fluid w-75 align-self-center filter-green active"
               alt="Image1"
             />
@@ -95,11 +115,19 @@ function Section1() {
               alt="Image1"
             />
             <img
-              src="/bangle.svg"
+              src="/img44.png"
               className="img-fluid w-75 align-self-center filter-green active"
               alt="Image1"
             />
           </div>
+        </div>
+        <div className="d-flex justify-content-center mt-lg-5">
+          <button
+            className="home-btn rounded-pill align-self-start "
+            ref={buttonRef}
+          >
+            Customize
+          </button>
         </div>
       </div>
     </section>

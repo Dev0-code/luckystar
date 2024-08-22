@@ -7,7 +7,8 @@ gsap.registerPlugin(ScrollTrigger);
 
 function Section3() {
   const imgRef = useRef(null);
-  const textRef = useRef(null);
+  const textReff = useRef(null);
+  const buttonRef = useRef(null);
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -26,19 +27,36 @@ function Section3() {
       }
     );
     gsap.fromTo(
-      textRef.current,
-      { scale: 1.5, opacity: 0 }, // Start with larger scale and hidden
+      textReff.current,
+      { scale: 2, opacity: 0 }, // Start with larger scale and hidden
       {
         scale: 1, // End with normal scale
         opacity: 1, // Fully visible
         scrollTrigger: {
-          trigger: textRef.current,
-          start: "top 80%", // Trigger animation when element is 80% from the top
-          end: "top 30%", // End animation when element is 30% from the top
-          scrub: true, // Sync animation with scroll position
+          trigger: textReff.current,
+          start: "top 70%", // Trigger animation when element is 80% from the top
+          end: "top 20%", // End animation when element is 30% from the top
+          scrub: true,
         },
         ease: "power3.out", // Animation easing
-        duration: 1.4, // Duration of the animation
+        duration: 1.5, // Duration of the animation
+      }
+    );
+
+    gsap.fromTo(
+      buttonRef.current,
+      { x: "-100%", opacity: 0 }, // Start 30% to the left with opacity 0
+      {
+        x: "0%", // End at the original position
+        opacity: 1, // Fully visible
+        duration: 1.5, // Duration of the animation
+        ease: "power3.out", // Smooth easing
+        scrollTrigger: {
+          trigger: buttonRef.current,
+          start: "top 80%", // Trigger animation when element is 70% from the top
+          end: "top 60%", // End when the top of the button is 50% from the top of the viewport
+          scrub: 2, // Smooth animation synced with scroll
+        },
       }
     );
   }, []);
@@ -47,29 +65,29 @@ function Section3() {
       <div ref={imgRef} className="section-padding">
         <div className="row mx-0">
           <div className="col-lg-3 pe-lg-5 ps-0">
-            <img
+            {/* <img
               src="/gold-coin.png"
               className="img-fluid img1"
               alt="Bracelet"
-            />
+            /> */}
           </div>
           <div className="col-lg-6 d-flex align-items-center justify-content-center">
-            <h3 className="text-center fw-bold" ref={textRef}>
+            <h3 className="text-center" ref={textReff}>
               Invest In Gold <br /> Physically
             </h3>
           </div>
           <div className="col-lg-3 ps-lg-5">
-            <img src="/gold-inhand.png" className="img-fluid" alt="Bracelet" />
+            {/* <img src="/gold-inhand.png" className="img-fluid" alt="Bracelet" /> */}
           </div>
         </div>
         <div className="row mt-lg-3 mx-0">
           <div className="col-lg-4 d-flex justify-content-end">
             {" "}
-            <img
+            {/* <img
               src="/gold-bar.png"
               className="img-fluid align-self-center"
               alt="Bracelet"
-            />
+            /> */}
           </div>
           <div className="col-lg-4 d-flex justify-content-center">
             {" "}
@@ -81,15 +99,15 @@ function Section3() {
           </div>
           <div className="col-lg-4 d-flex justify-content-end pe-0">
             {" "}
-            <img
+            {/* <img
               src="/gold-bars.png"
               className="img-fluid align-self-end"
               alt="Bracelet"
-            />
+            /> */}
           </div>
         </div>
         <div>
-          <p className="w-75 mx-auto mt-lg-5">
+          <p className="w-75 mx-auto px-lg-5 fs-5">
             With our platform, you can purchase digital gold that is backed by
             real, physical gold. When you buy digital gold through our website,
             you're not just making a virtual transaction; you're actually
@@ -99,6 +117,14 @@ function Section3() {
             trade or eventually convert it into physical gold, our service gives
             you the flexibility to manage your gold investments with ease.
           </p>
+        </div>
+        <div className="d-flex justify-content-center mt-lg-5">
+          <button
+            className="home-btn rounded-pill align-self-start mt-lg-5"
+            ref={buttonRef}
+          >
+            Investment Plans
+          </button>
         </div>
       </div>
     </section>
