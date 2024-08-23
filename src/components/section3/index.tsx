@@ -110,7 +110,7 @@ function Section3() {
             /> */}
           </div>
         </div>
-        <div>
+        <div className="px-xlg-5">
           <p className="w-75 mx-auto px-lg-5 fs-5 px-xlg-5">
             With our platform, you can purchase digital gold that is backed by
             real, physical gold. When you buy digital gold through our website,
