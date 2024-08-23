@@ -20,11 +20,11 @@ function Header() {
   }, []);
   return (
     <nav
-      className={`navbar navbar-expand-lg  pt-lg-5 fixed-top ${
+      className={`navbar navbar-expand-lg  pt-lg-5 fixed-top px-lg-5  ${
         isScroled ? "d-none" : ""
       }`}
     >
-      <div className="container">
+      <div className="container-fluid px-lg-5">
         <a className="navbar-brand" href="#">
           <img src="/logo-gold.svg" className="navbar-logo" alt="Logo" />
         </a>
