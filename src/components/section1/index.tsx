@@ -71,7 +71,7 @@ function Section1() {
           className="row mt-lg-5 pt-lg-5  mx-auto px-lg-5 w-90 gy-3"
           ref={elementRef}
         >
-          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-lg-4">
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center  p-5 p-lg-4">
             <img
               src="/ring22-gold.svg"
               color="red"
@@ -84,7 +84,7 @@ function Section1() {
               alt="Image1"
             />
           </div>
-          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-lg-4">
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4">
             <img
               src="/ring.svg"
               className="img-fluid w-75 align-self-center filter-green hover"
@@ -96,7 +96,7 @@ function Section1() {
               alt="Image1"
             />
           </div>
-          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-lg-4">
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4">
             <img
               src="/neclace-gold.svg"
               className="img-fluid w-75 align-self-center filter-green hover"
@@ -108,7 +108,7 @@ function Section1() {
               alt="Image1"
             />
           </div>
-          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-lg-4">
+          <div className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4">
             <img
               src="/bangle-gold.svg"
               className="img-fluid w-75 align-self-center filter-green hover"

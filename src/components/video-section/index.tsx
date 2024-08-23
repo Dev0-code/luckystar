@@ -56,28 +56,30 @@ function VideoSection() {
         <source type="video/mp4" src="/video.mp4" />
       </video>
 
-      <div className="Home-videoHover d-flex flex-column gap-0" ref={newRef}>
-        <img
-          className="Home-videoHover-img"
-          src="/gold.png"
-          alt="Overlay"
-          ref={imgRef}
-        />
-        <h3 className="banner-text" ref={titleRef}>
-          Making Charge
-        </h3>
-        <div className="banner-subtext" ref={subtextRef}>
-          Craft Gold Jewelery With Zero <br />
-          Making Charges!
+      <div className="container">
+        <div className="Home-videoHover d-flex flex-column gap-0" ref={newRef}>
+          <img
+            className="Home-videoHover-img"
+            src="/gold.png"
+            alt="Overlay"
+            ref={imgRef}
+          />
+          <h3 className="banner-text" ref={titleRef}>
+            Making Charge
+          </h3>
+          <div className="banner-subtext" ref={subtextRef}>
+            Craft Gold Jewelery With Zero <br />
+            Making Charges!
+          </div>
+          <a href="https://digigold.luckystargold.com/" target="_blank">
+            <button
+              className="home-btn rounded-pill align-self-start mt-lg-3"
+              ref={buttonRef}
+            >
+              Visit Store
+            </button>
+          </a>
         </div>
-        <a href="https://digigold.luckystargold.com/" target="_blank">
-          <button
-            className="home-btn rounded-pill align-self-start mt-lg-3"
-            ref={buttonRef}
-          >
-            Visit Store
-          </button>
-        </a>
       </div>
     </div>
   );
