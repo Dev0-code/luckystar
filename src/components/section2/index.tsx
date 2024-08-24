@@ -109,6 +109,10 @@ function Section2() {
                 <button
                   className="home-btn rounded-pill align-self-start "
                   ref={buttonRef}
+                  onClick={() =>
+                    (window.location.href =
+                      "https://www.uploadyours.luckystargold.com/")
+                  }
                 >
                   Send Design
                 </button>

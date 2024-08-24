@@ -126,6 +126,9 @@ function Section3() {
           <button
             className="home-btn rounded-pill align-self-start mt-3 mt-lg-5"
             ref={buttonRef}
+            onClick={() =>
+              (window.location.href = "https://digigold.luckystargold.com/")
+            }
           >
             Investment Plans
           </button>
