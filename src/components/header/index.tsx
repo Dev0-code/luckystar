@@ -43,7 +43,7 @@ function Header() {
         >
           <span className="navbar-toggler-icon"></span>
         </button>
-        <div className="collapse navbar-collapse bg-dark h-100" id="navbarNav">
+        <div className="collapse navbar-collapse bg-lg-dark" id="navbarNav">
           <ul className="navbar-nav flex-grow-1">
             <li className="nav-item ms-lg-auto px-3">
               <a

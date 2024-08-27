@@ -21,3 +21,8 @@
   background-color: #f5d568 !important;
   color: black !important;
 }
+.bg-lg-dark {
+  @media (max-width: 992px) {
+    background-color: rgb(25, 25, 25);
+  }
+}
