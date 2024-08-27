@@ -63,7 +63,7 @@ function Header() {
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
-                href="https://digigold.luckystargold.com/"
+                href="https://store.luckystargold.com/"
                 target="_blank"
               >
                 Store
@@ -72,7 +72,7 @@ function Header() {
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
-                href="https://master.d3idru9xq6bjpt.amplifyapp.com/"
+                href="https://customize.luckystargold.com/"
                 target="_blank"
               >
                 Customization
