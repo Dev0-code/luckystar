@@ -135,7 +135,7 @@ function Section3() {
               window.open("https://digigold.luckystargold.com/", "_blank")
             }
           >
-            Investment Plans
+            Investment In Gold
           </button>
         </div>
       </div>

@@ -3,7 +3,7 @@ import "./style.scss";
 
 const CustomCursor = () => {
   const [position, setPosition] = useState({ x: 0, y: 0 });
-  const [isHoveringLink, setIsHoveringLink] = useState(false);
+  const [isHoveringNav, setIsHoveringNav] = useState(false);
 
   useEffect(() => {
     const handleMouseMove = (event: MouseEvent) => {
@@ -11,14 +11,20 @@ const CustomCursor = () => {
     };
 
     const handleMouseOver = (event: MouseEvent) => {
-      if (event.target instanceof HTMLAnchorElement) {
-        setIsHoveringLink(true);
+      if (
+        event.target instanceof HTMLElement &&
+        (event.target.tagName === "NAV" || event.target.closest(".navbar"))
+      ) {
+        setIsHoveringNav(true);
       }
     };
 
     const handleMouseOut = (event: MouseEvent) => {
-      if (event.target instanceof HTMLAnchorElement) {
-        setIsHoveringLink(false);
+      if (
+        event.target instanceof HTMLElement &&
+        (event.target.tagName === "NAV" || event.target.closest(".navbar"))
+      ) {
+        setIsHoveringNav(false);
       }
     };
 
@@ -33,8 +39,8 @@ const CustomCursor = () => {
     };
   }, []);
 
-  // Conditionally render the custom cursor only when not hovering over a link
-  return !isHoveringLink ? (
+  // Conditionally render the custom cursor only when not hovering over a nav element with the class 'navbar'
+  return !isHoveringNav ? (
     <div
       className="custom-cursor"
       style={{ left: `${position.x}px`, top: `${position.y}px` }}
