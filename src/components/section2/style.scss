@@ -7,8 +7,11 @@
     color: #f5d568 !important;
     font-family: "Gruppo", sans-serif;
     line-height: 4rem;
+    @media (max-width: 992px) {
+      line-height: 3rem;
+    }
   }
-  p{
+  p {
     color: rgb(215, 215, 215);
   }
 }

@@ -89,7 +89,7 @@ function Section2() {
               <h3 className="" ref={titleRef}>
                 Make Your <br /> Own Jwellery
               </h3>
-              <p className="mt-lg-4" ref={paragraphRef}>
+              <p className="mt-3 mt-lg-4" ref={paragraphRef}>
                 If you've ever seen a piece of jewelry in an old photo or online
                 that you wished you could own, now you can make it a reality.
                 Simply send us the image, and we'll craft the jewelry exactly to

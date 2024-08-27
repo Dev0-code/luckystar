@@ -10,9 +10,9 @@ function Footer() {
   return (
     <footer className="py-3 py-lg-5 bg-dark">
       <div className="container">
-        <div className="row">
+        <div className="row gy-3">
           <div className="col-lg-8">
-            <div className="row">
+            <div className="row gy-3">
               <div className="col-lg-4">
                 <img src="/applogo.png" alt="" className="img-fluid" />
                 <div className="d-flex">{/* <FaLinkedinIn /> */}</div>
