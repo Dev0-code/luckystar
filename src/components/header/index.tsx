@@ -26,7 +26,7 @@ function Header() {
     >
       <div className="container-fluid px-lg-5">
         <a className="navbar-brand" href="#">
-          <img src="/logo-gold.svg" className="navbar-logo" alt="Logo" />
+          <img src="/applogo.png" className="navbar-logo" alt="Logo" />
         </a>
         <button
           className="navbar-toggler"
