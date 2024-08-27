@@ -42,8 +42,8 @@ function Section2() {
         ease: "power3.out", // Smooth easing
         scrollTrigger: {
           trigger: buttonRef.current,
-          start: "top 90%", // Trigger animation when element is 70% from the top
-          end: "top 60%", // End when the top of the button is 50% from the top of the viewport
+          start: "top 100%", // Trigger animation when element is 70% from the top
+          end: "top 70%", // End when the top of the button is 50% from the top of the viewport
           scrub: 2, // Smooth animation synced with scroll
         },
       }
@@ -117,18 +117,7 @@ function Section2() {
           </div>
           <div className="col-lg-7">
             <ModelViewer modelUrl="/bracelet.glb" />
-            {/* <div className="row">
-              <div className="col-lg-7">
-              
-              </div>
-              <div className="col-lg-5 d-flex align-items-center">
-                <img
-                  src="/gold-oldpaper.png"
-                  className="img-fluid"
-                  alt="Bracelet"
-                />
-              </div>
-            </div> */}
+           
           </div>
         </div>
       </div>

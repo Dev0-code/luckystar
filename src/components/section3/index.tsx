@@ -53,7 +53,7 @@ function Section3() {
         ease: "power3.out", // Smooth easing
         scrollTrigger: {
           trigger: buttonRef.current,
-          start: "top 80%", // Trigger animation when element is 70% from the top
+          start: "top 100%", // Trigger animation when element is 70% from the top
           end: "top 60%", // End when the top of the button is 50% from the top of the viewport
           scrub: 2, // Smooth animation synced with scroll
         },
