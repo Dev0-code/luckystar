@@ -67,7 +67,7 @@ function Header() {
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
-                href="https://store.luckystargold.com/"
+                href="http://store.luckystargold.com/"
                 target="_blank"
               >
                 Store

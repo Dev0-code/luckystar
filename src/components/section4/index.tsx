@@ -72,60 +72,79 @@ function Section4() {
           Purchase Our Collection
         </h4>
         <div className="row mt-3 mt-lg-5 pt-lg-4">
-          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3  text-center  pt-3 ">
-            <img src="/card-img1.png" className="w-90" alt="Bracelet" />
+          <div
+            className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3  text-center  pt-3 "
+            onClick={() =>
+              window.open(
+                "http://store.luckystargold.com/product/details?pid=8dcc2d12-034b-4b62-916f-b2223ee35cf8&name=RWNCL103",
+                "_blank"
+              )
+            }
+          >
+            <img src="/neclace-image.png" className="w-90" alt="Bracelet" />
             <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
               <span>
-                Halo No.1 – a full <br />
-                set ring.
+                RWNCL103 <br />
+                NECLACE
               </span>
               <span>
-                40 beautiful, colourless, triple excellent cut diamonds set in a
-                slim band of solid gold.
+                Wide range of low weight neclace with zero making offer
+                available. Grab yours.
               </span>
-              <span className="price">$334.55</span>
+              <span className="price">2572.17 AED</span>
+            </div>
+          </div>
+          <div
+            className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 "
+            onClick={() =>
+              window.open(
+                "http://store.luckystargold.com/product/details?pid=9e384bfa-f1a9-4420-91a7-3e686fd1750c&name=22kt%20Gold%20Earrings%20adorned%20with%20Exquisite%20Round%20Gemstones?",
+                "_blank"
+              )
+            }
+          >
+            <img src="/earring-image.png" className="w-90" alt="Bracelet" />
+            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
+              <span>
+                EARRINGS
+                <br />
+                22kt Gold Earrings adorned with Exquisite Round Gemstones
+              </span>
+              <span>
+                22kt Gold Earrings adorned with Exquisite Round Gemstones
+              </span>
+              <span className="price">399.56 AED</span>
+            </div>
+          </div>
+          <div
+            className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 "
+            onClick={() =>
+              window.open(
+                "http://store.luckystargold.com/product/details?pid=960939af-7a47-444d-a36c-e8580e9a624b&name=RWBNG103",
+                "_blank"
+              )
+            }
+          >
+            <img src="/gold-bangles.png" className="w-90" alt="Bracelet" />
+            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
+              <span>
+                RWBNG103 <br />
+                Gold Bangles
+              </span>
+              <span>ZERO MAKING CHARGES WITH STUNNING DESIGN</span>
+              <span className="price">3428.58 AED</span>
             </div>
           </div>
           <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-            <img src="/card-img2.png" className="w-90" alt="Bracelet" />
+            <img src="/ring-gold.png" className="w-90" alt="Bracelet" />
             <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
               <span>
-                Halo No.1 – a full <br />
-                set ring.
+                KIDS RING
+                <br />
+                from "PAMP"
               </span>
-              <span>
-                40 beautiful, colourless, triple excellent cut diamonds set in a
-                slim band of solid gold.
-              </span>
-              <span className="price">$334.55</span>
-            </div>
-          </div>
-          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-            <img src="/card-img3.png" className="w-90" alt="Bracelet" />
-            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
-              <span>
-                Halo No.1 – a full <br />
-                set ring.
-              </span>
-              <span>
-                40 beautiful, colourless, triple excellent cut diamonds set in a
-                slim band of solid gold.
-              </span>
-              <span className="price">$334.55</span>
-            </div>
-          </div>
-          <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-            <img src="/card-img4.png" className="w-90" alt="Bracelet" />
-            <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
-              <span>
-                Halo No.1 – a full <br />
-                set ring.
-              </span>
-              <span>
-                40 beautiful, colourless, triple excellent cut diamonds set in a
-                slim band of solid gold.
-              </span>
-              <span className="price">$334.55</span>
+              <span>KIDS RING</span>
+              <span className="price">324.84 AED</span>
             </div>
           </div>
         </div>
