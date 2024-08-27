@@ -45,13 +45,13 @@ function VideoSection() {
       );
   }, []);
   return (
-    <div className="Home-Parallax1 h-100">
+    <div className="Home-Parallax1">
       <video
         loop
         autoPlay={true}
         playsInline
         muted
-        className="full-width-video align-bottom"
+        className="full-width-video align-bottom" style={{height:'100vh',objectFit:'cover'}}
       >
         <source type="video/mp4" src="/video.mp4" />
       </video>
