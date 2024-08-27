@@ -12,3 +12,6 @@
     display: none;
   }
 }
+a:hover ~ .custom-cursor {
+  display: none;
+}

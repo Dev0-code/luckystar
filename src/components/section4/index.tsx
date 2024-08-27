@@ -68,7 +68,7 @@ function Section4() {
         className="container section-padding"
         style={{ overflow: "hidden" }}
       >
-        <h4 className="text-center fw-bold" ref={textRef}>
+        <h4 className="text-center" ref={textRef}>
           Purchase Our Collection
         </h4>
         <div className="row mt-3 mt-lg-5 pt-lg-4">

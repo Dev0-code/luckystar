@@ -34,6 +34,14 @@ function Footer() {
                   ].map((item, key) => (
                     <li key={key}>{item}</li>
                   ))}
+                  <li>
+                    <a
+                      href="https://auction.luckystargold.com/"
+                      className="text-decoration-none text-light"
+                    >
+                      LSG Auction
+                    </a>
+                  </li>
                 </ul>
               </div>
               <div className="col-lg-4">
@@ -93,7 +101,7 @@ function Footer() {
             </div>
           </div>
         </div>
-        <hr className="text-light"/>
+        <hr className="text-light" />
         <div className="d-flex justify-content-between mt-lg-4">
           <p>Copyright © 2024 Lucky Star Gold LLC | All rights Reserved.</p>
           <p>Terms and conditions Privacy policy and cookies</p>
