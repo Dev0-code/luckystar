@@ -84,7 +84,15 @@ function Section2() {
         style={{ overflow: "hidden" }}
       >
         <div className="row">
-          <div className="col-lg-5 d-flex flex-column justify-content-center">
+          <div
+            className="col-lg-5 d-flex flex-column justify-content-center"
+            onClick={() =>
+              window.open(
+                "https://www.uploadyours.luckystargold.com/",
+                "_blank"
+              )
+            }
+          >
             <div ref={textRef}>
               <h3 className="" ref={titleRef}>
                 Make Your <br /> Own Jwellery
@@ -110,8 +118,10 @@ function Section2() {
                   className="home-btn rounded-pill align-self-start "
                   ref={buttonRef}
                   onClick={() =>
-                    (window.location.href =
-                      "https://www.uploadyours.luckystargold.com/")
+                    window.open(
+                      "https://www.uploadyours.luckystargold.com/",
+                      "_blank"
+                    )
                   }
                 >
                   Send Design
@@ -121,7 +131,6 @@ function Section2() {
           </div>
           <div className="col-lg-7">
             <ModelViewer modelUrl="/bracelet.glb" />
-           
           </div>
         </div>
       </div>

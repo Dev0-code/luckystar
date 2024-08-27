@@ -93,7 +93,12 @@ function Section3() {
               alt="Bracelet"
             /> */}
           </div>
-          <div className="col-lg-4 d-flex justify-content-center">
+          <div
+            className="col-lg-4 d-flex justify-content-center"
+            onClick={() =>
+              window.open("https://digigold.luckystargold.com/", "_blank")
+            }
+          >
             {" "}
             <img
               src="/gold-stone.png"
@@ -127,7 +132,7 @@ function Section3() {
             className="home-btn rounded-pill align-self-start mt-3 mt-lg-5"
             ref={buttonRef}
             onClick={() =>
-              (window.location.href = "https://digigold.luckystargold.com/")
+              window.open("https://digigold.luckystargold.com/", "_blank")
             }
           >
             Investment Plans

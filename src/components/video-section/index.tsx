@@ -51,12 +51,16 @@ function VideoSection() {
         autoPlay={true}
         playsInline
         muted
-        className="full-width-video align-bottom" style={{height:'100vh',objectFit:'cover'}}
+        className="full-width-video align-bottom"
+        style={{ height: "100vh", objectFit: "cover" }}
       >
         <source type="video/mp4" src="/video.mp4" />
       </video>
 
-      <div className="container">
+      <div
+        className="container"
+        onClick={() => window.open("http://store.luckystargold.com/", "_blank")}
+      >
         <div className="Home-videoHover d-flex flex-column gap-0" ref={newRef}>
           <img
             className="Home-videoHover-img"
