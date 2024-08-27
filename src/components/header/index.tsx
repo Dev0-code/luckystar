@@ -91,6 +91,15 @@ function Header() {
                 Digital Gold
               </a>
             </li>
+            <li className="nav-item px-3">
+              <a
+                className="nav-link head-text-color rounded-pill"
+                href="https://auction.luckystargold.com/"
+                target="_blank"
+              >
+                LSG Auction
+              </a>
+            </li>
           </ul>
         </div>
       </div>
