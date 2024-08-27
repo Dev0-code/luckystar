@@ -20,7 +20,7 @@ function Header() {
   }, []);
   return (
     <nav
-      className={`navbar navbar-expand-lg  pt-lg-5 fixed-top px-lg-5  ${
+      className={`navbar navbar-expand-lg  pt-lg-4 fixed-top px-lg-5  ${
         isScroled ? "d-none" : ""
       }`}
     >
