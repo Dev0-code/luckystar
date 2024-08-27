@@ -18,6 +18,10 @@ function Header() {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
+
+  useEffect(() => {
+    require("bootstrap/dist/js/bootstrap.bundle.min.js");
+  }, []);
   return (
     <nav
       className={`navbar navbar-expand-lg  pt-lg-4 fixed-top px-lg-5  ${
@@ -39,9 +43,9 @@ function Header() {
         >
           <span className="navbar-toggler-icon"></span>
         </button>
-        <div className="collapse navbar-collapse" id="navbarNav">
+        <div className="collapse navbar-collapse bg-dark h-100" id="navbarNav">
           <ul className="navbar-nav flex-grow-1">
-            <li className="nav-item ms-auto px-3">
+            <li className="nav-item ms-lg-auto px-3">
               <a
                 className="nav-link  head-text-color rounded-pill"
                 aria-current="page"
