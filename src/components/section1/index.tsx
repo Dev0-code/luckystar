@@ -74,10 +74,7 @@ function Section1() {
           <div
             className="col-lg-3 d-flex justify-content-center box-main align-items-center  p-5 p-lg-4"
             onClick={() =>
-              window.open(
-                "https://customize.luckystargold.com/",
-                "_blank"
-              )
+              window.open("https://customize.luckystargold.com/", "_blank")
             }
           >
             <img
@@ -95,10 +92,7 @@ function Section1() {
           <div
             className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4"
             onClick={() =>
-              window.open(
-                "https://customize.luckystargold.com/",
-                "_blank"
-              )
+              window.open("https://customize.luckystargold.com/", "_blank")
             }
           >
             <img
@@ -115,10 +109,7 @@ function Section1() {
           <div
             className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4"
             onClick={() =>
-              window.open(
-                "https://customize.luckystargold.com/",
-                "_blank"
-              )
+              window.open("https://customize.luckystargold.com/", "_blank")
             }
           >
             <img
@@ -135,10 +126,7 @@ function Section1() {
           <div
             className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4"
             onClick={() =>
-              window.open(
-                "https://customize.luckystargold.com/",
-                "_blank"
-              )
+              window.open("https://customize.luckystargold.com/", "_blank")
             }
           >
             <img
@@ -156,7 +144,7 @@ function Section1() {
         <div className="d-flex justify-content-center mt-3 mt-lg-5">
           <a href="https://customize.luckystargold.com/" target="_blank">
             <button
-              className="home-btn rounded-pill align-self-start "
+              className="home-btn rounded-pill align-self-start common-txt-font"
               ref={buttonRef}
             >
               Customize

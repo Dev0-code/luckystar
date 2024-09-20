@@ -9,7 +9,7 @@ import "./style.scss";
 function Footer() {
   return (
     <footer className="py-3 py-lg-5 bg-dark">
-      <div className="container">
+      <div className="container common-txt-font">
         <div className="row gy-3">
           <div className="col-lg-8">
             <div className="row gy-3">
@@ -18,10 +18,10 @@ function Footer() {
                 <div className="d-flex">{/* <FaLinkedinIn /> */}</div>
               </div>
               <div className="col-lg-4">
-                <span className="fw-bold">Company</span>
+                <span className="fw-bold ">Company</span>
                 <br />
                 <br />
-                <ul className="nav d-flex flex-column gap-2">
+                <ul className="nav d-flex flex-column gap-2 ">
                   {[
                     "About",
                     "Best Price",
@@ -37,7 +37,7 @@ function Footer() {
                   <li>
                     <a
                       href="https://auction.luckystargold.com/"
-                      className="text-decoration-none text-light"
+                      className="text-decoration-none text-light "
                     >
                       LSG Auction
                     </a>
@@ -45,10 +45,10 @@ function Footer() {
                 </ul>
               </div>
               <div className="col-lg-4">
-                <span className="fw-bold">Assistance</span>
+                <span className="fw-bold ">Assistance</span>
                 <br />
                 <br />
-                <ul className="nav d-flex flex-column gap-2">
+                <ul className="nav d-flex flex-column gap-2 ">
                   {[
                     "Check Warranty Status",
                     "Store Locator",
@@ -67,20 +67,20 @@ function Footer() {
           <div className="col-lg-4">
             <div className="row">
               <div className="col-lg-6">
-                <span className="fw-bold">Publications</span>
+                <span className="fw-bold ">Publications</span>
                 <br />
                 <br />
-                <ul className="nav d-flex flex-column gap-2">
+                <ul className="nav d-flex flex-column gap-2 ">
                   {["Newsletter", "Tell Us More", "Share"].map((item, key) => (
                     <li key={key}>{item}</li>
                   ))}
                 </ul>
               </div>
               <div className="col-lg-6">
-                <span className="fw-bold">Publications</span>
+                <span className="fw-bold ">Publications</span>
                 <br />
                 <br />
-                <ul className="nav d-flex flex-column gap-2">
+                <ul className="nav d-flex flex-column gap-2 ">
                   {["LSG Digital Gold", "LSG 3D Studio"].map((item, key) => (
                     <li key={key}>{item}</li>
                   ))}
@@ -88,7 +88,7 @@ function Footer() {
                 <br />
                 <br />
                 <br />
-                <span className="fw-bold">Payment Methods</span>
+                <span className="fw-bold ">Payment Methods</span>
                 <div className="d-flex mt-lg-3 gap-2">
                   <FaCcVisa size={22} />
                   <FaCcMastercard size={22} />
@@ -102,7 +102,7 @@ function Footer() {
           </div>
         </div>
         <hr className="text-light" />
-        <div className="d-flex justify-content-between mt-lg-4">
+        <div className="d-flex justify-content-between mt-lg-4 ">
           <p>Copyright © 2024 Lucky Star Gold LLC | All rights Reserved.</p>
           <p>Terms and conditions Privacy policy and cookies</p>
         </div>

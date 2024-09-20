@@ -43,11 +43,14 @@ function Header() {
         >
           <span className="navbar-toggler-icon"></span>
         </button>
-        <div className="collapse navbar-collapse bg-lg-dark" id="navbarNav">
+        <div
+          className="collapse navbar-collapse bg-lg-dark common-txt-font"
+          id="navbarNav"
+        >
           <ul className="navbar-nav flex-grow-1">
             <li className="nav-item ms-lg-auto px-3">
               <a
-                className="nav-link  head-text-color rounded-pill"
+                className="nav-link  head-text-color rounded-pill "
                 aria-current="page"
                 href="https://digigold.luckystargold.com/about"
                 target="_blank"
@@ -73,7 +76,7 @@ function Header() {
                 Store
               </a>
             </li>
-            <li className="nav-item px-3">
+            <li className="nav-item px-3 ">
               <a
                 className="nav-link head-text-color rounded-pill"
                 href="https://customize.luckystargold.com/"

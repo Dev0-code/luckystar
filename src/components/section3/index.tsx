@@ -64,7 +64,7 @@ function Section3() {
     <section className="section-3">
       <div
         ref={imgRef}
-        className="section-padding"
+        className="section-padding common-txt-font"
         style={{ overflow: "hidden" }}
       >
         <div className="row mx-0">

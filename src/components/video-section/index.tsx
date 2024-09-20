@@ -77,7 +77,7 @@ function VideoSection() {
           </div>
           <a href="http://store.luckystargold.com/" target="_blank">
             <button
-              className="home-btn rounded-pill align-self-start mt-lg-3"
+              className="home-btn rounded-pill align-self-start mt-lg-3 common-txt-font"
               ref={buttonRef}
             >
               Visit Store

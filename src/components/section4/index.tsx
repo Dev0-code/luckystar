@@ -62,7 +62,7 @@ function Section4() {
     );
   }, []);
   return (
-    <section className="section-4">
+    <section className="section-4 common-txt-font">
       <div
         ref={imgRef}
         className="container section-padding"
