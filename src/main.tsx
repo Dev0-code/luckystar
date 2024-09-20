@@ -11,7 +11,7 @@ function Main() {
           of gold.
         </p>
         <div className="d-flex justify-content-center">
-          <button className="btn border">Visit Store</button>
+          <button className="btn border  common-txt-font">Visit Store</button>
         </div>
       </section>
       <section>
@@ -19,7 +19,7 @@ function Main() {
       </section>
       <section>
         <div className="row mx-0">
-          <div className="col-lg-6" style={{backgroundImage:img1}}>
+          <div className="col-lg-6" style={{ backgroundImage: img1 }}>
             <h2>dkdkdk</h2>
             {/* <img src={img1} alt="" className="w-100" /> */}
           </div>
