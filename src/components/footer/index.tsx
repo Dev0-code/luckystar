@@ -1,14 +1,14 @@
-import React from "react";
-import { FaLinkedinIn } from "react-icons/fa";
-import { FaCcVisa } from "react-icons/fa";
-import { FaCcMastercard } from "react-icons/fa";
-import { FaCcPaypal } from "react-icons/fa";
-import { FaCcApplePay } from "react-icons/fa";
+import {
+  FaCcApplePay,
+  FaCcMastercard,
+  FaCcPaypal,
+  FaCcVisa,
+} from "react-icons/fa";
 import "./style.scss";
 
 function Footer() {
   return (
-    <footer className="py-3 py-lg-5 bg-dark">
+    <footer className="py-3 py-lg-5 bg-black">
       <div className="container common-txt-font">
         <div className="row gy-3">
           <div className="col-lg-8">
@@ -90,10 +90,10 @@ function Footer() {
                 <br />
                 <span className="fw-bold ">Payment Methods</span>
                 <div className="d-flex mt-lg-3 gap-2">
-                  <FaCcVisa size={22} />
-                  <FaCcMastercard size={22} />
-                  <FaCcPaypal size={22} />
-                  <FaCcApplePay size={22} />
+                  <FaCcVisa size={22} color="white" />
+                  <FaCcMastercard size={22} color="white" />
+                  <FaCcPaypal size={22} color="white" />
+                  <FaCcApplePay size={22} color="white" />
                 </div>
                 <br />
                 <br />
@@ -102,7 +102,7 @@ function Footer() {
           </div>
         </div>
         <hr className="text-light" />
-        <div className="d-flex justify-content-between mt-lg-4 ">
+        <div className="d-flex justify-content-between mt-lg-4">
           <p>Copyright © 2024 Lucky Star Gold LLC | All rights Reserved.</p>
           <p>Terms and conditions Privacy policy and cookies</p>
         </div>
