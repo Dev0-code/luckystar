@@ -2,11 +2,19 @@ import React, { useEffect, useRef } from "react";
 import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+// import VideoSection from "../video-section";
+import { Col, Container, Row } from "react-bootstrap";
 gsap.registerPlugin(ScrollTrigger);
 function Section1() {
   const imgRef = useRef(null);
   const elementRef = useRef(null);
   const buttonRef = useRef(null);
+  const staticOrnamants = [
+    "/bangle.png",
+    "/chainn.png",
+    "/neclease.png",
+    "thickbangle.png",
+  ];
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -59,98 +67,120 @@ function Section1() {
   }, []);
   return (
     <section className="section-1">
-      <div
-        className="container section-padding"
-        ref={imgRef}
-        style={{ overflow: "hidden" }}
+      {" "}
+      <video
+        loop
+        autoPlay={true}
+        playsInline
+        muted
+        className="full-width-video align-bottom"
+        style={{ height: "100vh", objectFit: "cover", width: "100%" }}
       >
-        <h3 className="text-center section-1-title">
-          Customize Our <br className="d-none d-lg-block" /> Collection
-        </h3>
-        <div
-          className="row mt-lg-5 pt-lg-5  mx-auto px-lg-5 w-90 gy-3"
-          ref={elementRef}
-        >
-          <div
-            className="col-lg-3 d-flex justify-content-center box-main align-items-center  p-5 p-lg-4"
-            onClick={() =>
-              window.open("https://customize.luckystargold.com/", "_blank")
-            }
-          >
-            <img
-              src="/ring22-gold.svg"
-              color="red"
-              className="img-fluid w-75 align-self-center filter-green hover"
-              alt="Image1"
-            />
-            <img
-              src="/img11.png"
-              className="img-fluid w-75 align-self-center  filter-green active"
-              alt="Image1"
-            />
-          </div>
-          <div
-            className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4"
-            onClick={() =>
-              window.open("https://customize.luckystargold.com/", "_blank")
-            }
-          >
-            <img
-              src="/ring.svg"
-              className="img-fluid w-75 align-self-center filter-green hover"
-              alt="Image1"
-            />
-            <img
-              src="/ring.png"
-              className="img-fluid w-75 align-self-center filter-green active"
-              alt="Image1"
-            />
-          </div>
-          <div
-            className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4"
-            onClick={() =>
-              window.open("https://customize.luckystargold.com/", "_blank")
-            }
-          >
-            <img
-              src="/neclace-gold.svg"
-              className="img-fluid w-75 align-self-center filter-green hover"
-              alt="Image1"
-            />
-            <img
-              src="/img33.png"
-              className="img-fluid w-75 align-self-center filter-green active"
-              alt="Image1"
-            />
-          </div>
-          <div
-            className="col-lg-3 d-flex justify-content-center box-main align-items-center p-5 p-lg-4"
-            onClick={() =>
-              window.open("https://customize.luckystargold.com/", "_blank")
-            }
-          >
-            <img
-              src="/bangle-gold.svg"
-              className="img-fluid w-75 align-self-center filter-green hover"
-              alt="Image1"
-            />
-            <img
-              src="/img44.png"
-              className="img-fluid w-75 align-self-center filter-green active"
-              alt="Image1"
-            />
-          </div>
-        </div>
-        <div className="d-flex justify-content-center mt-3 mt-lg-5">
-          <a href="https://customize.luckystargold.com/" target="_blank">
-            <button
-              className="home-btn rounded-pill align-self-start common-txt-font"
-              ref={buttonRef}
-            >
-              Customize
-            </button>
-          </a>
-        </div>
+        <source src="/VideoSection2.mov" type="video/mp4" />
+        {/* Your browser does not support the video tag. */}
+      </video>
+      <div className="section1-bg">
+        <Container>
+          <Row>
+            {/* <div className="home-part-section1"> */}
+            <div className="ornamans-page">
+              <h3 className="text-center  d-none d-lg-block section-1-title">
+                Customize Our Collection
+              </h3>
+              <br />
+              {/* 1 */}
+              <div className="ornamans">
+                <div
+                  className="  ornamans-1 "
+                  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }
+                >
+                  <img
+                    src="/ring22-gold.svg"
+                    color="red"
+                    className="img-fluid w-75 filter-green hover"
+                    alt="Image1"
+                  />
+                </div>
+                {/* 2 */}
+                <div
+                  className="ornamans-1 "
+                  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }
+                >
+                  <img
+                    src="/ring.svg"
+                    className="img-fluid w-75 align-self-center filter-green hover"
+                    alt="Image1"
+                  />
+                </div>
+                {/* 3 */}
+                <div
+                  className="ornamans-1 "
+                  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }
+                >
+                  <img
+                    src="/neclace-gold.svg"
+                    className="img-fluid w-75 align-self-center filter-green hover"
+                    alt="Image1"
+                  />
+                </div>
+                {/* 4 */}
+                <div
+                  className="ornamans-1 "
+                  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }
+                >
+                  <img
+                    src="/bangle-gold.svg"
+                    className="img-fluid w-75 align-self-center filter-green hover"
+                    alt="Image1"
+                  />
+                </div>
+              </div>
+            </div>
+            {/* </div> */}
+          </Row>
+          <Row>
+            {staticOrnamants.map((item, key) => (
+              <Col xs={12} md={3}>
+                <div className="oranamens-img">
+                  <div className="orrnamans-img-div">
+                    <img src={item} alt="" className="ornaments_static" />
+                  </div>
+                </div>
+              </Col>
+            ))}
+            <br />
+            <br />
+            <div className=" custemize-btn    mt-3 mt-lg-5">
+              <a href="https://customize.luckystargold.com/" target="_blank">
+                <button className="defult-btn " ref={buttonRef}>
+                  Customize jewellery
+                </button>
+              </a>
+            </div>
+          </Row>
+
+          {/* <div className="container" style={{ overflow: "hidden", color: "red" }}> */}
+        </Container>
       </div>
     </section>
   );

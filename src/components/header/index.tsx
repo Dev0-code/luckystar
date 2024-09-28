@@ -24,9 +24,8 @@ function Header() {
   }, []);
   return (
     <nav
-      className={`navbar navbar-expand-lg  pt-lg-4 fixed-top px-lg-5  ${
-        isScroled ? "d-none" : ""
-      }`}
+      className={`navbar navbar-expand-lg  pt-lg-4 fixed-top px-lg-5  
+    `}
     >
       <div className="container-fluid px-lg-5">
         <a className="navbar-brand" href="#">
@@ -52,10 +51,10 @@ function Header() {
               <a
                 className="nav-link  head-text-color rounded-pill "
                 aria-current="page"
-                href="https://digigold.luckystargold.com/about"
+                href="https://customize.luckystargold.com/"
                 target="_blank"
               >
-                About
+                Customization
               </a>
             </li>
             <li className="nav-item px-3">
@@ -73,18 +72,10 @@ function Header() {
                 href="http://store.luckystargold.com/"
                 target="_blank"
               >
-                Store
+                Store Gold
               </a>
             </li>
-            <li className="nav-item px-3 ">
-              <a
-                className="nav-link head-text-color rounded-pill"
-                href="https://customize.luckystargold.com/"
-                target="_blank"
-              >
-                Customization
-              </a>
-            </li>
+
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
@@ -97,10 +88,10 @@ function Header() {
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
-                href="https://auction.luckystargold.com/"
+                href="https://customize.luckystargold.com/"
                 target="_blank"
               >
-                LSG Auction
+                Creat My Own
               </a>
             </li>
           </ul>

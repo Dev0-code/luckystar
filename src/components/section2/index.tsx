@@ -6,6 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ModelViewer from "../3d/view";
 import { BraceletModel } from "../3d/Bracelet";
 import { Canvas } from "@react-three/fiber";
+import { Container, Row, Col } from "react-bootstrap";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
   const imgRef = useRef(null);
@@ -78,7 +79,100 @@ function Section2() {
   }, []);
   return (
     <section className="section-2">
+      <video
+        loop
+        autoPlay={true}
+        playsInline
+        muted
+        className="full-width-video align-bottom"
+        style={{ height: "100vh", objectFit: "cover", width: "100%" }}
+      >
+        <source src="/section2bgvideo.mp4" type="video/mp4" />
+        {/* Your browser does not support the video tag. */}
+      </video>
       <div
+        className="sectin2-div"
+        onClick={() =>
+          window.open("https://www.uploadyours.luckystargold.com/", "_blank")
+        }
+      >
+        <Container>
+          <Row>
+            <div className="heading-div">
+              <h3>MAKE YOUR OWN JELLERY</h3>
+            </div>
+            <Col xs={12} md={6}>
+              <div className="main-img1">
+                <video
+                  loop
+                  autoPlay={true}
+                  playsInline
+                  muted
+                  className="full-width-video align-bottom"
+                  style={{ height: "75vh", objectFit: "cover", width: "100%" }}
+                >
+                  <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </Col>
+            <Col xs={12} md={6}>
+              <div className="main-img2">
+                <div className="text-div">
+                  <h2>Lets see how you can make your own</h2>
+                  <p>
+                    If you've ever seen a piece of Jewellery in an old photo or
+                    online that you wished you could own, now you can make it a
+                    reality. Simply send us the image, and we'll craft the
+                    Jewellery exactly to your liking.{" "}
+                  </p>
+
+                  <p>
+                    Whether it's a vintage design, a modern piece, or something
+                    entirely unique, we'll bring your vision to life, ensuring
+                    it fits your style and needs perfectly.
+                  </p>
+
+                  <p>
+                    With our custom service, you can wear the Jewellery you've
+                    always dreamed of, tailored just for you.
+                  </p>
+                </div>
+                <br />
+                <div className="sub-img-in-main-div">
+                  <img
+                    src="/ladyphoto.png"
+                    // color="red"
+                    className="img-fluid h-100 w-50 filter-green hover"
+                    alt=""
+                  />
+                  <img
+                    src="/ladyphoto2.png"
+                    // color="red"
+                    className="img-fluid  h-100 w-50 filter-green hover"
+                    alt=""
+                  />
+                </div>
+                <div className="section2-btn  mt-3 mt-lg-5">
+                  <a
+                    href="https://customize.luckystargold.com/"
+                    target="_blank"
+                  >
+                    <button className="defult-btn " ref={buttonRef}>
+                      Send Your Design
+                    </button>
+                  </a>
+                  <div className="last-text">
+                    Have a design in mind? Share it with us, and we'll get back
+                    to you shortly!
+                  </div>
+                </div>
+              </div>
+            </Col>
+          </Row>
+        </Container>
+      </div>
+
+      {/* <div
         ref={imgRef}
         className="container section-padding"
         style={{ overflow: "hidden" }}
@@ -133,7 +227,7 @@ function Section2() {
             <ModelViewer modelUrl="/bracelet.glb" />
           </div>
         </div>
-      </div>
+      </div> */}
     </section>
   );
 }

@@ -12,7 +12,7 @@ import VideoSection from "./components/video-section";
 function App() {
   return (
     <>
-      <CustomCursor />
+      {/* <CustomCursor /> */}
       <Header />
       <VideoSection />
       <main className="bg-dark">
@@ -20,9 +20,9 @@ function App() {
         <Section2 />
         <Section3 />
         <Section4 />
-        <Section5 />
+        {/* <Section5 /> */}
       </main>
-      <hr className="text-white" />
+      {/* <hr className="text-white" /> */}
       <Footer />
     </>
   );

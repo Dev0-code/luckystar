@@ -1,7 +1,25 @@
 .section-2 {
-  height: 100%;
-  background-color: black;
-  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  // background-color: green;
+  // background-size: cover;
+  position: relative;
+  z-index: 999;
+}
+.sectin2-div {
+  width: 100%;
+  height: 95vh;
+  position: absolute;
+  top: 2%;
+}
+.heading-div {
+  width: 100%;
+  height: 10vh;
+  // background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   h3 {
     font-size: 4rem;
     color: #f5d568 !important;
@@ -11,13 +29,65 @@
       line-height: 3rem;
     }
   }
-  p {
-    // color: rgb(215, 215, 215);
-    color: white;
+}
+.main-img1 {
+  width: 100%;
+  height: 66vh;
+  object-fit: cover;
+  // background-color: red;
+}
+.main-img2 {
+  width: 100%;
+  height: 75vh;
+  object-fit: cover;
+  // background-color: rgb(139, 9, 30);
+}
+.text-div {
+  width: 100%;
+  height: 25vh;
+  // background-color: rgb(1, 249, 203);
+  h2 {
+    font-size: 24px;
+    color: #f5d568 !important;
+    font-family: "Gruppo", sans-serif;
+    font-weight: 400;
+    // line-height: 4rem;
   }
 }
-.section-2-title {
-  font-size: 5rem;
-  color: #f5d568 !important;
-  font-family: "Gruppo", sans-serif;
+p {
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
 }
+.sub-img-in-main-div {
+  width: 100%;
+  height: 37.5vh;
+  display: flex;
+  gap: 10px;
+  object-fit: fill;
+  // background-color: blue;
+}
+.section2-btn {
+  width: 100%;
+  // background-color: red;
+  // position: absolute;
+  // bottom: 7%;
+  // left: 0%;
+  display: flex;
+  gap: 15px;
+  align-items: end;
+  // justify-content: end;
+}
+.last-text {
+  color: white;
+}
+// p {
+//   // color: rgb(215, 215, 215);
+//   color: white;
+// }
+
+// .section-2-title {
+//   font-size: 5rem;
+//   color: #f5d568 !important;
+//   font-family: "Gruppo", sans-serif;
+// }

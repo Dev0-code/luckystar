@@ -3,38 +3,73 @@
   width: 100%;
   z-index: 999;
   font-size: 3rem;
+  overflow: hidden;
   //   height: 100vh;
   video {
     width: 100%;
     position: relative;
   }
 }
-.Home-videoHover {
+.homepage-video {
+  width: 100%;
+  height: 100vh;
   position: absolute;
-  top: 25%;
-  left: 10rem;
+  // left: 10%;
+  top: 7%;
+  // background-color: orange;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  // align-content: center;
+  justify-content: center;
+}
+
+.Home-videoHover {
+  width: 50%;
+  height: 80vh;
+  // background-color: blue;
 
   @media (max-width: 992px) {
     left: 3rem;
     top: 20%;
   }
-  img {
-    width: 20rem;
-    @media (max-width: 992px) {
-      width: 9rem;
+  .img1 {
+    width: 100%;
+    // background-color: green;
+    // object-fit: cover;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    justify-content: center;
+  }
+  .Home-videoHover-img {
+    width: 35rem;
+  }
+  .Home-videoHover-img2 {
+    position: absolute;
+    top: 30%;
+    left: 46%;
+    width: 15rem;
+    @media screen and (max-width: 992px) {
+      position: absolute;
+      left: 40%;
     }
   }
 }
 .banner-text {
+  margin-top: 25px;
   font-family: "Gruppo", sans-serif;
-  color: #f5d568 !important;
+  color: #f5d568;
+  // background-color: green;
   font-weight: 400;
-  width: 100%;
-  font-size: 5rem;
+  // margin-top: 15px;
 
-  @media (max-width: 992px) {
+  text-align: center;
+  // width: 100%;
+  font-size: 4rem;
+
+  @media (max-width: 1160px) {
     font-size: 3rem;
-    line-height: 3rem;
   }
 }
 .banner-subtext {
@@ -44,8 +79,40 @@
   font-weight: 500;
   width: 100%;
   line-height: 3rem;
-  @media (max-width: 992px) {
-    font-size: 1.5rem;
-    line-height: 2rem;
+  text-align: center;
+
+  @media (max-width: 1160px) {
+    font-size: 2rem;
   }
+}
+.button-div {
+  width: 100%;
+  text-align: center;
+  // background-color: rgb(207, 3, 253);
+}
+
+// .home-page-btn {
+//   // margin-top: 0%;
+//   width: 200px;
+//   height: 50px;
+//   font-size: 16px;
+//   border-radius: 8px;
+//   border: 2px solid #f5d568;
+//   background-color: #f5d56833;
+//   color: white;
+//   cursor: pointer;
+//   // @media (max-width: 1460px) {
+//   //   font-size: 10px;
+//   // }
+// }
+.vist-btn {
+  width: 100%;
+  // background-color: green;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home-page-btn:hover {
+  background-color: #f5d568;
+  color: black;
 }

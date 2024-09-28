@@ -54,39 +54,59 @@ function VideoSection() {
         className="full-width-video align-bottom"
         style={{ height: "100vh", objectFit: "cover" }}
       >
-        <source type="video/mp4" src="/video.mp4" />
+        <source type="video/mp4" src="/goldround.mp4" />
       </video>
+      <div className="container-fluid">
+        <div
+          className="  homepage-video"
+          onClick={() =>
+            window.open("http://store.luckystargold.com/", "_blank")
+          }
+        >
+          <div className="Home-videoHover" ref={newRef}>
+            <div className="img1">
+              <img
+                className="Home-videoHover-img"
+                src="rawgold.png"
+                alt="Overlay"
+                // ref={imgRef}
+              />
+            </div>
+            <img
+              className="Home-videoHover-img2"
+              src="/gold.png"
+              alt="Overlay"
+              ref={imgRef}
+              // style={{ width: "280px" }}
+            />
+            {/* <br /> */}
 
-      <div
-        className="container"
-        onClick={() => window.open("http://store.luckystargold.com/", "_blank")}
-      >
-        <div className="Home-videoHover d-flex flex-column gap-0" ref={newRef}>
-          <img
-            className="Home-videoHover-img"
-            src="/gold.png"
-            alt="Overlay"
-            ref={imgRef}
-          />
-          <h3 className="banner-text" ref={titleRef}>
-            Making Charge
-          </h3>
-          <div className="banner-subtext" ref={subtextRef}>
-            Craft Gold Jewelery With Zero <br />
-            Making Charges!
-          </div>
-          <a href="http://store.luckystargold.com/" target="_blank">
-            <button
-              className="home-btn rounded-pill align-self-start mt-lg-3 common-txt-font"
+            <h3 className="banner-text" ref={titleRef}>
+              Making Charge
+            </h3>
+            <div className="banner-subtext" ref={subtextRef}>
+              Craft Gold Jewelery With <br />
+              Zero Making Charges!
+              <br />
+            </div>
+            <div className=" vist-btn  mt-3 mt-lg-5">
+              <a href="https://customize.luckystargold.com/" target="_blank">
+                <button className="defult-btn " ref={buttonRef}>
+                  Vist store
+                </button>
+              </a>
+            </div>
+            {/* <button
+              className="home-page-btn common-txt-font "
+              // className="home-page-btn rounded-pill align-self-start mt-lg-3 common-txt-font"
               ref={buttonRef}
             >
               Visit Store
-            </button>
-          </a>
+            </button> */}
+          </div>
         </div>
       </div>
     </div>
   );
 }
-
 export default VideoSection;
