@@ -1,70 +1,94 @@
 .section-1 {
   height: 100vh;
   position: relative;
-  overflow: hidden;
-  z-index: 999;
+  // overflow: hidden;
+  // z-index: 999;
   font-size: 3rem;
-  // background-image: url("../../../public/bgimg.png");
   background-size: cover;
 }
 .section1-bg {
   width: 100%;
+  height: 100vh;
   overflow: hidden;
   // background-color: green;
   display: flex;
+  // align-items: center;
+  // justify-content: center;
   flex-direction: column;
   position: absolute;
-  top: 2%;
+  top:2%;
 }
-.home-part-section1 {
+.ornamans-mai-div{
   width: 100%;
-  height: 100vh;
-  position: absolute;
-  // left: 10%;
-  top: 0%;
-  // background-color: orange;
-  display: flex;
+  height: 30vh;
+  // background-color: red;
+  display: flex;  
+  // justify-content: ;
+  // align-items: center;
 }
 
-.section-1-title {
-  font-size: 6rem;
-  color: #f5d568 !important;
-  line-height: 5rem;
-  font-family: "Gruppo", sans-serif;
-  @media (max-width: 992px) {
-    font-size: 3rem;
-    line-height: 3rem;
-  }
-}
-.ornamans-page {
-  width: 100%;
-  height: 80vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  // background-color: violet;
-}
+// .home-part-section1 {
+//   width: 100%;
+//   height: 100vh;
+//   position: absolute;
+//   // left: 10%;
+//   top: 0%;
+//   background-color: orange;
+//   display: flex;
+// }
+
+// .section-1-title {
+//   font-size: 6rem;
+//   color: #f5d568 !important;
+//   line-height: 5rem;
+//   font-family:Cinzel Decorative;
+//   @media (max-width: 992px) {
+//     font-size: 3rem;
+//     line-height: 3rem;
+//   }
+// }
+// .ornamans-page {
+//   width: 100%;
+//   height: 80vh;
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   background-color: violet;
+// }
 .ornamans {
-  width: 90%;
+  width: 100%;
   // height: 0vh;
   display: flex;
-  justify-content: space-between;
+  // justify-content: space-between;
   align-items: center;
   // background-color: orange;
 }
-.ornamans-1 {
-  // padding-left: 15px;
-  width: 30%;
-  // height: 300px;
-  // background-color: green;
-}
-.ornamans-1:hover {
-  transition: all 0.1s ease;
-  opacity: 1;
-  transform: scale(1.09);
+// .ornamans-1 {
+//   // padding-left: 15px;
+//   width: 100%;
+//   height: 30vh;
+//   object-fit: cover;
+//   // height: 300px;
+//   // display: flex;
+//   background-color: green;
+// }
+// .ornamans-1:hover {
+//   transition: all 0.1s ease;
+//   opacity: 1;
+//   transform: scale(1.09);
+// }
+.ornamans-imgg{
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 5px;
+  // background-color: orange;
+
 }
 .oranamens-img {
-  width: 80%;
+  width: 25%;
   position: absolute;
   top: 50%;
   display: flex;
@@ -73,7 +97,7 @@
   // background-color: yellow;
 }
 
-.custemize-btn {
+.custemize-btn  {
   width: 100%;
   // height: 5vh;
   position: absolute;
@@ -99,16 +123,16 @@
   color: black;
 }
 
-.box-main {
-  .hover {
-    display: none;
-  }
-  &:hover .active {
-    display: none;
-  }
+// .box-main {
+//   .hover {
+//     display: none;
+//   }
+//   &:hover .active {
+//     display: none;
+//   }
 
-  &:hover .hover {
-    display: block;
-    scale: 1.1;
-  }
-}
+//   &:hover .hover {
+//     display: block;
+//     scale: 1.1;
+//   }
+// }

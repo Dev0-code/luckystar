@@ -17,7 +17,7 @@ import {
 function Footer() {
   return (
     <footer className="main-div">
-      <div>
+      <div >
         <Container>
           <Row>
             <Col xs={12} md={3}>

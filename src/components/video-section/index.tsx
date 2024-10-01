@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from "react";
 import "./style.scss";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Container } from "react-bootstrap";
 gsap.registerPlugin(ScrollTrigger);
 
 function VideoSection() {
@@ -40,11 +41,12 @@ function VideoSection() {
       .fromTo(
         buttonRef.current,
         { y: 0, opacity: 1 },
-        { y: -60, opacity: 1, duration: 1, ease: "power3.out" },
+        { y: -15, opacity: 1, duration: 1, ease: "power3.out" },
         "-=0.8"
       );
   }, []);
   return (
+// 
     <div className="Home-Parallax1">
       <video
         loop
@@ -56,7 +58,7 @@ function VideoSection() {
       >
         <source type="video/mp4" src="/goldround.mp4" />
       </video>
-      <div className="container-fluid">
+     <Container>
         <div
           className="  homepage-video"
           onClick={() =>
@@ -77,25 +79,18 @@ function VideoSection() {
               src="/gold.png"
               alt="Overlay"
               ref={imgRef}
-              // style={{ width: "280px" }}
+            
             />
-            {/* <br /> */}
+          
 
-            <h3 className="banner-text" ref={titleRef}>
+            <h3>
               Making Charge
             </h3>
-            <div className="banner-subtext" ref={subtextRef}>
+            <h4 >
               Craft Gold Jewelery With <br />
               Zero Making Charges!
-              <br />
-            </div>
-            <div className=" vist-btn  mt-3 mt-lg-5">
-              <a href="https://customize.luckystargold.com/" target="_blank">
-                <button className="defult-btn " ref={buttonRef}>
-                  Vist store
-                </button>
-              </a>
-            </div>
+            </h4>
+         
             {/* <button
               className="home-page-btn common-txt-font "
               // className="home-page-btn rounded-pill align-self-start mt-lg-3 common-txt-font"
@@ -105,7 +100,17 @@ function VideoSection() {
             </button> */}
           </div>
         </div>
-      </div>
+
+       
+          
+        </Container>
+        <div className=" vist-btn  mt-3 mt-lg-5">
+              <a href="https://customize.luckystargold.com/" target="_blank">
+                <button className="defult-btn " ref={buttonRef}>
+                  Vist store
+                </button>
+              </a>
+            </div>
     </div>
   );
 }

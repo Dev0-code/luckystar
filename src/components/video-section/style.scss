@@ -1,34 +1,70 @@
+
+
 .Home-Parallax1 {
   position: relative;
   width: 100%;
+  height: 100vh;
   z-index: 999;
   font-size: 3rem;
   overflow: hidden;
-  //   height: 100vh;
+  max-width: 100%; 
   video {
     width: 100%;
     position: relative;
   }
-}
+} 
+
 .homepage-video {
   width: 100%;
   height: 100vh;
   position: absolute;
-  // left: 10%;
-  top: 7%;
-  // background-color: orange;
+  left: 0%;
+  top: 5%;
+  // background-color: blue;
   display: flex;
   flex-direction: column;
   align-items: center;
   // align-content: center;
   justify-content: center;
+  h3{
+    font-family:CinzelDecorative-Black;
+    color: #f5d568;
+    // background-color: green;
+    font-weight: 400;
+    text-align: center;
+    font-size: 4.5rem;
+    @media (max-width: 1160px) {
+      font-size: 4rem;
+    }
+  }
+  h4{
+    font-family:Cinzel Decorative;
+    color: #f5d568 !important;
+    font-size: 2rem;
+    font-weight: 500;
+    font-family:Cinzel Decorative;
+    width: 100%;
+    line-height: 3rem;
+    // background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    @media (max-width: 1160px) {
+      font-size: 2rem;
+   
+    }
+    @media (max-width:992px) {
+      font-size: 1.5rem;
+   
+    }
+  }
 }
 
 .Home-videoHover {
   width: 50%;
   height: 80vh;
   // background-color: blue;
-
   @media (max-width: 992px) {
     left: 3rem;
     top: 20%;
@@ -43,74 +79,38 @@
     justify-content: center;
   }
   .Home-videoHover-img {
-    width: 35rem;
+    width: 30rem;
+    // background-color: green;
   }
   .Home-videoHover-img2 {
     position: absolute;
-    top: 30%;
-    left: 46%;
-    width: 15rem;
+    top: 25%;
+    left: 44%;
+    width: 14rem;
+    // background-color: yellow;
     @media screen and (max-width: 992px) {
       position: absolute;
       left: 40%;
     }
   }
 }
-.banner-text {
-  margin-top: 25px;
-  font-family: "Gruppo", sans-serif;
-  color: #f5d568;
-  // background-color: green;
-  font-weight: 400;
-  // margin-top: 15px;
 
-  text-align: center;
-  // width: 100%;
-  font-size: 4rem;
 
-  @media (max-width: 1160px) {
-    font-size: 3rem;
-  }
-}
-.banner-subtext {
-  font-family: "Gruppo", sans-serif;
-  color: #f5d568 !important;
-  font-size: 3rem;
-  font-weight: 500;
-  width: 100%;
-  line-height: 3rem;
-  text-align: center;
 
-  @media (max-width: 1160px) {
-    font-size: 2rem;
-  }
-}
-.button-div {
-  width: 100%;
-  text-align: center;
-  // background-color: rgb(207, 3, 253);
-}
 
-// .home-page-btn {
-//   // margin-top: 0%;
-//   width: 200px;
-//   height: 50px;
-//   font-size: 16px;
-//   border-radius: 8px;
-//   border: 2px solid #f5d568;
-//   background-color: #f5d56833;
-//   color: white;
-//   cursor: pointer;
-//   // @media (max-width: 1460px) {
-//   //   font-size: 10px;
-//   // }
-// }
+
 .vist-btn {
   width: 100%;
   // background-color: green;
   display: flex;
   align-items: center;
   justify-content: center;
+  position: absolute;
+  bottom: 15%;
+  left: 0%;
+  @media screen and (max-width:1160px) {
+    bottom: 10%;
+  }
 }
 .home-page-btn:hover {
   background-color: #f5d568;

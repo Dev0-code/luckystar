@@ -35,7 +35,7 @@ function Section2() {
 
     gsap.fromTo(
       buttonRef.current,
-      { x: "100%", opacity: 0 }, // Start 30% to the left with opacity 0
+      { x: "70%", opacity: 0 }, // Start 30% to the left with opacity 0
       {
         x: "0%", // End at the original position
         opacity: 1, // Fully visible
@@ -118,7 +118,7 @@ function Section2() {
             <Col xs={12} md={6}>
               <div className="main-img2">
                 <div className="text-div">
-                  <h2>Lets see how you can make your own</h2>
+                  <h4>Lets see how you can make your own</h4>
                   <p>
                     If you've ever seen a piece of Jewellery in an old photo or
                     online that you wished you could own, now you can make it a
@@ -137,12 +137,11 @@ function Section2() {
                     always dreamed of, tailored just for you.
                   </p>
                 </div>
-                <br />
+               
                 <div className="sub-img-in-main-div">
                   <img
                     src="/ladyphoto.png"
-                    // color="red"
-                    className="img-fluid h-100 w-50 filter-green hover"
+                      className="img-fluid h-100 w-50 filter-green hover"
                     alt=""
                   />
                   <img
@@ -152,7 +151,7 @@ function Section2() {
                     alt=""
                   />
                 </div>
-                <div className="section2-btn  mt-3 mt-lg-5">
+                <div className="section2-btn">
                   <a
                     href="https://customize.luckystargold.com/"
                     target="_blank"
@@ -161,9 +160,9 @@ function Section2() {
                       Send Your Design
                     </button>
                   </a>
-                  <div className="last-text">
-                    Have a design in mind? Share it with us, and we'll get back
-                    to you shortly!
+                  <div className="last-text   ">
+                    <p className="py-">Have a design in mind? Share it with us, and we'll get back
+                    to you shortly!</p>
                   </div>
                 </div>
               </div>

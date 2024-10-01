@@ -122,7 +122,6 @@ function Section3() {
           </Row>
         </Container>
       </div>
-
       {/* <div
         ref={imgRef}
         className="section-padding common-txt-font"

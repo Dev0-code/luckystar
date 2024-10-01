@@ -9,12 +9,12 @@ function Section1() {
   const imgRef = useRef(null);
   const elementRef = useRef(null);
   const buttonRef = useRef(null);
-  const staticOrnamants = [
-    "/bangle.png",
-    "/chainn.png",
-    "/neclease.png",
-    "thickbangle.png",
-  ];
+  // const staticOrnamants = [
+  //   "/bangle.png",
+  //   "/chainn.png",
+  //   "/neclease.png",
+  //   "thickbangle.png",
+  // ];
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -81,16 +81,128 @@ function Section1() {
       </video>
       <div className="section1-bg">
         <Container>
-          <Row>
-            {/* <div className="home-part-section1"> */}
+        <div className="chat-icon">
+              <img
+              className="" 
+              src="/phone.png"
+               alt="overlay" 
+               style={{width:"100px", height:"50px"}}/>
+            </div>
+<Row>
+  <Col md={12} sm={6} lg={12}>
+  <div className="ornamans-mai-div" >
+    <div className="ornamans"  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }  >
+                  <img  
+                    src="/ring22-gold.svg"
+                    color="red"
+                    className="img-fluid w-100 h-75 "
+                    alt="Image1"
+                  />
+               </div>
+               <div className="ornamans"  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }  >  
+                  <img
+                    src="/ring.svg"
+                    color="red"
+                    className="img-fluid w-100 h-75 "
+                    alt="Image1"
+                  />
+               </div>
+               <div className="ornamans"  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }  >
+    
+                  <img
+                    src="/neclace-gold.svg"
+                    color="red"
+                    className="img-fluid w-100 h-75 "
+                    alt="Image1"
+                  />
+               </div>
+               <div className="ornamans"  onClick={() =>
+                    window.open(
+                      "https://customize.luckystargold.com/",
+                      "_blank"
+                    )
+                  }  >
+    
+                  <img
+                    src="/bangle-gold.svg"
+                    color="red"
+                    className="img-fluid w-100 h-75 "
+                    alt="Image1"
+                  />
+               </div>
+                </div>
+                
+                </Col>  
+</Row>
+<Row>
+  <Col>
+  <div className="ornamans-imgg">
+    <div className="ornamans-img">
+    <img
+                    src="/bangle.png"
+                    color="red"
+                    className="img-fluid w-250 h-50 "
+                    alt="Image1"
+                  />
+    </div>
+    <div className="ornamans-img">
+    <img
+                    src="/chainn.png"
+                    color="red"
+                    className="img-fluid w-250 h-50 "
+                    alt="Image1"
+                  />
+
+    </div>
+    <div className="ornamans-img">
+    <img
+                    src="/neclease.png"
+                    color="red"
+                    className="img-fluid w-250 h-50 "
+                    alt="Image1"
+                  />
+
+    </div>  
+    <div className="ornamans-img">
+    <img
+                    src="/thickbangle.png"
+                    color="red"
+                    className="img-fluid w-250 h-50 "
+                    alt="Image1"
+                  />
+
+    </div>
+    </div>
+    </Col>
+    
+</Row>
+
+
+          {/* <Row>
+            <div className="home-part-section1">
             <div className="ornamans-page">
               <h3 className="text-center  d-none d-lg-block section-1-title">
                 Customize Our Collection
               </h3>
               <br />
-              {/* 1 */}
               <div className="ornamans">
-                <div
+                <Col md={6} > */}
+                {/* <div
                   className="  ornamans-1 "
                   onClick={() =>
                     window.open(
@@ -105,9 +217,8 @@ function Section1() {
                     className="img-fluid w-75 filter-green hover"
                     alt="Image1"
                   />
-                </div>
-                {/* 2 */}
-                <div
+                </div> */}
+                {/* <div
                   className="ornamans-1 "
                   onClick={() =>
                     window.open(
@@ -122,7 +233,17 @@ function Section1() {
                     alt="Image1"
                   />
                 </div>
-                {/* 3 */}
+                </Col>
+
+
+
+
+
+
+
+
+
+                <Col>
                 <div
                   className="ornamans-1 "
                   onClick={() =>
@@ -138,7 +259,6 @@ function Section1() {
                     alt="Image1"
                   />
                 </div>
-                {/* 4 */}
                 <div
                   className="ornamans-1 "
                   onClick={() =>
@@ -154,9 +274,12 @@ function Section1() {
                     alt="Image1"
                   />
                 </div>
+                </Col>
               </div>
+          
             </div>
-            {/* </div> */}
+            
+            </div>
           </Row>
           <Row>
             {staticOrnamants.map((item, key) => (
@@ -170,17 +293,17 @@ function Section1() {
             ))}
             <br />
             <br />
-            <div className=" custemize-btn    mt-3 mt-lg-5">
+           
+          </Row> */}
+ 
+        </Container>
+        <div className=" custemize-btn ">
               <a href="https://customize.luckystargold.com/" target="_blank">
                 <button className="defult-btn " ref={buttonRef}>
                   Customize jewellery
                 </button>
               </a>
             </div>
-          </Row>
-
-          {/* <div className="container" style={{ overflow: "hidden", color: "red" }}> */}
-        </Container>
       </div>
     </section>
   );

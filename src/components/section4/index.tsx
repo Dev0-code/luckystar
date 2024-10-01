@@ -97,6 +97,22 @@ function Section4() {
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
                   <br />
+              
+                  <h3>
+                    40 beautiful, colourless, triple excellent cut diamonds set
+                    in a slim band of solid gold.
+                  </h3>
+                </div>
+
+                <div className="content-sub-divs">
+                  <img
+                    src="/thickbangle.png"
+                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    alt="Image1"
+                  />
+                  <br />
+                  <br />
+                  <h3>Halo No.1 – a full set ring</h3>
                   <br />
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
@@ -114,7 +130,7 @@ function Section4() {
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
                   <br />
-                  <br />
+               
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
                     in a slim band of solid gold.
@@ -131,24 +147,7 @@ function Section4() {
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
                   <br />
-                  <br />
-                  <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
-                  </h3>
-                </div>
-
-                <div className="content-sub-divs">
-                  <img
-                    src="/thickbangle.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                  <br />
-                  <br />
-                  <h3>Halo No.1 – a full set ring</h3>
-                  <br />
-                  <br />
+                
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
                     in a slim band of solid gold.
