@@ -16,13 +16,13 @@
   // justify-content: center;
   flex-direction: column;
   position: absolute;
-  top:2%;
+  top: 2%;
 }
-.ornamans-mai-div{
+.ornamans-mai-div {
   width: 100%;
   height: 30vh;
   // background-color: red;
-  display: flex;  
+  display: flex;
   // justify-content: ;
   // align-items: center;
 }
@@ -63,21 +63,14 @@
   align-items: center;
   // background-color: orange;
 }
-// .ornamans-1 {
-//   // padding-left: 15px;
-//   width: 100%;
-//   height: 30vh;
-//   object-fit: cover;
-//   // height: 300px;
-//   // display: flex;
-//   background-color: green;
-// }
-// .ornamans-1:hover {
-//   transition: all 0.1s ease;
-//   opacity: 1;
-//   transform: scale(1.09);
-// }
-.ornamans-imgg{
+.ornamans-1 {
+}
+.ornamans-1:hover {
+  transition: all 0.1s ease;
+  opacity: 1;
+  transform: scale(1.09);
+}
+.ornamans-imgg {
   width: 100%;
   height: 50vh;
   display: flex;
@@ -85,7 +78,6 @@
   justify-content: space-evenly;
   gap: 5px;
   // background-color: orange;
-
 }
 .oranamens-img {
   width: 25%;
@@ -97,7 +89,7 @@
   // background-color: yellow;
 }
 
-.custemize-btn  {
+.custemize-btn {
   width: 100%;
   // height: 5vh;
   position: absolute;
@@ -136,3 +128,11 @@
 //     scale: 1.1;
 //   }
 // }
+
+.chat-icon {
+  width: 96%;
+  height: auto;
+  display: flex;
+  justify-content: end;
+  // background-color: red;
+}

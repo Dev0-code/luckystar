@@ -1,5 +1,3 @@
-
-
 .Home-Parallax1 {
   position: relative;
   width: 100%;
@@ -7,12 +5,12 @@
   z-index: 999;
   font-size: 3rem;
   overflow: hidden;
-  max-width: 100%; 
+  max-width: 100%;
   video {
     width: 100%;
     position: relative;
   }
-} 
+}
 
 .homepage-video {
   width: 100%;
@@ -26,8 +24,8 @@
   align-items: center;
   // align-content: center;
   justify-content: center;
-  h3{
-    font-family:CinzelDecorative-Black;
+  h3 {
+    font-family: CinzelDecorative-Black;
     color: #f5d568;
     // background-color: green;
     font-weight: 400;
@@ -37,26 +35,24 @@
       font-size: 4rem;
     }
   }
-  h4{
-    font-family:Cinzel Decorative;
+  h4 {
+    font-family: Cinzel Decorative;
     color: #f5d568 !important;
     font-size: 2rem;
     font-weight: 500;
-    font-family:Cinzel Decorative;
+    font-family: Cinzel Decorative;
     width: 100%;
     line-height: 3rem;
     // background-color: red;
     display: flex;
     justify-content: center;
     align-items: center;
-  
+
     @media (max-width: 1160px) {
       font-size: 2rem;
-   
     }
-    @media (max-width:992px) {
+    @media (max-width: 992px) {
       font-size: 1.5rem;
-   
     }
   }
 }
@@ -95,10 +91,6 @@
   }
 }
 
-
-
-
-
 .vist-btn {
   width: 100%;
   // background-color: green;
@@ -108,9 +100,9 @@
   position: absolute;
   bottom: 15%;
   left: 0%;
-  @media screen and (max-width:1160px) {
-    bottom: 10%;
-  }
+  // @media screen and (max-width:1160px) {
+  //   bottom: 10%;
+  // }
 }
 .home-page-btn:hover {
   background-color: #f5d568;

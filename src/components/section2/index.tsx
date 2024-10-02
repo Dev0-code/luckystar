@@ -35,7 +35,7 @@ function Section2() {
 
     gsap.fromTo(
       buttonRef.current,
-      { x: "70%", opacity: 0 }, // Start 30% to the left with opacity 0
+      { x: "90%", opacity: 0 }, // Start 30% to the left with opacity 0
       {
         x: "0%", // End at the original position
         opacity: 1, // Fully visible
@@ -43,8 +43,8 @@ function Section2() {
         ease: "power3.out", // Smooth easing
         scrollTrigger: {
           trigger: buttonRef.current,
-          start: "top 100%", // Trigger animation when element is 70% from the top
-          end: "top 70%", // End when the top of the button is 50% from the top of the viewport
+          start: "top 90%", // Trigger animation when element is 70% from the top
+          end: "top 80%", // End when the top of the button is 50% from the top of the viewport
           scrub: 2, // Smooth animation synced with scroll
         },
       }
@@ -88,7 +88,6 @@ function Section2() {
         style={{ height: "100vh", objectFit: "cover", width: "100%" }}
       >
         <source src="/section2bgvideo.mp4" type="video/mp4" />
-        {/* Your browser does not support the video tag. */}
       </video>
       <div
         className="sectin2-div"
@@ -101,7 +100,7 @@ function Section2() {
             <div className="heading-div">
               <h3>MAKE YOUR OWN JELLERY</h3>
             </div>
-            <Col xs={12} md={6}>
+            <Col sm={12} lg={6} md={6}>
               <div className="main-img1">
                 <video
                   loop
@@ -111,11 +110,11 @@ function Section2() {
                   className="full-width-video align-bottom"
                   style={{ height: "75vh", objectFit: "cover", width: "100%" }}
                 >
-                  <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
+                  {/* <source src="/ladynecklaisvideo.mp4" type="video/mp4" /> */}
                 </video>
               </div>
             </Col>
-            <Col xs={12} md={6}>
+            <Col sm={12} md={6} lg={6}>
               <div className="main-img2">
                 <div className="text-div">
                   <h4>Lets see how you can make your own</h4>
@@ -137,11 +136,11 @@ function Section2() {
                     always dreamed of, tailored just for you.
                   </p>
                 </div>
-               
+
                 <div className="sub-img-in-main-div">
                   <img
                     src="/ladyphoto.png"
-                      className="img-fluid h-100 w-50 filter-green hover"
+                    className="img-fluid h-100 w-50 filter-green hover"
                     alt=""
                   />
                   <img
@@ -151,22 +150,23 @@ function Section2() {
                     alt=""
                   />
                 </div>
-                <div className="section2-btn">
-                  <a
-                    href="https://customize.luckystargold.com/"
-                    target="_blank"
-                  >
-                    <button className="defult-btn " ref={buttonRef}>
-                      Send Your Design
-                    </button>
-                  </a>
-                  <div className="last-text   ">
-                    <p className="py-">Have a design in mind? Share it with us, and we'll get back
-                    to you shortly!</p>
-                  </div>
-                </div>
+
+                {/* <div className="last-text   ">
+                    <p className="py-">
+                      Have a design in mind? Share it with us, and we'll get
+                      back to you shortly!
+                    </p>
+                  </div> */}
+                {/* </div> */}
               </div>
             </Col>
+            <div className="section2-btn">
+              <a href="https://customize.luckystargold.com/" target="_blank">
+                <button className="defult-btn " ref={buttonRef}>
+                  Send Your Design
+                </button>
+              </a>
+            </div>
           </Row>
         </Container>
       </div>
