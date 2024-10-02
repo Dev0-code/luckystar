@@ -1,95 +1,126 @@
-.Home-Parallax1 {
-  position: relative;
+.section-video{
   width: 100%;
   height: 100vh;
+  // background-color: red;
+  position: relative;
   z-index: 999;
   font-size: 3rem;
+  background-size: cover;
   overflow: hidden;
-  max-width: 100%;
-  video {
-    width: 100%;
-    position: relative;
-  }
-}
+  
 
-.homepage-video {
-  width: 100%;
+}
+.section-bg{
+  width: 40%;
   height: 100vh;
   position: absolute;
-  left: 0%;
-  top: 5%;
-  // background-color: blue;
+  top: 0%;
+  right: 30%;
+  transform: translate(-0%,-0%);
+  // background-color: green;
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  // align-content: center;
   justify-content: center;
-  h3 {
-    font-family: CinzelDecorative-Black;
-    color: #f5d568;
-    // background-color: green;
-    font-weight: 400;
-    text-align: center;
-    font-size: 4.5rem;
-    @media (max-width: 1160px) {
-      font-size: 4rem;
-    }
-  }
-  h4 {
-    font-family: Cinzel Decorative;
-    color: #f5d568 !important;
-    font-size: 2rem;
-    font-weight: 500;
-    font-family: Cinzel Decorative;
-    width: 100%;
-    line-height: 3rem;
-    // background-color: red;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  align-items: center;
+}
+.img2{
+  width: 50%;
 
-    @media (max-width: 1160px) {
-      font-size: 2rem;
-    }
-    @media (max-width: 992px) {
-      font-size: 1.5rem;
-    }
-  }
 }
 
-.Home-videoHover {
-  width: 50%;
-  height: 80vh;
-  // background-color: blue;
-  @media (max-width: 992px) {
-    left: 3rem;
-    top: 20%;
-  }
-  .img1 {
-    width: 100%;
-    // background-color: green;
-    // object-fit: cover;
-    display: flex;
-    align-items: center;
-    padding: 20px;
-    justify-content: center;
-  }
+
+
+// .Home-Parallax1 {
+//   position: relative;
+//   width: 100%;
+//   height: 100vh;
+//   z-index: 999;
+//   font-size: 3rem;
+//   overflow: hidden;
+//   max-width: 100%;
+//   video {
+//     width: 100%;
+//     position: relative;
+//   }
+// }
+
+// .homepage-video {
+//   width: 100%;
+//   height: 100vh;
+//   position: absolute;
+//   left: 0%;
+//   top: 5%;
+//   // background-color: blue;
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   // align-content: center;
+//   justify-content: center;
+//   h3 {
+//     font-family: CinzelDecorative-Black;
+//     color: #f5d568;
+//     // background-color: green;
+//     font-weight: 400;
+//     text-align: center;
+//     font-size: 4.5rem;
+//     @media (max-width: 1160px) {
+//       font-size: 4rem;
+//     }
+//   }
+//   h4 {
+//     font-family: Cinzel Decorative;
+//     color: #f5d568 !important;
+//     font-size: 2rem;
+//     font-weight: 500;
+//     font-family: Cinzel Decorative;
+//     width: 100%;
+//     line-height: 3rem;
+//     // background-color: red;
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+
+//     @media (max-width: 1160px) {
+//       font-size: 2rem;
+//     }
+//     @media (max-width: 992px) {
+//       font-size: 1.5rem;
+//     }
+//   }
+// }
+
+// .Home-videoHover {
+//   width: 50%;
+//   height: 80vh;
+//   // background-color: blue;
+//   @media (max-width: 992px) {
+//     left: 3rem;
+//     top: 20%;
+//   }
+  // .img1 {
+  //   width: 100%;
+  //   // background-color: green;
+  //   // object-fit: cover;
+  //   display: flex;
+  //   align-items: center;
+  //   padding: 20px;
+  //   justify-content: center;
+  // }
   .Home-videoHover-img {
     width: 30rem;
     // background-color: green;
   }
-  .Home-videoHover-img2 {
-    position: absolute;
-    top: 25%;
-    left: 44%;
-    width: 14rem;
-    // background-color: yellow;
-    @media screen and (max-width: 992px) {
-      position: absolute;
-      left: 40%;
-    }
-  }
-}
+  // .Home-videoHover-img2 {
+  //   position: absolute;
+  //   top: 25%;
+  //   left: 44%;
+  //   width: 14rem;
+  //   // background-color: yellow;
+  //   @media screen and (max-width: 992px) {
+  //     position: absolute;
+  //     left: 40%;
+  //   }
+  // }
+// }
 
 .vist-btn {
   width: 100%;

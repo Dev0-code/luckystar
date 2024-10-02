@@ -79,6 +79,9 @@ function Section2() {
   }, []);
   return (
     <section className="section-2">
+      
+      <div className="section2-div">
+     
       <video
         loop
         autoPlay={true}
@@ -89,7 +92,70 @@ function Section2() {
       >
         <source src="/section2bgvideo.mp4" type="video/mp4" />
       </video>
-      <div
+      <Container>
+        <Row>
+          <Col sm={12} md={6} lg={6}>
+<div className="secndvideo-div">
+{/* <video
+                  loop
+                  autoPlay={true}
+                  playsInline
+                  muted
+                  className="full-width-video align-bottom"
+                  style={{ height:"80vh",objectFit: "cover", width: "100%" }}
+                >
+                   <source src="/sec3bgvideo.mp4" type="video/mp4" />
+                  {/* <source src="/ladynecklaisvideo.mp4" type="video/mp4" /> */}
+                {/* </video>   */}
+</div>
+</Col>
+
+<Col sm={12} md={6} lg={6}>
+<div className="section2-tex-div">
+  <div className="section2-text">
+  <p>
+                    If you've ever seen a piece of Jewellery in an old photo or
+                    online that you wished you could own, now you can make it a
+                    reality. Simply send us the image, and we'll craft the
+                    Jewellery exactly to your liking.{" "}
+                  </p>
+
+                  <p>
+                    Whether it's a vintage design, a modern piece, or something
+                    entirely unique, we'll bring your vision to life, ensuring
+                    it fits your style and needs perfectly.
+                  </p>
+                  <p>
+                    With our custom service, you can wear the Jewellery you've
+                    always dreamed of, tailored just for you.
+                  </p>
+  </div>
+  <div className="second-div">
+  <div className="first-img">
+  {/* <img
+                    src="/ladyphoto.png"
+                    className="w-50"
+                    alt=""
+                  /> */}
+
+  </div>
+  <div className="first-img">
+  {/* <img
+                    src="/ladyphoto.png"
+                    className="w-50"
+                    alt=""
+                  /> */}
+
+  </div>
+  </div>
+</div>
+</Col>
+</Row>
+</Container>
+
+      </div>
+      
+      {/* <div
         className="sectin2-div"
         onClick={() =>
           window.open("https://www.uploadyours.luckystargold.com/", "_blank")
@@ -97,7 +163,7 @@ function Section2() {
       >
         <Container>
           <Row>
-            <div className="heading-div">
+            <div className="heading-div h-100">
               <h3>MAKE YOUR OWN JELLERY</h3>
             </div>
             <Col sm={12} lg={6} md={6}>
@@ -108,9 +174,9 @@ function Section2() {
                   playsInline
                   muted
                   className="full-width-video align-bottom"
-                  style={{ height: "75vh", objectFit: "cover", width: "100%" }}
+                  style={{ height:"70vh",objectFit: "cover", width: "100%" }}
                 >
-                  {/* <source src="/ladynecklaisvideo.mp4" type="video/mp4" /> */}
+                  <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
                 </video>
               </div>
             </Col>
@@ -130,46 +196,45 @@ function Section2() {
                     entirely unique, we'll bring your vision to life, ensuring
                     it fits your style and needs perfectly.
                   </p>
-
                   <p>
                     With our custom service, you can wear the Jewellery you've
                     always dreamed of, tailored just for you.
                   </p>
                 </div>
-
                 <div className="sub-img-in-main-div">
                   <img
                     src="/ladyphoto.png"
-                    className="img-fluid h-100 w-50 filter-green hover"
+                    className="w-50"
                     alt=""
                   />
                   <img
                     src="/ladyphoto2.png"
-                    // color="red"
-                    className="img-fluid  h-100 w-50 filter-green hover"
-                    alt=""
+                    className="img-fluid img-dual w-50  "
+                    alt="" 
                   />
                 </div>
 
-                {/* <div className="last-text   ">
-                    <p className="py-">
-                      Have a design in mind? Share it with us, and we'll get
-                      back to you shortly!
-                    </p>
-                  </div> */}
-                {/* </div> */}
+               
               </div>
             </Col>
-            <div className="section2-btn">
+          </Row>
+          <br />
+          <div className="section2-btn">
               <a href="https://customize.luckystargold.com/" target="_blank">
-                <button className="defult-btn " ref={buttonRef}>
+                <button className="defult-btn " >
                   Send Your Design
                 </button>
               </a>
             </div>
-          </Row>
         </Container>
-      </div>
+      </div> */}
+
+
+
+
+
+
+
 
       {/* <div
         ref={imgRef}
@@ -227,6 +292,12 @@ function Section2() {
           </div>
         </div>
       </div> */}
+
+
+
+
+
+
     </section>
   );
 }

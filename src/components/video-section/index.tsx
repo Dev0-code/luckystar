@@ -46,72 +46,102 @@ function VideoSection() {
       );
   }, []);
   return (
-// 
-    <div className="Home-Parallax1">
-      <video
+    <section className="section-video">
+<video
         loop
         autoPlay={true}
         playsInline
         muted
         className="full-width-video align-bottom"
-        style={{ height: "100vh", objectFit: "cover" }}
+        style={{ height: "100vh", width:"100%", objectFit: "cover" }}
       >
         <source type="video/mp4" src="/goldround.mp4" />
       </video>
-     <Container>
-        <div
-          className="  homepage-video"
-          onClick={() =>
+      <Container>
+      <div className="section-bg" onClick={() =>
             window.open("http://store.luckystargold.com/", "_blank")
-          }
-        >
-          <div className="Home-videoHover" ref={newRef}>
-            <div className="img1">
-              <img
-                className="Home-videoHover-img"
-                src="rawgold.png"
-                alt="Overlay"
-                // ref={imgRef}
-              />
-            </div>
-            <img
-              className="Home-videoHover-img2"
+          }>
+         <div className="img2">
+         <img
+              className="Home-videoHover-img2 img-fluid"
               src="/gold.png"
               alt="Overlay"
+              style={{width:200}}
               ref={imgRef}
             
             />
+         </div>
+         
+       
+      </div>
+      </Container>
+    </section>
+
+    // <div className="Home-Parallax1">
+    //   <video
+    //     loop
+    //     autoPlay={true}
+    //     playsInline
+    //     muted
+    //     className="full-width-video align-bottom"
+    //     style={{ height: "100vh", objectFit: "cover" }}
+    //   >
+    //     <source type="video/mp4" src="/goldround.mp4" />
+    //   </video>
+    //  <Container>
+    //     <div
+    //       className="  homepage-video"
+    //       onClick={() =>
+    //         window.open("http://store.luckystargold.com/", "_blank")
+    //       }
+    //     >
+    //       <div className="Home-videoHover" ref={newRef}>
+    //         <div className="img1">
+    //           <img
+    //             className="Home-videoHover-img"
+    //             src="rawgold.png"
+    //             alt="Overlay"
+    //             // ref={imgRef}
+    //           />
+    //         </div>
+    //         <img
+    //           className="Home-videoHover-img2"
+    //           src="/gold.png"
+    //           alt="Overlay"
+    //           ref={imgRef}
+            
+    //         />
           
 
-            <h3>
-              Making Charge
-            </h3>
-            <h4 >
-              Craft Gold Jewelery With <br />
-              Zero Making Charges!
-            </h4>
+    //         <h3>
+    //           Making Charge
+    //         </h3>
+    //         <h4 >
+    //           Craft Gold Jewelery With <br />
+    //           Zero Making Charges!
+    //         </h4>
          
-            {/* <button
-              className="home-page-btn common-txt-font "
-              // className="home-page-btn rounded-pill align-self-start mt-lg-3 common-txt-font"
-              ref={buttonRef}
-            >
-              Visit Store
-            </button> */}
-          </div>
-        </div>
+    //         {/* <button
+    //           className="home-page-btn common-txt-font "
+    //           // className="home-page-btn rounded-pill align-self-start mt-lg-3 common-txt-font"
+    //           ref={buttonRef}
+    //         >
+    //           Visit Store
+    //         </button> */}
+    //       </div>
+    //     </div>
 
        
           
-        </Container>
-        <div className=" vist-btn  mt-3 mt-lg-5">
-              <a href="https://customize.luckystargold.com/" target="_blank">
-                <button className="defult-btn " ref={buttonRef}>
-                  Vist store
-                </button>
-              </a>
-            </div>
-    </div>
+    //     </Container>
+    //     <div className=" vist-btn  mt-3 mt-lg-5">
+    //           <a href="https://customize.luckystargold.com/" target="_blank">
+    //             <button className="defult-btn " ref={buttonRef}>
+    //               Vist store
+    //             </button>
+    //           </a>
+    //         </div>
+    // </div>
   );
 }
 export default VideoSection;
