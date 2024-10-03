@@ -63,7 +63,6 @@
     font-weight: 400;
     line-height: 4rem;
     font-family: Cinzel Decorative;
-
   }
 }
 .contect-main-div {
@@ -86,6 +85,9 @@
     font-weight: 400;
     font-size: 1.5rem;
     font-family: Raleway-ExtraBoldItalic;
+    @media (max-width: 1190px) {
+      font-size: 17px;
+    }
   }
 }
 .content-sub-divs:hover {
