@@ -101,6 +101,7 @@ function Section2() {
             <div className="heading-div h-100">
               <h3>MAKE YOUR OWN JELLERY</h3>
             </div>
+            <br />
             <Col sm={12} lg={6} md={6}>
               <div className="main-img1">
                 <video

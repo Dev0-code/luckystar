@@ -1,3 +1,5 @@
+@use "../../config/veriable.scss" as global;
+
 .section-2 {
   width: 100%;
   height: auto;
@@ -26,7 +28,7 @@
   h3 {
     font-size: 3rem;
     color: #f5d568 !important;
-    font-family: Cinzel Decorative;
+    font-family: global.$Black;
     line-height: 4rem;
     @media (max-width: 992px) {
       line-height: 3rem;
@@ -57,6 +59,7 @@
     color: #f5d568 !important;
     font-family: Raleway;
     font-weight: 400;
+    font-family: global.$Regular;
     // line-height: 4rem;
     @media (max-width: 992px) {
       font-size: 20px;
@@ -67,7 +70,7 @@ p {
   font-size: 16px;
   font-weight: 400;
   color: white;
-  font-family: Raleway;
+  font-family: global.$RegularRale;
   @media (max-width: 992px) {
     font-size: 12px;
   }
@@ -94,6 +97,7 @@ p {
 .last-text {
   display: flex;
   justify-content: center;
+  font-family:global.$RegularRale;
   // background-color: orange;
   align-items: center;
   padding-top: 15px;

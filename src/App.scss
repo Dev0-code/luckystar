@@ -36,10 +36,19 @@ body {
   font-family: "Gruppo", sans-serif;
 }
 @font-face {
-  font-family: 'CinzelDecorative-Black.ttf';
+  font-family: 'CinzelDecorative-Regular';
   src: url('./assets/font/CinzelDecorative-Black.ttf') format('truetype');
 }
 @font-face {
-  font-family: 'Raleway-Italic-VariableFont_wght';
-  src: url('./assets/font/Raleway-Italic-VariableFont_wght.ttf') format('truetype');
+  font-family: 'CinzelDecorative-Bold';
+  src: url('./assets/font/CinzelDecorative-Bold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'CinzelDecorative-Black';
+  src: url('./assets/font/CinzelDecorative-Black.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Raleway-Italic-RegularRale';
+  src: url('./assets/font/static/Raleway-Regular.ttf') format('truetype');
 }

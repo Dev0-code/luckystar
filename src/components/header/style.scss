@@ -1,3 +1,5 @@
+@use "../../config/veriable.scss" as global;
+
 .head-text-color {
   color: #f5d568 !important;
   @media screen and (max-width: 576px) {
@@ -16,6 +18,9 @@
 
 .navbar-logo {
   width: 200px;
+}
+.nav-link{
+  font-family:global.$RegularRale;
 }
 .nav-link:hover {
   background-color: #f5d568 !important;

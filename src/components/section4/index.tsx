@@ -90,7 +90,7 @@ function Section4() {
                 <div className="content-sub-divs">
                   <img
                     src="/thickbangle.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    className="img-fluid h-75 w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
                   <br />

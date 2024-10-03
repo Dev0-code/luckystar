@@ -1,3 +1,5 @@
+@use "../../config/veriable.scss" as global;
+
 .section-4 {
   width: 100%;
   height: 100%;
@@ -41,7 +43,7 @@
 
 .section4-bg {
   width: 100%;
-  height: 90vh;
+  // height: 100vh;
   // background-color: violet;
   position: absolute;
   // right: 10%;
@@ -52,7 +54,7 @@
 }
 .heading-textt {
   width: 100%;
-  height: 12vh;
+  height: 10vh;
   // background-color: green;
   display: flex;
   justify-content: center;
@@ -62,7 +64,7 @@
     font-size: 3rem;
     font-weight: 400;
     line-height: 4rem;
-    font-family: Cinzel Decorative;
+    font-family:global.$Bold;
   }
 }
 .contect-main-div {
@@ -71,20 +73,23 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  // gap: 10px;
+  // gap: 5px;
 }
 
 .content-sub-divs {
   width: 25%;
-  height: 50vh;
-  background-color: black;
+  height: auto;
+  background-color: rgb(0, 0, 0);
   text-align: center;
+  // gap: 5px;
 
   h3 {
     color: white;
     font-weight: 400;
-    font-size: 1.5rem;
-    font-family: Raleway-ExtraBoldItalic;
+    font-size: 20px;
+    font-family:global.$RegularRale;
+    padding-left: 24px;
+    padding-right: 24px;
     @media (max-width: 1190px) {
       font-size: 17px;
     }
@@ -101,4 +106,5 @@
   width: 100%;
   display: flex;
   justify-content: center;
+  // background-color: red; 
 }

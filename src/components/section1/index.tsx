@@ -90,6 +90,9 @@ function Section1() {
         </div>
         <Container>
           <Row>
+          <div className="heading-div">
+              <h3>CUSTOMIZE OUR COLLECTION</h3>
+            </div>
             <Col md={6} sm={6} lg={6}>
               <div className="ornamans-mai-div">
                 <div
