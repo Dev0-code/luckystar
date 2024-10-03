@@ -1,143 +1,101 @@
 .section-2 {
   width: 100%;
   height: auto;
- 
-  // background-color: green;
-  // background-size: cover;
+  background-color: green;
+  background-size: cover;
   position: relative;
   z-index: 999;
   // overflow: hidden;
 }
-.section2-div{
-  width: 100%;
-  height: 100vh;
-  // background-color: green;
- 
 
-}
-.secndvideo-div{
-  width: 40%;
-  height: 84vh;
-  // margin: 20px;
-  background-color: yellow;
-  position: absolute;
-  top: 5%;
-}
-.section2-tex-div{
-  width:40%;
-  // height: 84vh;
-  background-color: red;
-  // overflow:hidden ;
-  position: absolute;
-  top: 5%;
-}
-.section2-text{
+.sectin2-div {
   width: 100%;
-  // padding-left: 20px;
-  // background-color: green;
-  p {
-      font-size: 16px;
-      font-weight: 400;
-      color: white;
-      font-family: Raleway;
+  height: auto;
+  overflow: hidden;
+  position: absolute;
+  top: 2%;
+}
+.heading-div {
+  width: 100%;
+  height: 10vh;
+  // background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  h3 {
+    font-size: 3rem;
+    color: #f5d568 !important;
+    font-family: Cinzel Decorative;
+    line-height: 4rem;
+    @media (max-width: 992px) {
+      line-height: 3rem;
     }
+  }
 }
-.second-div{
+.main-img1 {
   width: 100%;
+  // height: 100%;
+  object-fit: cover;
+  background-color: red;
+}
+.main-img2 {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  // background-color: rgb(139, 9, 30);
+  @media (max-width: 992px) {
+    height: 60vh;
+  }
+}
+.text-div {
+  width: 100%;
+  height: auto;
+  // background-color: rgb(1, 249, 203);
+  h4 {
+    font-size: 24px;
+    color: #f5d568 !important;
+    font-family: Raleway;
+    font-weight: 400;
+    // line-height: 4rem;
+    @media (max-width: 992px) {
+      font-size: 20px;
+    }
+  }
+}
+p {
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+  font-family: Raleway;
+  @media (max-width: 992px) {
+    font-size: 12px;
+  }
+}
+.sub-img-in-main-div {
+  width: 100%;
+  height: 32vh;
   display: flex;
   gap: 10px;
-
+  object-fit: cover;
+  // background-color: blue;
 }
-.first-img{
-  width: 50%;
-  height: 43vh;
-  background-color: orange;
+
+.section2-btn {
+  width: 100%;
+  display: flex;
+  // background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
 }
-// .sectin2-div {
-//   width: 100%;
-//   height: auto;
-//   // position: absolute;
-//   top: 2%;
-// }
-// .heading-div {
-//   width: 100%;
-//   height: 10vh;
-//   // background-color: red;
-//   display: flex;
-//   align-items: center;
-//   justify-content: center;
 
-//   h3 {
-//     font-size: 3rem;
-//     color: #f5d568 !important;
-//     font-family: Cinzel Decorative;
-//     line-height: 4rem;
-//     @media (max-width: 992px) {
-//       line-height: 3rem;
-//     }
-//   }
-// }
-// .main-img1 {
-//   width: 100%;
-//   // height: 100%;
-//   object-fit: cover;
-//   background-color: red;
-// }
-// .main-img2 {
-//   width: 100%;
-//   height: auto;
-//   object-fit: contain;
-//   // background-color: rgb(139, 9, 30);
-// }
-// .text-div {
-//   width: 100%;
-//   height: 70vh;
-//   // background-color: rgb(1, 249, 203);
-//   h4 {
-//     font-size: 24px;
-//     color: #f5d568 !important;
-//     font-family: Raleway;
-//     font-weight: 400;
-//     // line-height: 4rem;
-//   }
-// }
-// p {
-//   font-size: 16px;
-//   font-weight: 400;
-//   color: white;
-//   font-family: Raleway;
-// }
-// .sub-img-in-main-div {
-//   width: 100%;
-//   height: 32vh;
-//   display: flex;
-//   gap: 10px;
-//   object-fit: cover;
-//   // background-color: blue;
-// }
-
-// .section2-btn {
-//   width: 100%;
-//   display: flex;
-//   // background-color:green;
-//   display: flex;
-//   justify-content: center;
-//   align-items: center;
- 
-// }
-
-// .last-text {
-//   display: flex;
-//   justify-content: center;
-//   background-color: green;
-//   align-items: center;
-//   padding-top: 15px;
-//   color: white;
-// }
-
-// .section-2-title {
-//   font-size: 5rem;
-//   color: #f5d568 !important;
-//   font-family: "Gruppo", sans-serif;
-// }
-
+.last-text {
+  display: flex;
+  justify-content: center;
+  // background-color: orange;
+  align-items: center;
+  padding-top: 15px;
+  color: white;
+}

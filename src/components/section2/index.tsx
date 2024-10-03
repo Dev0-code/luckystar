@@ -79,9 +79,6 @@ function Section2() {
   }, []);
   return (
     <section className="section-2">
-      
-      <div className="section2-div">
-     
       <video
         loop
         autoPlay={true}
@@ -92,70 +89,8 @@ function Section2() {
       >
         <source src="/section2bgvideo.mp4" type="video/mp4" />
       </video>
-      <Container>
-        <Row>
-          <Col sm={12} md={6} lg={6}>
-<div className="secndvideo-div">
-{/* <video
-                  loop
-                  autoPlay={true}
-                  playsInline
-                  muted
-                  className="full-width-video align-bottom"
-                  style={{ height:"80vh",objectFit: "cover", width: "100%" }}
-                >
-                   <source src="/sec3bgvideo.mp4" type="video/mp4" />
-                  {/* <source src="/ladynecklaisvideo.mp4" type="video/mp4" /> */}
-                {/* </video>   */}
-</div>
-</Col>
 
-<Col sm={12} md={6} lg={6}>
-<div className="section2-tex-div">
-  <div className="section2-text">
-  <p>
-                    If you've ever seen a piece of Jewellery in an old photo or
-                    online that you wished you could own, now you can make it a
-                    reality. Simply send us the image, and we'll craft the
-                    Jewellery exactly to your liking.{" "}
-                  </p>
-
-                  <p>
-                    Whether it's a vintage design, a modern piece, or something
-                    entirely unique, we'll bring your vision to life, ensuring
-                    it fits your style and needs perfectly.
-                  </p>
-                  <p>
-                    With our custom service, you can wear the Jewellery you've
-                    always dreamed of, tailored just for you.
-                  </p>
-  </div>
-  <div className="second-div">
-  <div className="first-img">
-  {/* <img
-                    src="/ladyphoto.png"
-                    className="w-50"
-                    alt=""
-                  /> */}
-
-  </div>
-  <div className="first-img">
-  {/* <img
-                    src="/ladyphoto.png"
-                    className="w-50"
-                    alt=""
-                  /> */}
-
-  </div>
-  </div>
-</div>
-</Col>
-</Row>
-</Container>
-
-      </div>
-      
-      {/* <div
+      <div
         className="sectin2-div"
         onClick={() =>
           window.open("https://www.uploadyours.luckystargold.com/", "_blank")
@@ -174,7 +109,7 @@ function Section2() {
                   playsInline
                   muted
                   className="full-width-video align-bottom"
-                  style={{ height:"70vh",objectFit: "cover", width: "100%" }}
+                  style={{ height: "70vh", objectFit: "cover", width: "100%" }}
                 >
                   <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
                 </video>
@@ -202,102 +137,28 @@ function Section2() {
                   </p>
                 </div>
                 <div className="sub-img-in-main-div">
-                  <img
-                    src="/ladyphoto.png"
-                    className="w-50"
-                    alt=""
-                  />
+                  <img src="/ladyphoto.png" className="w-50" alt="" />
                   <img
                     src="/ladyphoto2.png"
                     className="img-fluid img-dual w-50  "
-                    alt="" 
+                    alt=""
                   />
                 </div>
+              </div>
 
-               
+              <div className="section2-btn">
+                <a href="https://customize.luckystargold.com/" target="_blank">
+                  <button className="defult-btn ">Send Your Design</button>
+                </a>
+                <p className="last-text">
+                  Have a design in mind? Share it with us, and we'll get back to
+                  you shortly!
+                </p>
               </div>
             </Col>
           </Row>
-          <br />
-          <div className="section2-btn">
-              <a href="https://customize.luckystargold.com/" target="_blank">
-                <button className="defult-btn " >
-                  Send Your Design
-                </button>
-              </a>
-            </div>
         </Container>
-      </div> */}
-
-
-
-
-
-
-
-
-      {/* <div
-        ref={imgRef}
-        className="container section-padding"
-        style={{ overflow: "hidden" }}
-      >
-        <div className="row">
-          <div
-            className="col-lg-5 d-flex flex-column justify-content-center"
-            onClick={() =>
-              window.open(
-                "https://www.uploadyours.luckystargold.com/",
-                "_blank"
-              )
-            }
-          >
-            <div ref={textRef}>
-              <h3 className="" ref={titleRef}>
-                Make Your <br /> Own Jwellery
-              </h3>
-              <p className="mt-3 mt-lg-4 common-txt-font" ref={paragraphRef}>
-                If you've ever seen a piece of jewelry in an old photo or online
-                that you wished you could own, now you can make it a reality.
-                Simply send us the image, and we'll craft the jewelry exactly to
-                your liking. Whether it's a vintage design, a modern piece, or
-                something entirely unique, we'll bring your vision to life,
-                ensuring it fits your style and needs perfectly. With our custom
-                service, you can wear the jewelry you've always dreamed of,
-                tailored just for you.
-              </p>
-              <img
-                ref={imageRef}
-                src="/gold-oldpaper.png"
-                className="img-fluid w-100"
-                alt="Bracelet"
-              />
-              <div className="d-flex justify-content-start mt-3 mt-lg-5">
-                <button
-                  className="home-btn rounded-pill align-self-start common-txt-font "
-                  ref={buttonRef}
-                  onClick={() =>
-                    window.open(
-                      "https://www.uploadyours.luckystargold.com/",
-                      "_blank"
-                    )
-                  }
-                >
-                  Send Design
-                </button>
-              </div>
-            </div>
-          </div>
-          <div className="col-lg-7">
-            <ModelViewer modelUrl="/bracelet.glb" />
-          </div>
-        </div>
-      </div> */}
-
-
-
-
-
-
+      </div>
     </section>
   );
 }
