@@ -97,7 +97,7 @@ function Section4() {
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
                   <br />
-              
+
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
                     in a slim band of solid gold.
@@ -130,7 +130,7 @@ function Section4() {
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
                   <br />
-               
+
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
                     in a slim band of solid gold.
@@ -147,7 +147,7 @@ function Section4() {
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
                   <br />
-                
+
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
                     in a slim band of solid gold.
@@ -159,7 +159,7 @@ function Section4() {
               <br />
               <br />
               <div className="section4-btn">
-                <a href="https://customize.luckystargold.com/" target="_blank">
+                <a href="https://store.luckystargold.com/" target="_blank">
                   <button className="defult-btn " ref={buttonRef}>
                     Vist Our Store{" "}
                   </button>

@@ -112,11 +112,20 @@ function Section3() {
                   control over your investments. You can trust us to make
                   managing your gold simple, secure, and transparent.
                 </p>
-                <a href="https://digigold.luckystargold.com/" target="_blank">
+                <button
+                  className="defult-btn "
+                  ref={buttonRef}
+                  onClick={() =>
+                    window.open("https://digigold.luckystargold.com/", "_blank")
+                  }
+                >
+                  Investment In Gold
+                </button>
+                {/* <a href="https://digigold.luckystargold.com/" target="_blank">
                   <button className="defult-btn " ref={buttonRef}>
                     Invest In Gold{" "}
                   </button>
-                </a>
+                </a> */}
               </div>
             </Col>
           </Row>

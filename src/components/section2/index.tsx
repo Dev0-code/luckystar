@@ -112,7 +112,9 @@ function Section2() {
                   className="full-width-video align-bottom"
                   style={{ height: "70vh", objectFit: "cover", width: "100%" }}
                 >
-                  <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
+                  <source type="video/mp4" src="/videosection.mp4" />
+
+                  {/* <source src="/ladynecklaisvideo.mp4" type="video/mp4" /> */}
                 </video>
               </div>
             </Col>
@@ -141,22 +143,29 @@ function Section2() {
                   <img src="/ladyphoto.png" className="w-50" alt="" />
                   <img
                     src="/ladyphoto2.png"
-                    className="img-fluid img-dual w-50  "
+                    className="img-fluid img-dual w-50 h-100 "
                     alt=""
                   />
                 </div>
-              </div>
-
-              <div className="section2-btn">
-                <a href="https://customize.luckystargold.com/" target="_blank">
-                  <button className="defult-btn ">Send Your Design</button>
-                </a>
                 <p className="last-text">
-                  Have a design in mind? Share it with us, and we'll get back to
-                  you shortly!
+                  Do you have a design in mind? We’d love to hear all about it!
+                  Share your ideas with us, and we’ll get back to you shortly.
+                  Your creativity truly inspires us, and we can’t wait to
+                  collaborate. Let’s bring your vision to life together!
                 </p>
               </div>
             </Col>
+            <div className="section2-btn">
+              <button
+                className="defult-btn "
+                ref={buttonRef}
+                onClick={() =>
+                  window.open("https://customize.luckystargold.com/", "_blank")
+                }
+              >
+                Send Your Design
+              </button>
+            </div>
           </Row>
         </Container>
       </div>

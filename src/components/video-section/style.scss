@@ -1,4 +1,6 @@
-.section-video{
+@use "../../config/veriable.scss" as global;
+
+.section-video {
   width: 100%;
   height: 100vh;
   // background-color: red;
@@ -7,27 +9,56 @@
   font-size: 3rem;
   background-size: cover;
   overflow: hidden;
-  
-
 }
-.section-bg{
-  width: 40%;
+.section-bg {
+  width: 60%;
   height: 100vh;
   position: absolute;
-  top: 0%;
-  right: 30%;
-  transform: translate(-0%,-0%);
+  top: 16%;
+  right: 20%;
+  transform: translate(-0%, -0%);
   // background-color: green;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  h3 {
+    font-family: global.$Regular;
+    color: #f5d568;
+    // background-color: rgb(8, 178, 251);
+    font-weight: 400;
+    text-align: center;
+    font-size: 4rem;
+    @media (max-width: 1024px) {
+      font-size: 3.5rem;
+    }
+    @media (max-width: 992px) {
+      font-size: 3rem;
+    }
+  }
+  h4 {
+    font-family: global.$Regular;
+    color: #f5d568 !important;
+    font-size: 2rem;
+    font-weight: 500;
+    width: 100%;
+    line-height: 3rem;
+    // background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    @media (max-width: 1024px) {
+      font-size: 1.5rem;
+    }
+    @media (max-width: 992px) {
+      font-size: 1rem;
+    }
+  }
 }
-.img2{
-  width: 50%;
+// .img2{
+//   width: 50%;
 
-}
-
-
+// }
 
 // .Home-Parallax1 {
 //   position: relative;
@@ -96,30 +127,30 @@
 //     left: 3rem;
 //     top: 20%;
 //   }
-  // .img1 {
-  //   width: 100%;
-  //   // background-color: green;
-  //   // object-fit: cover;
-  //   display: flex;
-  //   align-items: center;
-  //   padding: 20px;
-  //   justify-content: center;
-  // }
-  .Home-videoHover-img {
-    width: 30rem;
-    // background-color: green;
-  }
-  // .Home-videoHover-img2 {
-  //   position: absolute;
-  //   top: 25%;
-  //   left: 44%;
-  //   width: 14rem;
-  //   // background-color: yellow;
-  //   @media screen and (max-width: 992px) {
-  //     position: absolute;
-  //     left: 40%;
-  //   }
-  // }
+// .img1 {
+//   width: 100%;
+//   // background-color: green;
+//   // object-fit: cover;
+//   display: flex;
+//   align-items: center;
+//   padding: 20px;
+//   justify-content: center;
+// }
+.Home-videoHover-img {
+  width: 30rem;
+  // background-color: green;
+}
+// .Home-videoHover-img2 {
+//   position: absolute;
+//   top: 25%;
+//   left: 44%;
+//   width: 14rem;
+//   // background-color: yellow;
+//   @media screen and (max-width: 992px) {
+//     position: absolute;
+//     left: 40%;
+//   }
+// }
 // }
 
 .vist-btn {

@@ -13,11 +13,12 @@ import {
   SlSocialInstagram,
   SlSocialTwitter,
 } from "react-icons/sl";
+import { Color } from "three";
 
 function Footer() {
   return (
     <footer className="main-div">
-      <div >
+      <div>
         <Container>
           <Row>
             <Col xs={12} md={3}>
@@ -60,16 +61,16 @@ function Footer() {
                   <br />
                   <div className="social-icon-div-main">
                     <div className="social-icons-div">
-                      <SlSocialInstagram size={40} />
+                      <SlSocialInstagram size={40} color="green" />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialFacebook size={40} />
+                      <SlSocialFacebook size={40} color=" blue" />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialLinkedin size={34} />
+                      <SlSocialLinkedin size={34} color="red" />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialTwitter size={40} />
+                      <SlSocialTwitter size={40} color="yellow" />
                     </div>
                   </div>
                   <br />
