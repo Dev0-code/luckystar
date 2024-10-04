@@ -74,13 +74,13 @@ function Section4() {
         <source src="/section4bgvideo.mp4" type="video/mp4" />
       </video>
       <div className="section4-bg">
-      <div className="heading-textt">
-              <h2>PURCHASE OUR COLLECTION</h2>
-            </div>
+      
         <Container>
       
           <Row className="g-0">
-           
+          <div className="heading-textt">
+              <h2 className="purchase-text"> purchase our collection  </h2>
+            </div>
             <br />
             <br />
             <Col lg={6} md={6}>
@@ -94,11 +94,11 @@ function Section4() {
                 <div className="content-sub-divs">
                   <img
                     src="/thickbangle.png"
-                    className="img-fluid h-75 w-100 align-self-center filter-green hover"
+                    className="img-fluid  w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
                   <br />
-                  <br />
+                 
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
@@ -114,7 +114,7 @@ function Section4() {
                     alt="Image1"
                   />
                   <br />
-                  <br />
+                 
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
@@ -132,8 +132,8 @@ function Section4() {
                     className="img-fluid h-50 w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
-                  <br />
-                  <br />
+                
+                 
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
@@ -145,11 +145,11 @@ function Section4() {
                 <div className="content-sub-divs">
                   <img
                     src="/thickbangle.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    className="img-fluid h-25 w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
                   <br />
-                  <br />
+                
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
@@ -158,20 +158,18 @@ function Section4() {
                   </h3>
                 </div>
               </div>
-
               <br />
-              <br />
-              <br />
-              <br />
+              
             </Col>
-            <div className="section4-btn">
+           
+          </Row>
+          <div className="section4-btn">
               <a href="https://store.luckystargold.com/" target="_blank">
                 <button className="defult-btn " ref={buttonRef}>
                   Vist Our Store{" "}
                 </button>
               </a>
             </div>
-          </Row>
         </Container>
       </div>
     </section>

@@ -16,7 +16,7 @@
   position: absolute;
   right: 20%;
   top: 5%;
-  background-color: black;
+  // background-color: black;
   font-weight: 400;
 
   h3 {
@@ -33,17 +33,17 @@
     font-size: 2rem;
     font-family: global.$RegularRale;
     @media (max-width: 1260px) {
-      font-size: 18px;
+      font-size: 1.5rem;
     }
   }
   p {
     color: white;
-    font-size: 14px;
+    font-size: 1.5rem;
     font-family: global.$RegularRale;
     @media (max-width: 1260px) {
-      font-size: 12px;
+      font-size: 16px;
     }
-    @media (max-width: 1015px) {
+    @media (max-width: 1145px) {
       font-size: 12px;
     }
   }
