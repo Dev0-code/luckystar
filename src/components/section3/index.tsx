@@ -98,9 +98,9 @@ function Section3() {
                 <p>
                   {" "}
                   Whether you're looking to trade your digital gold or
-                  eventually convert it into physical gold bars or coins, we've
+                  , we've
                   designed our platform to offer you maximum flexibility and
-                  control over your investments.
+                  control over your investments. 
                 </p>
                 <div className="invest-btn">
                   <button
