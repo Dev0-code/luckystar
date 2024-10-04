@@ -75,10 +75,13 @@ function Section4() {
       </video>
       <div className="section4-bg">
         <Container>
-          <Row className="g-0">
-            <div className="heading-textt">
+        <div className="heading-textt">
               <h2>PURCHASE OUR COLLECTION</h2>
             </div>
+          <Row className="g-0">
+           
+            <br />
+            <br />
             <Col lg={6} md={6}>
               {/* <br /> */}
               <div
