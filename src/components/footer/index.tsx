@@ -61,23 +61,23 @@ function Footer() {
                   <br />
                   <div className="social-icon-div-main">
                     <div className="social-icons-div">
-                      <SlSocialInstagram size={40} color="green" />
+                      <SlSocialInstagram size={40} />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialFacebook size={40} color=" blue" />
+                      <SlSocialFacebook size={40} />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialLinkedin size={34} color="red" />
+                      <SlSocialLinkedin size={34}  />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialTwitter size={40} color="yellow" />
+                      <SlSocialTwitter size={40} />
                     </div>
                   </div>
                   <br />
                   <br />
+                  {/* <br />
                   <br />
-                  <br />
-                  <br />
+                  <br /> */}
                   <div className="app-log-footer">
                     <img
                       src="/applogo.png"
@@ -93,7 +93,7 @@ function Footer() {
         <br />
         <div className="poweredby-div">
           <div className="text-powerd">
-            <h4>Powerd By Bairuha Tech</h4>
+            <h4>Powerd By:Bairuha Tech</h4>
             <h4>© 2024 Luckystargold. All rights reserved </h4>
           </div>
         </div>
