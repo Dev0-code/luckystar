@@ -83,9 +83,9 @@ function Section3() {
           <Row>
             <Col xs={12} md={6}>
               <div className="section3-main-div ">
-                <h4> invest in gold
-                  physically </h4>
-                <h5> Lets see the Gold Investment</h5>
+                <h3> invest in gold
+                  physically </h3>
+                <h4> Lets see the Gold Investment</h4>
                 <p>
                 Purchase digital gold backed by real, physical gold, securing ownership of assets stored in trusted, high-security vaults. Invest confidently and experience the future of gold investment today!                </p>
 
