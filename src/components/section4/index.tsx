@@ -74,10 +74,11 @@ function Section4() {
         <source src="/section4bgvideo.mp4" type="video/mp4" />
       </video>
       <div className="section4-bg">
-        <Container>
-        <div className="heading-textt">
+      <div className="heading-textt">
               <h2>PURCHASE OUR COLLECTION</h2>
             </div>
+        <Container>
+      
           <Row className="g-0">
            
             <br />
