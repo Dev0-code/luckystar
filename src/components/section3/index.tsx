@@ -83,8 +83,8 @@ function Section3() {
           <Row>
             <Col xs={12} md={12}>
               <div className="section3-main-div ">
-                <h2>INVEST IN GOLD </h2>
-                <h2>PHYSICALLY</h2>
+                <h3>INVEST IN GOLD </h3>
+                <h3>PHYSICALLY</h3>
                 <h4> Lets see the Gold Investment</h4>
                 <p>
                   With our platform, you have the opportunity to purchase
@@ -121,93 +121,11 @@ function Section3() {
                 >
                   Investment In Gold
                 </button>
-                {/* <a href="https://digigold.luckystargold.com/" target="_blank">
-                  <button className="defult-btn " ref={buttonRef}>
-                    Invest In Gold{" "}
-                  </button>
-                </a> */}
               </div>
             </Col>
           </Row>
         </Container>
       </div>
-      {/* <div
-        ref={imgRef}
-        className="section-padding common-txt-font"
-        style={{ overflow: "hidden" }}
-      >
-        <div className="row mx-0">
-          <div className="col-lg-3 pe-lg-5 ps-0"> */}
-      {/* <img
-              src="/gold-coin.png"
-              className="img-fluid img1"
-              alt="Bracelet"
-            /> */}
-      {/* </div>
-          <div className="col-lg-6 d-flex align-items-center justify-content-center">
-            <h3 className="text-center" ref={textReff}>
-              Invest In Gold <br /> Physically
-            </h3>
-          </div>
-          <div className="col-lg-3 ps-lg-5"> */}
-      {/* <img src="/gold-inhand.png" className="img-fluid" alt="Bracelet" /> */}
-      {/* </div>
-        </div>
-        <div className="row mt-lg-3 mx-0">
-          <div className="col-lg-4 d-flex justify-content-end">
-            {" "} */}
-      {/* <img
-              src="/gold-bar.png"
-              className="img-fluid align-self-center"
-              alt="Bracelet"
-            /> */}
-      {/* </div>
-          <div
-            className="col-lg-4 d-flex justify-content-center"
-            onClick={() =>
-              window.open("https://digigold.luckystargold.com/", "_blank")
-            }
-          >
-            {" "}
-            <img
-              src="/gold-stone.png"
-              className="img-fluid align-self-center"
-              alt="Bracelet"
-            />
-          </div>
-          <div className="col-lg-4 d-flex justify-content-end pe-0">
-            {" "} */}
-      {/* <img
-              src="/gold-bars.png"
-              className="img-fluid align-self-end"
-              alt="Bracelet"
-            /> */}
-      {/* </div>
-        </div>
-        <div className="px-xlg-5">
-          <p className=" section-3-container mx-auto px-lg-5 fs-5 px-xlg-5">
-            With our platform, you can purchase digital gold that is backed by
-            real, physical gold. When you buy digital gold through our website,
-            you're not just making a virtual transaction; you're actually
-            acquiring ownership of physical gold that we securely store for you.
-            This offers the convenience of digital transactions with the
-            security and assurance of owning tangible gold. Whether you want to
-            trade or eventually convert it into physical gold, our service gives
-            you the flexibility to manage your gold investments with ease.
-          </p>
-        </div>
-        <div className="d-flex justify-content-center mt-lg-5">
-          <button
-            className="home-btn rounded-pill align-self-start mt-3 mt-lg-5"
-            ref={buttonRef}
-            onClick={() =>
-              window.open("https://digigold.luckystargold.com/", "_blank")
-            }
-          >
-            Investment In Gold
-          </button>
-        </div>
-      </div> */}
     </section>
   );
 }

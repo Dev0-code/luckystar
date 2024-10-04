@@ -24,7 +24,7 @@ function Footer() {
             <Col xs={12} md={3}>
               <div className="contact-us">
                 <div className="sub-div-contact">
-                  <h3>Contact Us</h3>
+                  <h3>contact us</h3>
                   <br />
                   <h4>Phone</h4>
                   <h5>+(91)9054 625 822</h5>
@@ -40,44 +40,79 @@ function Footer() {
             <Col xs={12} md={5}>
               <div className="usefull-links">
                 <div className="sub-usefull">
-                  <h3>Use Full Links</h3>
+                  <h3>use full links</h3>
                   <br />
-                  <h5>About</h5>
+                  <h5
+                    onClick={() =>
+                      window.open(
+                        "https://store.luckystargold.com/about",
+                        "_blank"
+                      )
+                    }
+                  >
+                    About
+                  </h5>
                   <br />
                   <h5>Contact Us</h5>
                   <br />
-                  <h5>Store</h5>
+                  <h5
+                    onClick={() =>
+                      window.open("https://store.luckystargold.com/", "_blank")
+                    }
+                  >
+                    Store
+                  </h5>
                   <br />
-                  <h5>Customization</h5>
+
+                  <h5
+                    onClick={() =>
+                      window.open(
+                        "https://customize.luckystargold.com/",
+                        "_blank"
+                      )
+                    }
+                  >
+                    Customization
+                  </h5>
+
                   <br />
-                  <h5>Digital Gold</h5>
+                  <h5
+                    onClick={() =>
+                      window.open(
+                        "https://digigold.luckystargold.com/",
+                        "_blank"
+                      )
+                    }
+                  >
+                    Digital Gold
+                  </h5>
                 </div>
               </div>
             </Col>
             <Col xs={12} md={4}>
               <div className="social-media-div">
                 <div className="sub-social">
-                  <h3 className=" w-75 text-end">Social Media</h3>
+                  <h3 className=" w-75 text-end">social media</h3>
                   <br />
                   <div className="social-icon-div-main">
                     <div className="social-icons-div">
-                      <SlSocialInstagram size={40} />
+                      <SlSocialInstagram size={30} />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialFacebook size={40} />
+                      <SlSocialFacebook size={30} />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialLinkedin size={34}  />
+                      <SlSocialLinkedin size={30} />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialTwitter size={40} />
+                      <SlSocialTwitter size={30} />
                     </div>
                   </div>
                   <br />
                   <br />
-                  {/* <br />
                   <br />
-                  <br /> */}
+                  <br />
+                  <br />
                   <div className="app-log-footer">
                     <img
                       src="/applogo.png"

@@ -75,12 +75,12 @@ function Section4() {
       </video>
       <div className="section4-bg">
         <Container>
-          <Row>
-            <Col xs={12} md={12}>
-              <div className="heading-textt">
-                <h2>PURCHASE OUR COLLECTION</h2>
-              </div>
-              <br />
+          <Row className="g-0">
+            <div className="heading-textt">
+              <h2>PURCHASE OUR COLLECTION</h2>
+            </div>
+            <Col lg={6} md={6}>
+              {/* <br /> */}
               <div
                 className="contect-main-div"
                 onClick={() =>
@@ -96,7 +96,6 @@ function Section4() {
                   <br />
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
-                  <br />
 
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
@@ -113,161 +112,64 @@ function Section4() {
                   <br />
                   <br />
                   <h3>Halo No.1 – a full set ring</h3>
-                  <br />
-                  <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
-                  </h3>
-                </div>
-
-                <div className="content-sub-divs">
-                  <img
-                    src="/thickbangle.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                  <br />
-                  <br />
-                  <h3>Halo No.1 – a full set ring</h3>
-                  <br />
 
                   <h3>
                     40 beautiful, colourless, triple excellent cut diamonds set
                     in a slim band of solid gold.
                   </h3>
                 </div>
-
-                <div className="content-sub-divs">
-                  <img
-                    src="/thickbangle.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                  <br />
-                  <br />
-                  <h3>Halo No.1 – a full set ring</h3>
-                  <br />
-
-                  <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
-                  </h3>
-                </div>
-              </div>
-              <br />
-              <br />
-              <br />
-              <br />
-              <div className="section4-btn">
-                <a href="https://store.luckystargold.com/" target="_blank">
-                  <button className="defult-btn " ref={buttonRef}>
-                    Vist Our Store{" "}
-                  </button>
-                </a>
               </div>
             </Col>
+            <Col md={6} lg={6}>
+              <div className="contect-main-div">
+                <div className="content-sub-divs">
+                  <img
+                    src="/thickbangle.png"
+                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    alt="Image1"
+                  />
+                  <br />
+                  <br />
+                  <h3>Halo No.1 – a full set ring</h3>
+
+                  <h3>
+                    40 beautiful, colourless, triple excellent cut diamonds set
+                    in a slim band of solid gold.
+                  </h3>
+                </div>
+
+                <div className="content-sub-divs">
+                  <img
+                    src="/thickbangle.png"
+                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    alt="Image1"
+                  />
+                  <br />
+                  <br />
+                  <h3>Halo No.1 – a full set ring</h3>
+
+                  <h3>
+                    40 beautiful, colourless, triple excellent cut diamonds set
+                    in a slim band of solid gold.
+                  </h3>
+                </div>
+              </div>
+
+              <br />
+              <br />
+              <br />
+              <br />
+            </Col>
+            <div className="section4-btn">
+              <a href="https://store.luckystargold.com/" target="_blank">
+                <button className="defult-btn " ref={buttonRef}>
+                  Vist Our Store{" "}
+                </button>
+              </a>
+            </div>
           </Row>
         </Container>
       </div>
-      {/* <div
-        ref={imgRef}
-        className=" section4-bg section-padding"
-        style={{ overflow: "hidden" }}
-      >
-  
-        <Container>
-          <h4 className="text-center" ref={textRef}>
-            Purchase Our Collection
-          </h4>
-          <div className="row mt-3 mt-lg-5 pt-lg-4">
-            <div
-              className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3  text-center  pt-3 "
-              onClick={() =>
-                window.open(
-                  "http://store.luckystargold.com/product/details?pid=8dcc2d12-034b-4b62-916f-b2223ee35cf8&name=RWNCL103",
-                  "_blank"
-                )
-              }
-            >
-              <img src="/neclace-image.png" className="w-90" alt="Bracelet" />
-              <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
-                <span>
-                  RWNCL103 <br />
-                  NECLACE
-                </span>
-                <span>
-                  Wide range of low weight neclace with zero making offer
-                  available. Grab yours.
-                </span>
-                <span className="price">2572.17 AED</span>
-              </div>
-            </div>
-            <div
-              className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 "
-              onClick={() =>
-                window.open(
-                  "http://store.luckystargold.com/product/details?pid=9e384bfa-f1a9-4420-91a7-3e686fd1750c&name=22kt%20Gold%20Earrings%20adorned%20with%20Exquisite%20Round%20Gemstones?",
-                  "_blank"
-                )
-              }
-            >
-              <img src="/earring-image.png" className="w-90" alt="Bracelet" />
-              <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
-                <span>
-                  EARRINGS
-                  <br />
-                  22kt Gold Earrings adorned with Exquisite Round Gemstones
-                </span>
-                <span>
-                  22kt Gold Earrings adorned with Exquisite Round Gemstones
-                </span>
-                <span className="price">399.56 AED</span>
-              </div>
-            </div>
-            <div
-              className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 "
-              onClick={() =>
-                window.open(
-                  "http://store.luckystargold.com/product/details?pid=960939af-7a47-444d-a36c-e8580e9a624b&name=RWBNG103",
-                  "_blank"
-                )
-              }
-            >
-              <img src="/gold-bangles.png" className="w-90" alt="Bracelet" />
-              <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
-                <span>
-                  RWBNG103 <br />
-                  Gold Bangles
-                </span>
-                <span>ZERO MAKING CHARGES WITH STUNNING DESIGN</span>
-                <span className="price">3428.58 AED</span>
-              </div>
-            </div>
-            <div className="col-lg-3 px-0 d-flex flex-column align-items-center  gap-3 text-center  pt-3 ">
-              <img src="/ring-gold.png" className="w-90" alt="Bracelet" />
-              <div className="d-flex flex-column gap-3 gap-lg-5 box py-4 px-4">
-                <span>
-                  KIDS RING
-                  <br />
-                  from "PAMP"
-                </span>
-                <span>KIDS RING</span>
-                <span className="price">324.84 AED</span>
-              </div>
-            </div>
-          </div>
-          <div className="d-flex justify-content-center mt-3 mt-lg-5">
-            <a href="https://store.luckystargold.com/" target="_blank">
-              <button
-                className="home-btn rounded-pill align-self-start "
-                ref={buttonRef}
-              >
-                Visit Store
-              </button>
-            </a>
-          </div>
-        </Container>
-      </div> */}
     </section>
   );
 }

@@ -9,12 +9,7 @@ function Section1() {
   const imgRef = useRef(null);
   const elementRef = useRef(null);
   const buttonRef = useRef(null);
-  // const staticOrnamants = [
-  //   "/bangle.png",
-  //   "/chainn.png",
-  //   "/neclease.png",
-  //   "thickbangle.png",
-  // ];
+
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -85,12 +80,12 @@ function Section1() {
             className=""
             src="/phone.png"
             alt="overlay"
-            style={{ width: "100px", height: "50px" }}
+            style={{ width: "40px", height: "40px" }}
           />
         </div>
         <Container>
           <Row>
-          <div className="heading-div">
+            <div className="heading-div">
               <h3>CUSTOMIZE OUR COLLECTION</h3>
             </div>
             <Col md={6} sm={6} lg={6}>
@@ -204,109 +199,6 @@ function Section1() {
               </div>
             </Col>
           </Row>
-
-          {/* <Row>
-            <div className="home-part-section1">
-            <div className="ornamans-page">
-              <h3 className="text-center  d-none d-lg-block section-1-title">
-                Customize Our Collection
-              </h3>
-              <br />
-              <div className="ornamans">
-                <Col md={6} > */}
-          {/* <div
-                  className="  ornamans-1 "
-                  onClick={() =>
-                    window.open(
-                      "https://customize.luckystargold.com/",
-                      "_blank"
-                    )
-                  }
-                >
-                  <img
-                    src="/ring22-gold.svg"
-                    color="red"
-                    className="img-fluid w-75 filter-green hover"
-                    alt="Image1"
-                  />
-                </div> */}
-          {/* <div
-                  className="ornamans-1 "
-                  onClick={() =>
-                    window.open(
-                      "https://customize.luckystargold.com/",
-                      "_blank"
-                    )
-                  }
-                >
-                  <img
-                    src="/ring.svg"
-                    className="img-fluid w-75 align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                </div>
-                </Col>
-
-
-
-
-
-
-
-
-
-                <Col>
-                <div
-                  className="ornamans-1 "
-                  onClick={() =>
-                    window.open(
-                      "https://customize.luckystargold.com/",
-                      "_blank"
-                    )
-                  }
-                >
-                  <img
-                    src="/neclace-gold.svg"
-                    className="img-fluid w-75 align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                </div>
-                <div
-                  className="ornamans-1 "
-                  onClick={() =>
-                    window.open(
-                      "https://customize.luckystargold.com/",
-                      "_blank"
-                    )
-                  }
-                >
-                  <img
-                    src="/bangle-gold.svg"
-                    className="img-fluid w-75 align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                </div>
-                </Col>
-              </div>
-          
-            </div>
-            
-            </div>
-          </Row>
-          <Row>
-            {staticOrnamants.map((item, key) => (
-              <Col xs={12} md={3}>
-                <div className="oranamens-img">
-                  <div className="orrnamans-img-div">
-                    <img src={item} alt="" className="ornaments_static" />
-                  </div>
-                </div>
-              </Col>
-            ))}
-            <br />
-            <br />
-           
-          </Row> */}
         </Container>
         <div className=" custemize-btn ">
           <a href="https://customize.luckystargold.com/" target="_blank">

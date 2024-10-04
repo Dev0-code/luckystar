@@ -4,39 +4,23 @@
   height: 100vh;
   position: relative;
   // overflow: hidden;
-  // z-index: 999;
+  z-index: 999;
   font-size: 3rem;
   background-size: cover;
- 
 }
 .section1-bg {
   width: 100%;
-  height: 100vh;  
+  height: 100vh;
   overflow: hidden;
-  // background-color: green;
   display: flex;
-  // align-items: center;
-  // justify-content: center;
   flex-direction: column;
   position: absolute;
   top: 2%;
 }
-// .h4{
-//   text-align: center;
-//   font-size: 5rem;
-//   color: #f5d568 !important;
-//   font-family: global.$Black;
-//   line-height: 4rem;
-//   // font-size: 100px;
-//   @media (max-width: 992px) {
-//     line-height: 3rem;
-//   }
 
-// }
 .heading-div {
   width: 100%;
   height: 10vh;
-  // background-color: red;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -45,8 +29,7 @@
     font-size: 3rem;
     color: #f5d568 !important;
     font-family: global.$Black;
-    // line-height: 4rem;
-    @media (max-width: 992px) { 
+    @media (max-width: 992px) {
       line-height: 3rem;
     }
   }
@@ -54,46 +37,18 @@
 .ornamans-mai-div {
   width: 100%;
   height: 25vh;
-  // background-color: red;
   display: flex;
-  // justify-content: ;
-  // align-items: center;
 }
 
-// .home-part-section1 {
-//   width: 100%;
-//   height: 100vh;
-//   position: absolute;
-//   // left: 10%;
-//   top: 0%;
-//   background-color: orange;
-//   display: flex;
-// }
-
-// .section-1-title {
-//   font-size: 3rem;
-//   color: #f5d568 !important;
-//   font-family:global.$Bold;
-//   // @media (max-width: 992px) {
-//   //   font-size: 3rem;
-//   //   line-height: 3rem;
-//   // }
-// }
-// .ornamans-page {
-//   width: 100%;
-//   height: 80vh;
-//   display: flex;
-//   flex-direction: column;
-//   align-items: center;
-//   background-color: violet;
-// }
 .ornamans {
   width: 100%;
-  // height: 0vh;
   display: flex;
-  // justify-content: space-between;
+  justify-content: space-between;
   align-items: center;
   // background-color: orange;
+}
+.ornamans:hover {
+  color: #f5d568;
 }
 
 .ornamans-1:hover {
@@ -138,7 +93,7 @@
   border-radius: 8px;
   border: 1px solid #f5d568;
   background-color: #f5d56833;
-  font-family:global.$RegularRale;
+  font-family: global.$RegularRale;
   color: white;
   cursor: pointer;
 }
@@ -146,20 +101,6 @@
   background-color: #f5d568;
   color: black;
 }
-
-// .box-main {
-//   .hover {
-//     display: none;
-//   }
-//   &:hover .active {
-//     display: none;
-//   }
-
-//   &:hover .hover {
-//     display: block;
-//     scale: 1.1;
-//   }
-// }
 
 .chat-icon {
   width: 96%;

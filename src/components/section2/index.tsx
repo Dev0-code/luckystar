@@ -112,9 +112,7 @@ function Section2() {
                   className="full-width-video align-bottom"
                   style={{ height: "70vh", objectFit: "cover", width: "100%" }}
                 >
-                  <source type="video/mp4" src="/videosection.mp4" />
-
-                  {/* <source src="/ladynecklaisvideo.mp4" type="video/mp4" /> */}
+                  <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
                 </video>
               </div>
             </Col>
