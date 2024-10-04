@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from "react";
 import "./style.scss";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Container } from "react-bootstrap";
+import { Container, Row } from "react-bootstrap";
 gsap.registerPlugin(ScrollTrigger);
 
 function VideoSection() {
@@ -64,16 +64,18 @@ function VideoSection() {
             window.open("http://store.luckystargold.com/", "_blank")
           }
         >
-          <h3> Making Charge </h3>
+          <h3 className="text-white"> Making Charge </h3>
           <h4>
             Craft Gold Jewelery With <br />
             Zero Making Charges!
           </h4>
         </div>
-        <br />
+       
         <div className=" vist-btn  mt-3 mt-lg-5">
           <a href="https://store.luckystargold.com/" target="_blank">
-            <button className="defult-btn " ref={buttonRef}>
+            <button className="defult-btn "
+            //  ref={buttonRef}
+            >
               Vist store
             </button>
           </a>

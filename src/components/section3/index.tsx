@@ -48,14 +48,14 @@ function Section3() {
       buttonRef.current,
       { x: "-100%", opacity: 0 }, // Start 30% to the left with opacity 0
       {
-        x: "0%", // End at the original position
+        x: "10%", // End at the original position
         opacity: 1, // Fully visible
         duration: 1.5, // Duration of the animation
         ease: "power3.out", // Smooth easing
         scrollTrigger: {
           trigger: buttonRef.current,
-          start: "top 100%", // Trigger animation when element is 70% from the top
-          end: "top 60%", // End when the top of the button is 50% from the top of the viewport
+          start: "top 40%", // Trigger animation when element is 70% from the top
+          end: "top 20%", // End when the top of the button is 50% from the top of the viewport
           scrub: 2, // Smooth animation synced with scroll
         },
       }
@@ -81,10 +81,10 @@ function Section3() {
         </video>
         <Container>
           <Row>
-            <Col xs={12} md={12}>
+            <Col xs={12} md={6}>
               <div className="section3-main-div ">
-                <h3>INVEST IN GOLD </h3>
-                <h3>PHYSICALLY</h3>
+                <h3> invest in gold 
+                physically </h3>
                 <h4> Lets see the Gold Investment</h4>
                 <p>
                   With our platform, you have the opportunity to purchase
@@ -99,28 +99,27 @@ function Section3() {
                   {" "}
                   We understand how important it is to balance the convenience
                   of modern technology with the security of traditional assets.
-                  That's why our service provides you with the best of both
-                  worlds—enabling easy, hassle-free digital transactions while
-                  giving you the peace of mind that comes with owning tangible
-                  gold.
+                  
                 </p>
                 <p>
                   {" "}
                   Whether you're looking to trade your digital gold or
                   eventually convert it into physical gold bars or coins, we've
                   designed our platform to offer you maximum flexibility and
-                  control over your investments. You can trust us to make
-                  managing your gold simple, secure, and transparent.
+                  control over your investments.
                 </p>
+                <div className="invest-btn">
                 <button
                   className="defult-btn "
-                  ref={buttonRef}
+                  // ref={buttonRef}
                   onClick={() =>
                     window.open("https://digigold.luckystargold.com/", "_blank")
                   }
                 >
                   Investment In Gold
                 </button>
+                </div>
+             
               </div>
             </Col>
           </Row>

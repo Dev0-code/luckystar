@@ -22,31 +22,33 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  // gap: 23px;
   h3 {
     font-family: global.$Regular;
-    color: #f5d568;
+    // color: #f5d568;
     // background-color: rgb(8, 178, 251);
-    font-weight: 400;
+    font-weight: 300;
     text-align: center;
-    font-size: 4rem;
+    font-size: 3rem;
     @media (max-width: 1024px) {
-      font-size: 3.5rem;
+      font-size: 3rem;
     }
     @media (max-width: 992px) {
-      font-size: 3rem;
+      font-size: 2.5rem;
     }
   }
   h4 {
     font-family: global.$Regular;
-    color: #f5d568 !important;
-    font-size: 2rem;
+    color: white;
+    // color: #f5d568 !important;
+    font-size: 1.5rem;
     font-weight: 500;
     width: 100%;
     line-height: 3rem;
-    // background-color: red;
+    // background-color: red; 
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: end;
     @media (max-width: 1024px) {
       font-size: 1.5rem;
     }
@@ -56,19 +58,19 @@
   }
 }
 
-.Home-videoHover-img {
-  width: 30rem;
-  // background-color: green;
-}
+// .Home-videoHover-img {
+//   width: 30rem;
+//   // background-color: green;
+// }
 
 .vist-btn {
   width: 100%;
-  // background-color: green;
+  // background-color: orange;
   display: flex;
   align-items: center;
   justify-content: center;
   position: absolute;
-  bottom: 15%;
+  bottom: 12%;
   left: 0%;
   // @media screen and (max-width:1160px) {
   //   bottom: 10%;

@@ -45,7 +45,7 @@ function Section1() {
     );
     gsap.fromTo(
       buttonRef.current,
-      { x: "-100%", opacity: 0 }, // Start 30% to the left with opacity 0
+      { x: "-90%", opacity: 0 }, // Start 30% to the left with opacity 0
       {
         x: "0%", // End at the original position
         opacity: 1, // Fully visible
@@ -54,7 +54,7 @@ function Section1() {
         scrollTrigger: {
           trigger: buttonRef.current,
           start: "top 100%", // Trigger animation when element is 70% from the top
-          end: "top 70%", // End when the top of the button is 50% from the top of the viewport
+          end: "top 80%", // End when the top of the button is 50% from the top of the viewport
           scrub: 2, // Smooth animation synced with scroll
         },
       }
@@ -86,7 +86,7 @@ function Section1() {
         <Container>
           <Row>
             <div className="heading-div">
-              <h3>CUSTOMIZE OUR COLLECTION</h3>
+              <h3>customize our collection</h3>
             </div>
             <Col md={6} sm={6} lg={6}>
               <div className="ornamans-mai-div">
