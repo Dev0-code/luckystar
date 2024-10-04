@@ -85,7 +85,7 @@ function Section2() {
         playsInline
         muted
         className="full-width-video align-bottom"
-        style={{ height: "100%", objectFit: "cover", width: "100%" }}
+        style={{ height: "100vh", objectFit: "cover", width: "100%" }}
       >
         <source src="/section2bgvideo.mp4" type="video/mp4" />
       </video>
@@ -98,13 +98,13 @@ function Section2() {
       >
         <Container>
           <Row>
-            <div className="heading-div ">
-              <h3>make yor own jellery </h3>
+            <div className="heading-div h-100">
+              <h3>make your own juwellery</h3>
             </div>
             <br />
             <Col sm={12} lg={6} md={6}>
               <div className="main-img1">
-                {/* <video
+                <video
                   loop
                   autoPlay={true}
                   playsInline
@@ -113,7 +113,7 @@ function Section2() {
                   style={{ height: "70vh", objectFit: "cover", width: "100%" }}
                 >
                   <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
-                </video> */}
+                </video>
               </div>
             </Col>
             <Col sm={12} md={6} lg={6}>
@@ -123,9 +123,8 @@ function Section2() {
                   <p>
                     If you've ever seen a piece of Jewellery in an old photo or
                     online that you wished you could own, now you can make it a
-                    reality. 
-                    {/* Simply send us the image, and we'll craft the
-                    Jewellery exactly to your liking.{" "} */}
+                    reality. Simply send us the image, and we'll craft the
+                    Jewellery exactly to your liking.{" "}
                   </p>
 
                   <p>
@@ -138,23 +137,21 @@ function Section2() {
                     always dreamed of, tailored just for you.
                   </p>
                 </div>
-                {/* <div className="sub-img-in-main-div">
-                  <img src="/ladyphoto.png" className=" w-50 h-75" alt="" />
+                <div className="sub-img-in-main-div">
+                  <img src="/ladyphoto.png" className="w-50" alt="" />
                   <img
                     src="/ladyphoto2.png"
-                    className="img-fluid img-dual w-50 h-75 "
+                    className="img-fluid img-dual w-50 h-100 "
                     alt=""
                   />
-                </div> */}
+                </div>
                 {/* <p className="last-text">
                   Do you have a design in mind? We’d love to hear all about it!
                   Share your ideas with us, and we’ll get back to you shortly.
                 </p> */}
               </div>
             </Col>
-        
-          </Row>
-          {/* <div className="section2-btn">
+            <div className="section2-btn">
               <button
                 className="defult-btn "
                 ref={buttonRef}
@@ -164,7 +161,8 @@ function Section2() {
               >
                 Send Your Design
               </button>
-            </div> */}
+            </div>
+          </Row>
         </Container>
       </div>
     </section>
