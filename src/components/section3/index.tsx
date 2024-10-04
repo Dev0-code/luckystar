@@ -83,23 +83,17 @@ function Section3() {
           <Row>
             <Col xs={12} md={6}>
               <div className="section3-main-div ">
-                <h3> invest in gold 
-                physically </h3>
-                <h4> Lets see the Gold Investment</h4>
+                <h4> invest in gold
+                  physically </h4>
+                <h5> Lets see the Gold Investment</h5>
                 <p>
-                  With our platform, you have the opportunity to purchase
-                  digital gold that's directly backed by real, physical gold.
-                  When you buy digital gold through our website, you're not just
-                  completing a virtual transaction—you're securing ownership of
-                  actual, physical gold that we safely store for you in trusted,
-                  high-security vaults.
-                </p>
+                Purchase digital gold backed by real, physical gold, securing ownership of assets stored in trusted, high-security vaults. Invest confidently and experience the future of gold investment today!                </p>
 
                 <p>
                   {" "}
                   We understand how important it is to balance the convenience
                   of modern technology with the security of traditional assets.
-                  
+
                 </p>
                 <p>
                   {" "}
@@ -109,17 +103,17 @@ function Section3() {
                   control over your investments.
                 </p>
                 <div className="invest-btn">
-                <button
-                  className="defult-btn "
-                  // ref={buttonRef}
-                  onClick={() =>
-                    window.open("https://digigold.luckystargold.com/", "_blank")
-                  }
-                >
-                  Investment In Gold
-                </button>
+                  <button
+                    className="defult-btn "
+                    // ref={buttonRef}
+                    onClick={() =>
+                      window.open("https://digigold.luckystargold.com/", "_blank")
+                    }
+                  >
+                    Investment In Gold
+                  </button>
                 </div>
-             
+
               </div>
             </Col>
           </Row>
