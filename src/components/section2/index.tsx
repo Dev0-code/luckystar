@@ -148,8 +148,6 @@ function Section2() {
                 <p className="last-text">
                   Do you have a design in mind? We’d love to hear all about it!
                   Share your ideas with us, and we’ll get back to you shortly.
-                  Your creativity truly inspires us, and we can’t wait to
-                  collaborate. Let’s bring your vision to life together!
                 </p>
               </div>
             </Col>
