@@ -102,8 +102,7 @@ function Section4() {
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
+Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
                   </h3>
                 </div>
 
@@ -118,8 +117,8 @@ function Section4() {
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
+                  Hoop earrings in rose gold, adorned with small, sparkling diamonds.
+
                   </h3>
                 </div>
               </div>
@@ -142,12 +141,6 @@ function Section4() {
                   <h3>
                   25 princess-cut diamonds in a pavé setting on a rose gold band.
 
-
-
-
-
-
-
                   </h3>
                 </div>
 
@@ -162,8 +155,8 @@ function Section4() {
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
+                  A classic pearl necklace with a diamond-studded clasp in white gold.
+
                   </h3>
                 </div>
               </div>
