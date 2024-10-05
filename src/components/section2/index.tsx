@@ -92,7 +92,7 @@ function Section2() {
       <div
         className="sectin2-div"
         onClick={() =>
-          window.open("https://www.uploadyours.luckystargold.com/", "_blank")
+          window.open("https://customize.luckystargold.com/", "_blank")
         }
       >
         <Container>

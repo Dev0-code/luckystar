@@ -93,7 +93,7 @@ function Section4() {
               >
                 <div className="content-sub-divs">
                   <img
-                    src="/thickbangle.png"
+                    src="/card-img4.png"
                     className="img-fluid  w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
@@ -109,7 +109,7 @@ function Section4() {
 
                 <div className="content-sub-divs">
                   <img
-                    src="/thickbangle.png"
+                    src="/card-img2.png"
                     className="img-fluid h-50 w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
@@ -126,9 +126,12 @@ function Section4() {
             </Col>
             <Col md={6} lg={6}>
               <div className="contect-main-div">
-                <div className="content-sub-divs">
+                <div className="content-sub-divs"
+                onClick={() =>
+                  window.open("https://customize.luckystargold.com/", "_blank")
+                }>
                   <img
-                    src="/thickbangle.png"
+                    src="/card-img3.png"
                     className="img-fluid h-50 w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />
@@ -137,14 +140,20 @@ function Section4() {
                   <h3>Halo No.1 – a full set ring</h3>
 
                   <h3>
-                    40 beautiful, colourless, triple excellent cut diamonds set
-                    in a slim band of solid gold.
+                  25 princess-cut diamonds in a pavé setting on a rose gold band.
+
+
+
+
+
+
+
                   </h3>
                 </div>
 
                 <div className="content-sub-divs">
                   <img
-                    src="/thickbangle.png"
+                    src="/card-img1.png"
                     className="img-fluid h-25 w-100 align-self-center filter-green hover"
                     alt="Image1"
                   />

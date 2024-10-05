@@ -69,7 +69,7 @@ function Header() {
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
-                href="http://store.luckystargold.com/"
+                href="https://store.luckystargold.com/"
                 target="_blank"
               >
                 Store Gold
@@ -91,7 +91,7 @@ function Header() {
                 href="https://customize.luckystargold.com/"
                 target="_blank"
               >
-                Creat My Own
+                  Create My Own
               </a>
             </li>
           </ul>
