@@ -27,14 +27,14 @@ function Footer() {
                   <h3 className="major-texts">contact us</h3>
                   
                   <h4>Phone</h4>
-                  <h5>+971 54 581 6161</h5>  
+                  <h4>+971 54 581 6161</h4>  
                  
                   <h4>Email</h4>
-                  <h5>sales@luckystargold.com</h5>
+                  <h4>sales@luckystargold.com</h4>
                   
-                  <h4>Address</h4>
-                  <h5>LSG Digital Gold, Dalmook 3 Building Shop No5,
-                  Near Women's Museum Gold Souk, Dubai, UAE</h5>
+                  <h4>Address:</h4>
+                  <h4>LSG Digital Gold, Dalmook 3 Building Shop No5,
+                   Dubai, UAE</h4>
                 </div>
               </div>
             </Col>

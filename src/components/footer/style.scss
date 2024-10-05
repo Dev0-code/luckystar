@@ -25,14 +25,18 @@
   color: white;
   cursor: pointer;
 
-  // gap: 10px;
+  gap: 10px;
   // background-color: blue;
-
-  h5 {
-    font-size: 1rem;
+  h4 {
+    font-size: 20px;
     font-weight: 500;
     font-family: global.$RegularRale;
+    @media (max-width:1024px) {
+      font-size: 18px;
+      
+    }
   }
+ 
 }
 .major-texts{
   font-size: 1rem;
@@ -45,11 +49,7 @@
   }
 }
 
-h4 {
-  font-size: 1rem;
-  font-weight: 500;
-  font-family: global.$RegularRale;
-}
+
 .usefull-links {
   width: 100%;
   padding: 15px;
@@ -58,6 +58,12 @@ h4 {
   display: flex;
   align-items: end;
   // background-color: orange;
+  h5 {
+    // font-size: 18px;
+    // font-size: 1rem;
+    font-weight: 500;
+    font-family: global.$RegularRale;
+  }
 }
 
 .sub-usefull {
