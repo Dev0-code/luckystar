@@ -23,17 +23,18 @@ function Footer() {
           <Row>
             <Col xs={12} md={3}>
               <div className="contact-us">
-                <div className="sub-div-contact mt-0">
+                <div className="sub-div-contact mt-0 ">
                   <h3 className="major-texts">contact us</h3>
                   
                   <h4>Phone</h4>
-                  <h5>+(91)9054 625 822</h5>  
+                  <h5>+971 54 581 6161</h5>  
                  
                   <h4>Email</h4>
-                  <h5>info@valavilg.com</h5>
+                  <h5>sales@luckystargold.com</h5>
                   
                   <h4>Address</h4>
-                  <h5>valavil,valave,kerala</h5>
+                  <h5>LSG Digital Gold, Dalmook 3 Building Shop No5,
+                  Near Women's Museum Gold Souk, Dubai, UAE</h5>
                 </div>
               </div>
             </Col>
@@ -51,7 +52,13 @@ function Footer() {
                   >
                     About
                   </h5>
-                  <h5>Contact Us</h5>
+                  <h5 onClick={() =>
+                      window.open(
+                        "https://store.luckystargold.com/Contactus",
+                        "_blank"
+                      )
+                    }
+                  >Contact Us</h5>
                   <h5
                     onClick={() =>
                       window.open("https://store.luckystargold.com/", "_blank")

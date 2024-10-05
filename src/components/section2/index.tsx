@@ -89,7 +89,6 @@ function Section2() {
       >
         <source src="/section2bgvideo.mp4" type="video/mp4" />
       </video>
-
       <div
         className="sectin2-div"
         onClick={() =>
@@ -126,7 +125,6 @@ function Section2() {
                     reality. Simply send us the image, and we'll craft the
                     Jewellery exactly to your liking.{" "}
                   </p>
-
                   <p>
                     Whether it's a vintage design, a modern piece, or something
                     entirely unique, we'll bring your vision to life, ensuring
