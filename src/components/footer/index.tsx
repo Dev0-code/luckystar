@@ -123,6 +123,7 @@ function Footer() {
               </div>
             </Col>
           </Row>
+       
         </Container>
         <br />
         <div className="poweredby-div">
