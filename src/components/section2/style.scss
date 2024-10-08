@@ -39,8 +39,17 @@
   width: 100%;
   // height: 100%;
   object-fit: cover;
-  background-color: red;
+  // background-color: red;
+ 
 }
+@media (min-width: 768px) and (max-width: 992px) {
+  .main-img1 video {
+    height: 65vh  !important; /* Maintain aspect ratio */
+    object-fit: cover; /* Cover the container */
+  }
+}
+
+
 .main-img2 {
   width: 100%;
   height: auto;
@@ -67,12 +76,12 @@
   }
 }
 p {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 400;
   color: white;
   font-family: global.$RegularRale;
   @media (max-width: 992px) {
-    font-size: 14px;
+    font-size: 9px;
   }
 }
 .sub-img-in-main-div {
