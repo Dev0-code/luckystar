@@ -66,7 +66,7 @@ function Section3() {
       <div
         className="section2-bg"
         onClick={() =>
-          window.open("https://customize.luckystargold.com/", "_blank")
+          window.open("https://digigold.luckystargold.com/", "_blank")
         }
       >
         <video

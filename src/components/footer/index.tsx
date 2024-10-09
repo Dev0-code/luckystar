@@ -27,14 +27,14 @@ function Footer() {
                   <h3 className="major-texts">contact us</h3>
                   
                   <h4>Phone</h4>
-                  <h4>+971 54 581 6161</h4>  
+                  <p>+971 54 581 6161</p>  
                  
                   <h4>Email</h4>
-                  <h4>sales@luckystargold.com</h4>
+                  <p>sales@luckystargold.com</p>
                   
                   <h4>Address:</h4>
-                  <h4>LSG Digital Gold, Dalmook 3 Building Shop No5,
-                   Dubai, UAE</h4>
+                  <p>LSG Digital Gold, Dalmook 3 Building Shop No5,
+                   Dubai, UAE</p>
                 </div>
               </div>
             </Col>
@@ -128,8 +128,8 @@ function Footer() {
         <br />
         <div className="poweredby-div">
           <div className="text-powerd">
-            <h4>Powerd By:Bairuha Tech</h4>
-            <h4>© 2024 Luckystargold. All rights reserved </h4>
+            <div>Powerd By:Bairuha Tech</div>
+            <div>© 2024 Luckystargold. All rights reserved </div>
           </div>
         </div>
       </div>

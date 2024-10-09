@@ -99,7 +99,8 @@ function Section4() {
                   />
                   <br />
                  
-                  <h3>Halo No.1 – a  set ring</h3>
+                  <h3>Halo No.2 – a  set earrings</h3>
+
 
                   <h3>
 Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
@@ -117,7 +118,7 @@ Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
                   <h3>Halo No.2 – a  set earrings</h3>
 
                   <h3>
-                  Hoop earrings in rose gold, adorned with small, sparkling diamonds.
+                  Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
 
                   </h3>
                 </div>
@@ -127,7 +128,7 @@ Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
               <div className="contect-main-div">
                 <div className="content-sub-divs"
                 onClick={() =>
-                  window.open("https://customize.luckystargold.com/", "_blank")
+                  window.open("https://store.luckystargold.com/", "_blank")
                 }>
                   <img
                     src="/card-img3.png"
@@ -139,7 +140,7 @@ Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
                   <h3>Halo No.3 – a  set Bracelets</h3>
 
                   <h3>
-                  25 princess-cut diamonds in a pavé setting on a rose gold band.
+                  Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
 
                   </h3>
                 </div>
@@ -156,7 +157,7 @@ Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
                   </h3>
 
                   <h3>
-                  A classic pearl necklace with a diamond-studded clasp in white gold.
+                  Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
 
                   </h3>
                 </div>
