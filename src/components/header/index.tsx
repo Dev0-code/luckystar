@@ -47,6 +47,16 @@ function Header() {
           id="navbarNav"
         >
           <ul className="navbar-nav flex-grow-1">
+          {/* <li className="nav-item px-3">
+              <a
+                className="nav-link head-text-color rounded-pill"
+                href=                "https://customize.luckystargold.com/"
+
+                target="_blank"
+              >
+                  Customization
+              </a>
+            </li> */}
             <li className="nav-item ms-lg-auto px-3">
               <a
                 className="nav-link  head-text-color rounded-pill "
@@ -54,13 +64,13 @@ function Header() {
                 href="https://customize.luckystargold.com/"
                 target="_blank"
               >
-                Customization
+                  Create My Own
               </a>
             </li>
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
-                href="https://digigold.luckystargold.com/contact"
+                href="https://store.luckystargold.com/Contactus"
                 target="_blank"
               >
                 Contact Us
@@ -85,15 +95,7 @@ function Header() {
                 Digital Gold
               </a>
             </li>
-            <li className="nav-item px-3">
-              <a
-                className="nav-link head-text-color rounded-pill"
-                href="https://customize.luckystargold.com/"
-                target="_blank"
-              >
-                  Create My Own
-              </a>
-            </li>
+          
           </ul>
         </div>
       </div>

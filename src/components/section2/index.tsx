@@ -97,7 +97,7 @@ function Section2() {
       >
         <Container>
           <Row>
-            <div className="heading-div h-100">
+            <div className="heading-div">
               <h3>make your own juwellery</h3>
             </div>
             <br />
@@ -136,7 +136,7 @@ function Section2() {
                   </p>
                 </div>
                 <div className="sub-img-in-main-div">
-                  <img src="/ladyphoto.png" className="w-50" alt="" />
+                  <img src="/ladyphoto.png" className="w-50 h-100 " alt="" />
                   <img
                     src="/ladyphoto2.png"
                     className="img-fluid img-dual w-50 h-100 "
