@@ -94,7 +94,7 @@ function Footer() {
             <Col xs={12} md={4}>
               <div className="social-media-div">
                 <div className="sub-social">
-                  <h3 className=" w-75 text-end major-texts" >social media</h3>
+                  <h3 className=" w-75  text-end major-texts" >social media</h3>
                   <div className="social-icon-div-main">
                     <div className="social-icons-div">
                       <SlSocialInstagram size={30} />

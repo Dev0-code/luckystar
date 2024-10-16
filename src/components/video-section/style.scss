@@ -30,11 +30,13 @@
     font-weight: 300;
     text-align: center;
     font-size: 3rem;
-    @media (max-width: 1024px) {
-      font-size: 2.5rem;
+    @media (max-width: 576px) {
+      font-size:10px;
+      // line-height: 18px;
+
     }
     @media (max-width: 992px) {
-      font-size: 2rem;
+      font-size: 2.5rem;
     }
   }
   h4 {
@@ -44,16 +46,21 @@
     font-size: 1.5rem;
     font-weight: 500;
     width: 100%;
-    line-height: 3rem;
+    line-height: 2.5rem;
     // background-color: red; 
+    // word-break: break-all;
     display: flex;
     justify-content: center;
     align-items: end;
-    @media (max-width: 1024px) {
-      font-size: 1.5rem;
-    }
+    
     @media (max-width: 992px) {
-      font-size: 1rem;
+      font-size: 1.3rem;
+      text-align: center;
+    }
+    @media (max-width: 576px) {
+      font-size:15px;
+      line-height: 1.4rem;
+      text-align: center;
     }
   }
 }
@@ -70,11 +77,11 @@
   align-items: center;
   justify-content: center;
   position: absolute;
-  bottom: 11%;
+  bottom: 13%;
   left: 0%;
-  // @media screen and (max-width:1160px) {
-  //   bottom: 10%;
-  // }
+  @media  (max-width:576px) {
+    bottom: 11%;
+  }
 }
 .home-page-btn:hover {
   background-color: #f5d568;

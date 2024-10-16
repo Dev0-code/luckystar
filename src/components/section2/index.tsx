@@ -143,16 +143,16 @@ function Section2() {
                     alt=""
                   />
                 </div>
-                {/* <p className="last-text">
+                <p className="last-text">
                   Do you have a design in mind? We’d love to hear all about it!
                   Share your ideas with us, and we’ll get back to you shortly.
-                </p> */}
+                </p> 
               </div>
             </Col>
             <div className="section2-btn">
               <button
                 className="defult-btn "
-                ref={buttonRef}
+                // ref={buttonRef}
                 onClick={() =>
                   window.open("https://customize.luckystargold.com/", "_blank")
                 }

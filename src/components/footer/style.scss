@@ -7,7 +7,6 @@
 
   display: flex;
   flex-direction: column;
-  
 }
 
 .contact-us {
@@ -17,7 +16,6 @@
   // height: 50vh;
   display: flex;
 
- 
   // background-color: red;
 }
 .sub-div-contact {
@@ -32,41 +30,39 @@
     font-size: 24px;
     font-weight: 500;
     font-family: global.$RegularRale;
-    @media (max-width:1024px) {
+    @media (max-width: 1024px) {
       font-size: 15px;
-      
     }
   }
-  p{
+  p {
     font-size: 16px;
     font-weight: 500;
     font-family: global.$RegularRale;
-
   }
- 
 }
-.major-texts{
+.major-texts {
   font-size: 1.5rem;
   // font-weight: 100;
   color: #f5d568 !important;
   font-family: global.$Regular;
-  @media (max-width:992px) {
+  @media (max-width: 992px) {
     font-size: 16px;
+  }
+  @media (max-width: 768px) {
+    display: flex;
+    justify-content: center;
     
   }
 }
-
 
 .usefull-links {
   width: 100%;
   padding: 25px;
 
-  // height: 40.5vh;
   display: flex;
-  align-items: end;
+  // align-items:center;
   // background-color: orange;
   h5 {
-
     font-weight: 500;
     font-family: global.$RegularRale;
   }
@@ -82,15 +78,16 @@
   flex-direction: column;
   align-items: center;
   color: white;
+  @media (max-width: 768px) {
+    align-items: flex-start;
+    // text-align: left;
+  }
 }
 .social-media-div {
   padding: 25px;
   width: 100%;
-  // gap: 35px;
-  // height: 40.5vh;
   display: flex;
   align-items: end;
-
   // background-color: green;
 }
 .sub-social {
@@ -141,9 +138,8 @@
 }
 .text-powerd {
   width: 86%;
-  // height: 3vh;
   font-size: 16px;
-  font-weight:400;
+  font-weight: 400;
   display: flex;
   justify-content: space-between;
   align-items: center;

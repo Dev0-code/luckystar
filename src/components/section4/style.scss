@@ -1,86 +1,117 @@
-  @use "../../config/veriable.scss" as global;
+@use "../../config/veriable.scss" as global;
 
-  .section-4 {
-    width: 100%;
-    height: 100vh;
-    position: relative;
-    background-size: cover;
-    opacity: 100%;
+.section-4 {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background-size: cover;
+  opacity: 100%;
+ @media (max-width:992px) {
+  video{
+    display: none;
   }
+  background-image: url(https://media.istockphoto.com/id/179294373/photo/treasure.jpg?s=2048x2048&w=is&k=20&c=XO6dpQCJWpQQgcmkOF1uwxE20TZY7pK-MWXsE_rNyuk=);
+  
+ }
+}
 
-  .section4-bg {
-    width: 100%;
-    height: 100vh;
-    // background-color: green;
-    position: absolute;
-    top: 0%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+.section4-bg {
+  width: 100%;
+  // height: auto;
+  // background-color: green;
+  position: absolute;
+  top: 8%;
+  bottom: 0%;
+  display: flex;
+  flex-direction: column;
+  // align-items: center;
+  // justify-content: center;
+  @media (max-width:992px) {
+    position: inherit;
+    
   }
-  .heading-textt {
-    width: 60%;
-    height: 13vh;
-    // background-color: red;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: global.$Regular;
-
-    color: #f5d568;
-    purchase-text{
-      font-size: 3rem;
-      font-weight: 500;
-      line-height: 4rem;
-      @media (max-width:1200px) {
-        font-size: 4rem;
-        
-      }
+}
+.heading-textt {
+  width: 100%;
+  // height: 10vh;  
+  // background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: global.$Regular;
+  color: #f5d568;
+  purchase-text {
+    font-size: 3rem;
+    font-weight: 500;
+    line-height: 3rem;
+    @media (max-width: 992px) {
+      font-size: 2rem;
+      line-height: 2rem;
     }
   }
-  .contect-main-div {
-    width: 100%;
-    // height: 50vh;
-    display: flex;
-    align-items: center;
-    // margin-left: 0%;
-    // background-color: orange;
-    // justify-content: space-between;
-  }
+}
+.contect-main-div {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  // background-color: orange;
 
-  .content-sub-divs {
-    width:100%;
-    // height: 70vh;
-    background-color: black;
-    text-align: center;
-    padding-top: 5px;
-    padding-bottom: 5px;
+  // @media (max-width:992px) {
+  //   height: 35vh;
+  // }
+}
 
-    h3 {
-      color: white;
-      font-weight: 400;
-      font-size: 20px;
-      font-family: global.$RegularRale;
-      padding-left: 24px;
-      padding-right: 24px;
-      @media (max-width: 1190px) {
-        font-size: 19px;
-      }
+.content-sub-divs {
+  width: 100%;
+  // height: 70vh;
+  background-color: black;
+  // background-color: red;
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  @media (max-width:992px) {
+    height: auto;
+    img{
+      height: 20vh;
+      width: 60%;
     }
   }
-  .content-sub-divs:hover {
-    transition: all 0.3s ease;
-    opacity: 0.8;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    transform: scale(1.05);
-    border: 1px solid #f5d568;
+  @media (max-width:576px) {
+    height: auto;
+    img{
+      height: 13vh;
+      width: 40%;
+    }
   }
-  .section4-btn {
-    width: 100%;
-    // height: 1vh;
-    display: flex;
-    justify-content: center;
-    align-items:center ;
-    // background-color: red;
+
+  h3 {
+    color: white;
+    font-weight: 400;
+    font-size: 1.5rem;
+    font-family: global.$RegularRale;
+    // padding-left: 24px;
+    // padding-right: 24px;
+    // @media (max-width: 992px) {
+    //   font-size: 1rem;
+    // }
+    @media (max-width:992px) {
+      font-size: 1rem;
+    }
   }
+}
+.content-sub-divs:hover {
+  transition: all 0.3s ease;
+  opacity: 0.8;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+  border: 1px solid #f5d568;
+}
+.section4-btn {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // background-color: red;
+}

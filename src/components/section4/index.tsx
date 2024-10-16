@@ -74,16 +74,14 @@ function Section4() {
         <source src="/section4bgvideo.mp4" type="video/mp4" />
       </video>
       <div className="section4-bg">
-      
-        <Container>
-      
-          <Row className="g-0">
-          <div className="heading-textt">
-              <h2 className="purchase-text"> purchase our collection  </h2>
+      <div className="heading-textt">
+              <h2 className="purchase-text"> purchase our collection </h2>
             </div>
-            <br />
-            <br />
-            <Col lg={6} md={6}>
+        <Container>
+          <Row className="g-0">
+           
+    
+            <Col lg={6}>
               {/* <br /> */}
               <div
                 className="contect-main-div"
@@ -94,86 +92,84 @@ function Section4() {
                 <div className="content-sub-divs">
                   <img
                     src="/card-img4.png"
-                    className="img-fluid  w-100 align-self-center filter-green hover"
+                    className="img-fluid  align-self-center filter-green hover"
                     alt="Image1"
                   />
-                  <br />
-                 
-                  <h3>Halo No.2 – a  set earrings</h3>
+                  {/* <br /> */}
 
+                  <h3>Halo No.2 – a set earrings</h3>
 
                   <h3>
-Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
+                    Solitaire ring with a 1-carat brilliant-cut diamond on white
+                    gold.
                   </h3>
                 </div>
 
                 <div className="content-sub-divs">
                   <img
                     src="/card-img2.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    className="img-fluid  align-self-center filter-green hover"
                     alt="Image1"
                   />
-                  <br />
-                 
-                  <h3>Halo No.2 – a  set earrings</h3>
+                  {/* <br /> */}
+
+                  <h3>Halo No.2 – a set earrings</h3>
 
                   <h3>
-                  Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
-
+                    Solitaire ring with a 1-carat brilliant-cut diamond on white
+                    gold.
                   </h3>
                 </div>
               </div>
             </Col>
-            <Col md={6} lg={6}>
+            <Col  lg={6}>
               <div className="contect-main-div">
-                <div className="content-sub-divs"
-                onClick={() =>
-                  window.open("https://store.luckystargold.com/", "_blank")
-                }>
+                <div
+                  className="content-sub-divs"
+                  onClick={() =>
+                    window.open("https://store.luckystargold.com/", "_blank")
+                  }
+                >
                   <img
                     src="/card-img3.png"
-                    className="img-fluid h-50 w-100 align-self-center filter-green hover"
+                    className="img-fluid   align-self-center filter-green hover"
                     alt="Image1"
                   />
-                
-                 
-                  <h3>Halo No.3 – a  set Bracelets</h3>
+
+                  <h3>Halo No.3 – a set Bracelets</h3>
 
                   <h3>
-                  Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
-
+                    Solitaire ring with a 1-carat brilliant-cut diamond on white
+                    gold.
                   </h3>
                 </div>
 
                 <div className="content-sub-divs">
                   <img
                     src="/card-img1.png"
-                    className="img-fluid h-25 w-100 align-self-center filter-green hover"
+                    className="img-fluid   align-self-center filter-green hover"
                     alt="Image1"
                   />
-                  <br />
-                
-                  <h3>Halo No.1 – a  set Necklace
-                  </h3>
+                  {/* <br /> */}
+
+                  <h3>Halo No.1 – a set Necklace</h3>
 
                   <h3>
-                  Solitaire ring with a 1-carat brilliant-cut diamond on white gold.
-
+                    Solitaire ring with a 1-carat brilliant-cut diamond on white
+                    gold.
                   </h3>
                 </div>
               </div>
-              <br />
-              
             </Col>
-           
           </Row>
+          <br />
           <div className="section4-btn">
-              <a href="https://store.luckystargold.com/" target="_blank">
-                <button className="defult-btn " ref={buttonRef}>
-                  Vist Our Store{" "}
-                </button>
-              </a>
-            </div>
+            <a href="https://store.luckystargold.com/" target="_blank">
+              <button className="defult-btn " ref={buttonRef}>
+                Vist Our Store{" "}
+              </button>
+            </a>
+          </div>
         </Container>
       </div>
     </section>

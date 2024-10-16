@@ -16,6 +16,7 @@
   overflow: hidden;
   position: absolute;
   top: 5%;
+ 
 }
 .heading-div {
   // width: 100%;
@@ -31,8 +32,9 @@
     color: #f5d568 !important;
     font-family: global.$Black;
     line-height: 4rem;
-    @media (max-width: 1100px) {
+    @media (max-width: 992px) {
       font-size: 2rem;
+      line-height: 1.9rem;
     }
   }
 }
@@ -41,6 +43,10 @@
   // height: 100%;
   object-fit: cover;
   // background-color: red;
+  @media (max-width:768px) {
+    display: none;
+    
+  }
  
 }
 // @media (min-width: 768px) and (max-width: 992px) {
@@ -72,26 +78,36 @@
     font-family: global.$RegularRale;
     // line-height: 4rem;
     @media (max-width: 992px) {
-      font-size: 17px;
+      font-size: 1.5rem;
     }
   }
 }
 p {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 400;
   color: white;
   font-family: global.$RegularRale;
-  @media (max-width: 1200px) {
-    font-size: 10px;
+  @media (max-width: 992px) {
+    font-size:14px;
   }
 }
 .sub-img-in-main-div {
   width: 100%;
-  height: 32vh;
+  height: 35vh;
   display: flex;
   gap: 10px;
   object-fit: cover;
   // background-color: blue;
+  @media (max-width:497px) {
+    height: 25vh !important;
+    
+  }
+}
+@media (min-width: 768px) and (max-width: 992px)  {
+  .sub-img-in-main-div {
+    height: 20vh  !important; /* Maintain aspect ratio */
+    object-fit: cover; /* Cover the container */
+  }
 }
 
 .section2-btn {
@@ -103,6 +119,10 @@ p {
   justify-content: center;
   align-items: center;
   // gap: 5px;
+  @media (max-width:576px) {
+    height: 14vh;
+    
+  }
 }
 
 .last-text {
@@ -111,6 +131,7 @@ p {
   padding-top: 15px;
   color: white;
   @media (max-width: 1250px) {
-    font-size: 12px;
+    // font-size: 12px;
+    display: none;
   }
 }
