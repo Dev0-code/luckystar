@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from "react";
 import "./style.scss";
 
@@ -7,7 +6,7 @@ function Header() {
   const [isMobile, setIsMobile] = useState<boolean>(window.innerWidth <= 992); 
   const [isCollapsedOpen, setIsCollapsedOpen] = useState<boolean>(false);
 
-
+ 
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 0);
@@ -19,7 +18,6 @@ function Header() {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
-
 
   useEffect(() => {
     const handleResize = () => {
@@ -38,7 +36,7 @@ function Header() {
       setIsCollapsedOpen(false);
       const collapse = document.getElementById("navbarNav");
       if (collapse) {
-        collapse.classList.remove("show"); 
+        collapse.classList.remove("show");
       }
     }
   };
@@ -90,7 +88,7 @@ function Header() {
                 className="nav-link head-text-color rounded-pill"
                 href="https://store.luckystargold.com/"
                 target="_blank"
-                onClick={handleNavItemClicked} 
+                onClick={handleNavItemClicked}
               >
                 Store Gold
               </a>
@@ -113,8 +111,5 @@ function Header() {
 }
 
 export default Header;
-
-
-
 
 
