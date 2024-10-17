@@ -30,8 +30,8 @@
     color: #f5d568;
     font-family: global.$Regular;
     @media  (max-width:576px) {
-      font-size: 1.4rem;
-      // line-height: 1.4rem;
+      font-size: 1.5rem;
+      line-height: 1.4rem;
     }
   }
   h4 {
@@ -42,6 +42,8 @@
     font-family: global.$RegularRale;
     @media (max-width:576px) {
       font-size: 1.5rem;
+      line-height: 1.4rem;
+
     }
   }
   p {

@@ -15,7 +15,7 @@
   height: auto;
   overflow: hidden;
   position: absolute;
-  top: 5%;
+  top: 4%;
  
 }
 .heading-div {
@@ -33,8 +33,8 @@
     font-family: global.$Black;
     line-height: 4rem;
     @media (max-width: 992px) {
-      font-size: 2rem;
-      line-height: 1.9rem;
+      font-size: 1.9rem;
+      line-height: 1.7rem;
     }
   }
 }
@@ -78,7 +78,7 @@
     font-family: global.$RegularRale;
     // line-height: 4rem;
     @media (max-width: 992px) {
-      font-size: 1.5rem;
+      font-size: 1.4rem;
     }
   }
 }
@@ -88,7 +88,7 @@ p {
   color: white;
   font-family: global.$RegularRale;
   @media (max-width: 992px) {
-    font-size:14px;
+    font-size:13px;
   }
 }
 .sub-img-in-main-div {
@@ -99,7 +99,7 @@ p {
   object-fit: cover;
   // background-color: blue;
   @media (max-width:497px) {
-    height: 25vh !important;
+    height: 20vh !important;
     
   }
 }
@@ -121,6 +121,7 @@ p {
   // gap: 5px;
   @media (max-width:576px) {
     height: 14vh;
+  // align-items:flex-start;
     
   }
 }

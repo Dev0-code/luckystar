@@ -4,6 +4,9 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 // import VideoSection from "../video-section";
 import { Col, Container, Row } from "react-bootstrap";
+import Image from "../../assets/images/Phone.svg";
+// import video from "../../assets/video/customizejewellery-bg-1.mp4";
+
 gsap.registerPlugin(ScrollTrigger);
 function Section1() {
   const imgRef = useRef(null);
@@ -71,16 +74,16 @@ function Section1() {
         className="full-width-video align-bottom"
         style={{ height: "100vh", objectFit: "cover", width: "100%" }}
       >
-        <source src="/VideoSection2.mov" type="video/mp4" />
+        <source src="/customizejewellery-bg-1.mp4" type="video/mp4" />
         {/* Your browser does not support the video tag. */}
       </video>
       <div className="section1-bg">
         <div className="chat-icon">
           <img
             className=""
-            src="/phone.png"
+            src={Image}
             alt="overlay"
-            style={{ width: "40px", height: "40px" }}
+            style={{ width: "35px", height: "35px" }}
           />
         </div>
         <Container>

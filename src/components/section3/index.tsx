@@ -113,7 +113,6 @@ function Section3() {
                     Investment In Gold
                   </button>
                 </div>
-
               </div>
             </Col>
           </Row>

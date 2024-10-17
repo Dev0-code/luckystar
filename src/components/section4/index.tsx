@@ -86,7 +86,7 @@ function Section4() {
               <div
                 className="contect-main-div"
                 onClick={() =>
-                  window.open("https://customize.luckystargold.com/", "_blank")
+                  window.open("https://store.luckystargold.com/", "_blank")
                 }
               >
                 <div className="content-sub-divs">
@@ -123,12 +123,13 @@ function Section4() {
               </div>
             </Col>
             <Col  lg={6}>
-              <div className="contect-main-div">
+              <div className="contect-main-div"
+               onClick={() =>
+                window.open("https://store.luckystargold.com/", "_blank")
+              }>
                 <div
                   className="content-sub-divs"
-                  onClick={() =>
-                    window.open("https://store.luckystargold.com/", "_blank")
-                  }
+                 
                 >
                   <img
                     src="/card-img3.png"

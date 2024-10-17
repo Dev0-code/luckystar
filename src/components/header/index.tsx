@@ -13,12 +13,10 @@ function Header() {
       }
     };
     window.addEventListener("scroll", handleScroll);
-
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
-
   useEffect(() => {
     require("bootstrap/dist/js/bootstrap.bundle.min.js");
   }, []);
@@ -85,7 +83,6 @@ function Header() {
                 Store Gold
               </a>
             </li>
-
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
@@ -95,7 +92,6 @@ function Header() {
                 Digital Gold
               </a>
             </li>
-          
           </ul>
         </div>
       </div>
