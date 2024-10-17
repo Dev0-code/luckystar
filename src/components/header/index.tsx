@@ -1,30 +1,50 @@
+
 import React, { useEffect, useState } from "react";
 import "./style.scss";
 
 function Header() {
-  const [isScroled, setScrolled] = useState<boolean>(false);
+  const [isScrolled, setScrolled] = useState<boolean>(false);
+  const [isMobile, setIsMobile] = useState<boolean>(window.innerWidth <= 992); 
+  const [isCollapsedOpen, setIsCollapsedOpen] = useState<boolean>(false);
+
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 0) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
+      setScrolled(window.scrollY > 0);
     };
+
     window.addEventListener("scroll", handleScroll);
+
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
+
+
   useEffect(() => {
-    require("bootstrap/dist/js/bootstrap.bundle.min.js");
+    const handleResize = () => {
+      setIsMobile(window.innerWidth <= 992);
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => {
+      window.removeEventListener("resize", handleResize);
+    };
   }, []);
+
+
+  const handleNavItemClicked = () => {
+    if (isMobile) {
+      setIsCollapsedOpen(false);
+      const collapse = document.getElementById("navbarNav");
+      if (collapse) {
+        collapse.classList.remove("show"); 
+      }
+    }
+  };
+
   return (
-    <nav
-      className={`navbar navbar-expand-lg  pt-lg-4 fixed-top px-lg-5  
-    `}
-    >
+    <nav className={`navbar navbar-expand-lg pt-lg-4 fixed-top px-lg-5 ${isScrolled ? "scrolled" : ""}`}>
       <div className="container-fluid px-lg-5">
         <a className="navbar-brand" href="#">
           <img src="/applogo.png" className="navbar-logo" alt="Logo" />
@@ -35,34 +55,24 @@ function Header() {
           data-bs-toggle="collapse"
           data-bs-target="#navbarNav"
           aria-controls="navbarNav"
-          aria-expanded="false"
+          aria-expanded={isCollapsedOpen ? "true" : "false"}
           aria-label="Toggle navigation"
+          onClick={() => setIsCollapsedOpen(!isCollapsedOpen)}
         >
           <span className="navbar-toggler-icon"></span>
         </button>
-        <div
-          className="collapse navbar-collapse bg-lg-dark common-txt-font"
-          id="navbarNav"
-        >
-          <ul className="navbar-nav flex-grow-1">
-          {/* <li className="nav-item px-3">
-              <a
-                className="nav-link head-text-color rounded-pill"
-                href=                "https://customize.luckystargold.com/"
 
-                target="_blank"
-              >
-                  Customization
-              </a>
-            </li> */}
+        <div className="collapse navbar-collapse bg-lg-dark common-txt-font" id="navbarNav">
+          <ul className="navbar-nav flex-grow-1">
             <li className="nav-item ms-lg-auto px-3">
               <a
-                className="nav-link  head-text-color rounded-pill "
+                className="nav-link head-text-color rounded-pill"
                 aria-current="page"
                 href="https://customize.luckystargold.com/"
                 target="_blank"
+                onClick={handleNavItemClicked} 
               >
-                  Create My Own
+                Create My Own
               </a>
             </li>
             <li className="nav-item px-3">
@@ -70,6 +80,7 @@ function Header() {
                 className="nav-link head-text-color rounded-pill"
                 href="https://store.luckystargold.com/Contactus"
                 target="_blank"
+                onClick={handleNavItemClicked} 
               >
                 Contact Us
               </a>
@@ -79,6 +90,7 @@ function Header() {
                 className="nav-link head-text-color rounded-pill"
                 href="https://store.luckystargold.com/"
                 target="_blank"
+                onClick={handleNavItemClicked} 
               >
                 Store Gold
               </a>
@@ -88,6 +100,7 @@ function Header() {
                 className="nav-link head-text-color rounded-pill"
                 href="https://digigold.luckystargold.com/"
                 target="_blank"
+                onClick={handleNavItemClicked} 
               >
                 Digital Gold
               </a>
@@ -100,3 +113,8 @@ function Header() {
 }
 
 export default Header;
+
+
+
+
+
