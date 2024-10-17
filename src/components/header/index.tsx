@@ -1,12 +1,13 @@
+
 import React, { useEffect, useState } from "react";
 import "./style.scss";
 
 function Header() {
   const [isScrolled, setScrolled] = useState<boolean>(false);
-  const [isMobile, setIsMobile] = useState<boolean>(window.innerWidth <= 992); 
+  const [isMobile, setIsMobile] = useState<boolean>(window.innerWidth <= 992); // Detect if mobile
   const [isCollapsedOpen, setIsCollapsedOpen] = useState<boolean>(false);
 
- 
+  // Scroll effect to update the state when user scrolls the page
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 0);
@@ -19,6 +20,7 @@ function Header() {
     };
   }, []);
 
+  // Detect window size to handle mobile/desktop responsiveness
   useEffect(() => {
     const handleResize = () => {
       setIsMobile(window.innerWidth <= 992);
@@ -30,13 +32,13 @@ function Header() {
     };
   }, []);
 
-
+  // Ensure the collapse state is reset after selecting an item
   const handleNavItemClicked = () => {
     if (isMobile) {
       setIsCollapsedOpen(false);
       const collapse = document.getElementById("navbarNav");
       if (collapse) {
-        collapse.classList.remove("show");
+        collapse.classList.remove("show"); // Close the Bootstrap collapse
       }
     }
   };
@@ -68,7 +70,7 @@ function Header() {
                 aria-current="page"
                 href="https://customize.luckystargold.com/"
                 target="_blank"
-                onClick={handleNavItemClicked} 
+                onClick={handleNavItemClicked} // Close the collapse on click
               >
                 Create My Own
               </a>
@@ -78,18 +80,17 @@ function Header() {
                 className="nav-link head-text-color rounded-pill"
                 href="https://store.luckystargold.com/Contactus"
                 target="_blank"
-                onClick={handleNavItemClicked} 
+                onClick={handleNavItemClicked} // Close the collapse on click
               >
                 Contact Us
               </a>
-              
             </li>
             <li className="nav-item px-3">
               <a
                 className="nav-link head-text-color rounded-pill"
                 href="https://store.luckystargold.com/"
                 target="_blank"
-                onClick={handleNavItemClicked}
+                onClick={handleNavItemClicked} // Close the collapse on click
               >
                 Store Gold
               </a>
@@ -112,5 +113,3 @@ function Header() {
 }
 
 export default Header;
-
-
