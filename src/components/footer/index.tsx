@@ -24,7 +24,7 @@ function Footer() {
             <Col xs={12} md={3}>
               <div className="contact-us">
                 <div className="sub-div-contact mt-0 ">
-                  <h3 className="major-texts">contact us</h3>
+                  <h3 className="major-texts">CONTACT US</h3>
                   
                   <h4>Phone</h4>
                   <p>+971 54 581 6161</p>  
@@ -41,7 +41,7 @@ function Footer() {
             <Col xs={12} md={5}>
               <div className="usefull-links">
                 <div className="sub-usefull">
-                  <h3 className="major-texts">use full links</h3>
+                  <h3 className="major-texts">USEFUL LINKS</h3>
                   <h5
                     onClick={() =>
                       window.open(
@@ -94,7 +94,7 @@ function Footer() {
             <Col xs={12} md={4}>
               <div className="social-media-div">
                 <div className="sub-social">
-                  <h3 className=" w-75  text-end major-texts" >social media</h3>
+                  <h3 className=" w-75  text-end major-texts" > WE ARE social </h3>
                   <div className="social-icon-div-main">
                     <div className="social-icons-div">
                       <SlSocialInstagram size={30} />
