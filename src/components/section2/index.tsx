@@ -98,7 +98,7 @@ function Section2() {
         <Container>
           <Row>
             <div className="heading-div">
-              <h3>make your own juwellery</h3>
+              <h3>make your own jewellery</h3>
             </div>
             <br />
             <Col sm={12} lg={6} md={6}>
