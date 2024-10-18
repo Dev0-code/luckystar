@@ -6,13 +6,21 @@
 // } from "react-icons/fa";
 import { Container, Row, Col } from "react-bootstrap";
 import "./style.scss";
+import { FaWhatsapp } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
+
 // import { FaInstagram } from "react-icons/fa";
 import {
   SlSocialFacebook,
-  SlSocialLinkedin,
   SlSocialInstagram,
   SlSocialTwitter,
 } from "react-icons/sl";
+import {
+  FaCcVisa,
+  FaCcMastercard,
+  FaCcPaypal,
+  FaCcApplePay,
+} from "react-icons/fa";
 import { Color } from "three";
 
 function Footer() {
@@ -21,10 +29,10 @@ function Footer() {
       <div>
         <Container>
           <Row>
-            <Col xs={12} md={3}>
+            <Col md={3}>
               <div className="contact-us">
                 <div className="sub-div-contact mt-0 ">
-                  <h3 className="major-texts">CONTACT US</h3>
+                  <div className="major-texts">CONTACT US</div>
                   
                   <h4>Phone</h4>
                   <p>+971 54 581 6161</p>  
@@ -38,10 +46,10 @@ function Footer() {
                 </div>
               </div>
             </Col>
-            <Col xs={12} md={5}>
+            <Col  md={3}>
               <div className="usefull-links">
                 <div className="sub-usefull">
-                  <h3 className="major-texts">USEFUL LINKS</h3>
+                  <div className="major-texts">USEFUL LINKS</div>
                   <h5
                     onClick={() =>
                       window.open(
@@ -91,26 +99,67 @@ function Footer() {
                 </div>
               </div>
             </Col>
-            <Col xs={12} md={4}>
+            <Col md={3}>
+
+              <div className="social-media-div">
+                {/* <div className="major-texts"></div> */}
+                <div className="major-texts" > Payment Methrd </div>
+<br />
+                <div className="Payment-cards">
+                  <FaCcVisa size={40} color="" />
+                  <FaCcMastercard size={40} color="" />
+                  <FaCcPaypal size={40} color=" " />
+                  <FaCcApplePay size={40} color=" " />
+                </div>
+                {/* #b48c15 */}
+              </div>
+            </Col>
+            <Col  md={3}>
               <div className="social-media-div">
                 <div className="sub-social">
-                  <h3 className=" w-75  text-end major-texts" > WE ARE social </h3>
+                  <div className="major-texts"> WE ARE social </div>
+                  <br />
                   <div className="social-icon-div-main">
                     <div className="social-icons-div">
-                      <SlSocialInstagram size={30} />
+                      <SlSocialInstagram size={30} 
+                        onClick={() =>
+                          window.open(
+                            "https://www.instagram.com/luckystargoldgcc/?hl=en",
+                            "_blank"
+                          )
+                        }/>
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialFacebook size={30} />
+                      <SlSocialFacebook size={30} 
+                        onClick={() =>
+                          window.open(
+                            "https://www.facebook.com/luckystargoldllc",
+                            "_blank"
+                          )
+                        }
+                      />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialLinkedin size={30} />
+                      <FaWhatsapp size={30} 
+                        onClick={() =>
+                          window.open(
+                            "https://wa.me/+971565084747",
+                            "_blank"
+                          )
+                        }
+                      />
                     </div>
                     <div className="social-icons-div">
-                      <SlSocialTwitter size={30} />
+                      <FaXTwitter  size={30} 
+                        onClick={() =>
+                          window.open(
+                            "https://twitter.com/Luckystargold",
+                            "_blank"
+                          )
+                        }/>
                     </div>
                   </div>
-                  <br />
-                  <br />
+                  <br /><br /><br />
                 
                   <div className="app-log-footer">
                     <img
@@ -120,6 +169,8 @@ function Footer() {
                     />
                   </div>
                 </div>
+                
+                
               </div>
             </Col>
           </Row>
@@ -128,7 +179,7 @@ function Footer() {
         <br />
         <div className="poweredby-div">
           <div className="text-powerd">
-            <div>Powerd By:Bairuha Tech</div>
+            <div>Powerd By:Semikolen</div>
             <div>© 2024 Luckystargold. All rights reserved </div>
           </div>
         </div>
