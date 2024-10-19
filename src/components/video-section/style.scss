@@ -47,19 +47,20 @@
     font-weight: 500;
     width: 100%;
     line-height: 2.5rem;
+    text-align: center;
     // background-color: red; 
     // word-break: break-all;
-    display: flex;
-    justify-content: center;
-    align-items: end;
+    // display: flex;
+    // justify-content: center;
+    // align-items: end;
     
     @media (max-width: 992px) {
       font-size: 1.3rem;
       text-align: center;
     }
-    @media (max-width: 576px) {
+    @media (max-width: 586px) {
       font-size:15px;
-      line-height: 1.4rem;
+      line-height: 1.2rem;
       text-align: center;
     }
   }
@@ -79,8 +80,8 @@
   position: absolute;
   bottom: 13%;
   left: 0%;
-  @media  (max-width:576px) {
-    bottom: 11%;
+  @media  (max-width:768px) {
+    bottom: 12%;
   }
 }
 .home-page-btn:hover {
