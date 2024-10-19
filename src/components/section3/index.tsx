@@ -83,25 +83,28 @@ function Section3() {
           <Row>
             <Col xs={12} md={6}>
               <div className="section3-main-div ">
-                <h3> invest in gold
-                  physically </h3>
-                <h4> Lets see the Gold Investment</h4>
-                <p>
-                Purchase digital gold backed by real, physical gold, securing ownership of assets stored in trusted, high-security vaults. Invest confidently and experience the future of gold investment today!                </p>
+                <div className="heder-text"> invest in gold
+                  physically </div><br />
+                <div className="sub-heder-text"> Lets see the Gold Investment</div>
+              
+                <div className="content-text">
+                Purchase digital gold backed by real, physical gold, securing ownership of assets stored in trusted, high-security vaults. Invest confidently and experience the future of gold investment today!</div>
 
-                <p>
+                <div className="content-text">
                   {" "}
                   We understand how important it is to balance the convenience
                   of modern technology with the security of traditional assets.
 
-                </p>
-                <p>
+                </div>
+               
+                <div className="content-text">
                   {" "}
                   Whether you're looking to trade your digital gold or
                   , we've
                   designed our platform to offer you maximum flexibility and
                   control over your investments. 
-                </p>
+                </div>
+                <br />
                 <div className="invest-btn">
                   <button
                     className="defult-btn "

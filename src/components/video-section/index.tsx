@@ -66,7 +66,7 @@ function VideoSection() {
         >
           <h3 className="text-white"> Making Charge </h3>
           <h4>
-            Craft Gold Jewelery With <br />
+            Craft Gold  Jewellery With <br />
             Zero Making Charges!
           </h4>
         </div>

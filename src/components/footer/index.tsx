@@ -1,19 +1,11 @@
-// import {
-//   FaCcApplePay,
-//   FaCcMastercard,
-//   FaCcPaypal,
-//   FaCcVisa,
-// } from "react-icons/fa";
+
 import { Container, Row, Col } from "react-bootstrap";
 import "./style.scss";
 import { FaWhatsapp } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
-
-// import { FaInstagram } from "react-icons/fa";
 import {
   SlSocialFacebook,
   SlSocialInstagram,
-  SlSocialTwitter,
 } from "react-icons/sl";
 import {
   FaCcVisa,
@@ -21,7 +13,7 @@ import {
   FaCcPaypal,
   FaCcApplePay,
 } from "react-icons/fa";
-import { Color } from "three";
+
 
 function Footer() {
   return (
@@ -106,10 +98,10 @@ function Footer() {
                 <div className="major-texts" > Payment Methrd </div>
 <br />
                 <div className="Payment-cards">
-                  <FaCcVisa size={40} color="" />
-                  <FaCcMastercard size={40} color="" />
-                  <FaCcPaypal size={40} color=" " />
-                  <FaCcApplePay size={40} color=" " />
+                  <FaCcVisa size={40}  />
+                  <FaCcMastercard size={40} />
+                  <FaCcPaypal size={40}  />
+                  <FaCcApplePay size={40}  />
                 </div>
                 {/* #b48c15 */}
               </div>
