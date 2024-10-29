@@ -2,10 +2,8 @@ import React, { useEffect, useRef } from "react";
 import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-// import VideoSection from "../video-section";
 import { Col, Container, Row } from "react-bootstrap";
 import Image from "../../assets/images/Phone.svg";
-// import video from "../../assets/video/customizejewellery-bg-1.mp4";
 
 gsap.registerPlugin(ScrollTrigger);
 function Section1() {
@@ -75,7 +73,6 @@ function Section1() {
         style={{ height: "100vh", objectFit: "cover", width: "100%" }}
       >
         <source src="/customizejewellery-bg-1.mp4" type="video/mp4" />
-        {/* Your browser does not support the video tag. */}
       </video>
       <div className="section1-bg">
         <div className="chat-icon">
@@ -87,11 +84,10 @@ function Section1() {
           />
         </div>
         <Container>
-        <div className="heading-div1 ">
-              <h3 className="heding-text">customize our collection</h3>
-            </div>
+          <div className="heading-div1 ">
+            <h3 className="heding-text">customize our collection</h3>
+          </div>
           <Row>
-           
             <Col md={6} sm={6} lg={6}>
               <div className="ornamans-mai-div">
                 <div
@@ -204,6 +200,7 @@ function Section1() {
             </Col>
           </Row>
         </Container>
+
         <div className=" custemize-btn ">
           <a href="https://customize.luckystargold.com/" target="_blank">
             <button className="defult-btn " ref={buttonRef}>

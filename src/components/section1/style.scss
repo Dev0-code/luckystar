@@ -43,7 +43,7 @@
 .ornamans {
   width: 100%;
   display: flex;
-  justify-content: space-between;
+  // justify-content: space-between;
   align-items: center;
   // background-color: orange;
 }
@@ -90,9 +90,10 @@
   display: flex;
   // align-items: center;
   justify-content: center;
-  @media (max-width:576px) {
-bottom: 15%;    
-    
+  @media only screen and (max-width: 768px) {
+    .custemize-btn {
+      margin-top: 10px; 
+    }
   }
 }
 .defult-btn {
