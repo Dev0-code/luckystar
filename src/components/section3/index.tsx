@@ -86,7 +86,7 @@ function Section3() {
                 <h3> invest in gold
                   physically </h3>
                 <h4> Lets see the Gold Investment</h4>
-                <p>
+                <p style={{fontSize:"13px"}}>
                 Purchase digital gold backed by real, physical gold, securing ownership of assets stored in trusted, high-security vaults. Invest confidently and experience the future of gold investment today!                </p>
 
                 <p>
