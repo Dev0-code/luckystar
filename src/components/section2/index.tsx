@@ -7,6 +7,7 @@ import ModelViewer from "../3d/view";
 import { BraceletModel } from "../3d/Bracelet";
 import { Canvas } from "@react-three/fiber";
 import { Container, Row, Col } from "react-bootstrap";
+import { Flex } from "antd";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
   const imgRef = useRef(null);
@@ -143,23 +144,30 @@ function Section2() {
                     alt=""
                   />
                 </div>
-                <p className="last-text">
-                  Do you have a design in mind? We’d love to hear all about it!
-                  Share your ideas with us, and we’ll get back to you shortly.
-                </p> 
+                <div style={{ display: "flex", alignItems: "center" }}>
+                  <button
+                    className="defult-btn  btn-responsive-section2  "
+                    style={{ flex: 1, padding: "10px" }}
+                    onClick={() =>
+                      window.open(
+                        "https://customize.luckystargold.com/",
+                        "_blank"
+                      )
+                    }
+                  >
+                    Send Your Design
+                  </button>
+                  <p
+                    className="last-text"
+                    style={{ flex: 1, margin: "0 0 0 10px" }}
+                  >
+                    Do you have a design in mind? We’d love to hear all about
+                    it! Share your ideas with us, and we’ll get back to you
+                    shortly.
+                  </p>
+                </div>
               </div>
             </Col>
-            <div className="section2-btn">
-              <button
-                className="defult-btn "
-                // ref={buttonRef}
-                onClick={() =>
-                  window.open("https://customize.luckystargold.com/", "_blank")
-                }
-              >
-                Send Your Design
-              </button>
-            </div>
           </Row>
         </Container>
       </div>
