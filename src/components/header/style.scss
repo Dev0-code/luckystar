@@ -1,7 +1,7 @@
 @use "../../config/veriable.scss" as global;
 
 .head-text-color {
-  color: #f5d568 !important;
+  color: white !important;
   @media screen and (max-width: 576px) {
     display: none;
   }

@@ -83,27 +83,31 @@ function Section3() {
           <Row>
             <Col xs={12} md={6}>
               <div className="section3-main-div ">
-                <div className="heder-text"> invest in gold
+                <div className="heder-text"> 
+                  {" "}
+                  invest in gold
                   physically </div><br />
                 <div className="sub-heder-text"> Lets see the Gold Investment</div>
-              
+                <br/>
                 <div className="content-text">
-                Purchase digital gold backed by real, physical gold, securing ownership of assets stored in trusted, high-security vaults. Invest confidently and experience the future of gold investment today!</div>
+                With our platform, you have the opportunity to purchase digital gold that's directly backed by real,
+                 physical gold. When you buy digital gold through our website, you're not just completing a virtual 
+                 transaction—you're securing ownership of actual, physical gold that we safely store for you in trusted,
+                  high-security vaults. </div><br/>
 
                 <div className="content-text">
                   {" "}
-                  We understand how important it is to balance the convenience
-                  of modern technology with the security of traditional assets.
-
-                </div>
+                  We understand how important it is to balance the convenience of modern technology with the security of 
+                  traditional assets. That's why our service provides you with the best of both worlds—enabling easy, hassle-free 
+                  digital transactions while giving you the peace of mind that comes with owning tangible gold. 
+                </div><br/>
                
                 <div className="content-text">
                   {" "}
-                  Whether you're looking to trade your digital gold or
-                  , we've
-                  designed our platform to offer you maximum flexibility and
-                  control over your investments. 
-                </div>
+                  Whether you're looking to trade your digital gold or eventually convert it into physical gold bars or 
+                  coins, we've designed our platform to offer you maximum flexibility
+                  and control over your investments. You can trust us to make managing your gold simple, secure, and transparent. 
+                </div><br/>
                 <br />
                 <div className="invest-btn">
                   <button
