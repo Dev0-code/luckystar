@@ -14,3 +14,12 @@
     font-family: 'Raleway-Italic-VariableFont_wght';
     src: url('./assets/font/Raleway-Italic-VariableFont_wght.ttf') format('truetype');
   }
+  @font-face {
+    font-family: "DMSans-Bold";
+    src: url("./assets/font/DMSans-Bold.ttf") format("truetype");
+  }
+  
+  @font-face {
+    font-family: "DMSans-SemiBold";
+    src: url("./assets/font/DMSans-SemiBold.ttf") format("truetype");
+  }

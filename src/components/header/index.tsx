@@ -58,7 +58,7 @@ function Header() {
                 target="_blank"
                 onClick={handleLinkClick} 
               >
-                Create My Own
+                Upload your design
               </a>
             </li>
             <li className="nav-item px-3">
@@ -78,7 +78,7 @@ function Header() {
                 target="_blank"
                 onClick={handleLinkClick} 
               >
-                Store Gold
+                 Gold Store
               </a>
             </li>
             <li className="nav-item px-3">
