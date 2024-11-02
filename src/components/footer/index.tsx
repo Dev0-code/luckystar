@@ -164,7 +164,7 @@ function Footer() {
             <span className="copyright-txt">
               COPYRIGHT © 2024 Luckystargold. All rights reserved
             </span>
-            <span className="Payment-cards copyright-txt-2">
+            <span className="Payment-cards">
               <FaCcVisa size={40} color="#fff" />
               <FaCcMastercard size={40} color="#fff" />
               <FaCcPaypal size={40} color="#fff" />
