@@ -2,10 +2,8 @@ import React, { useEffect, useRef } from "react";
 import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-// import VideoSection from "../video-section";
-import { Col, Container, Row } from "react-bootstrap";
-import Image from "../../assets/images/Phone.svg";
-// import video from "../../assets/video/customizejewellery-bg-1.mp4";
+import { Container } from "react-bootstrap";
+import { Row, Col } from "antd";
 
 gsap.registerPlugin(ScrollTrigger);
 function Section1() {
@@ -71,28 +69,22 @@ function Section1() {
         autoPlay={true}
         playsInline
         muted
-        className="full-width-video align-bottom"
-        style={{ height: "100vh", objectFit: "cover", width: "100%" }}
+        className="section-1-Video full-width-video align-bottom"
       >
         <source src="/customizejewellery-bg-1.mp4" type="video/mp4" />
-        {/* Your browser does not support the video tag. */}
       </video>
       <div className="section1-bg">
-        <div className="chat-icon">
-          <img
-            className=""
-            src={Image}
-            alt="overlay"
-            style={{ width: "35px", height: "35px" }}
-          />
+        <div className="section1-secondDiv"></div>
+        <div className="heading-div1 ">
+          <h3 className="heding-text">Customize our Collection</h3>
         </div>
         <Container>
-        <div className="heading-div1 ">
-              <h3 className="heding-text">customize our collection</h3>
-            </div>
           <Row>
-           
-            <Col md={6} sm={6} lg={6}>
+            <div className="EmtyDiv"></div>
+          </Row>
+          <Row>
+            <Col xs={0} sm={0} md={2} lg={3}></Col>
+            <Col xs={24} sm={12} md={10} lg={9}>
               <div className="ornamans-mai-div">
                 <div
                   className="ornamans"
@@ -106,7 +98,7 @@ function Section1() {
                   <img
                     src="/ring22-gold.svg"
                     color="red"
-                    className="img-fluid w-100 h-75 ornamans-1 "
+                    className="img-fluid w-100 h-100 ornamans-1 "
                     alt="Image1"
                   />
                 </div>
@@ -122,13 +114,13 @@ function Section1() {
                   <img
                     src="/ring.svg"
                     color="red"
-                    className="img-fluid w-100 h-75  ornamans-1 "
+                    className="img-fluid w-100 h-100   ornamans-1 "
                     alt="Image1"
                   />
                 </div>
               </div>
             </Col>
-            <Col md={6} sm={6} lg={6}>
+            <Col xs={24} sm={12} md={10} lg={9}>
               <div className="ornamans-mai-div">
                 <div
                   className="ornamans"
@@ -142,7 +134,7 @@ function Section1() {
                   <img
                     src="/neclace-gold.svg"
                     color="red"
-                    className="img-fluid w-100 h-75 ornamans-1 "
+                    className="img-fluid w-100 h-100  ornamans-1 "
                     alt="Image1"
                   />
                 </div>
@@ -158,59 +150,60 @@ function Section1() {
                   <img
                     src="/bangle-gold.svg"
                     color="red"
-                    className="img-fluid w-100 h-75  ornamans-1"
+                    className="img-fluid w-100 h-100   ornamans-1"
                     alt="Image1"
                   />
                 </div>
               </div>
             </Col>
+            <Col xs={0} sm={0} md={2} lg={3}></Col>
           </Row>
-          <Row>
-            <Col>
-              <div className="ornamans-imgg">
-                <div className="ornamans-img">
-                  <img
-                    src="/bangle.png"
-                    color="red"
-                    className="img-fluid w-250 h-50 "
-                    alt="Image1"
-                  />
-                </div>
-                <div className="ornamans-img">
-                  <img
-                    src="/chainn.png"
-                    color="red"
-                    className="img-fluid w-250 h-50 "
-                    alt="Image1"
-                  />
-                </div>
-                <div className="ornamans-img">
-                  <img
-                    src="/neclease.png"
-                    color="red"
-                    className="img-fluid w-250 h-50 "
-                    alt="Image1"
-                  />
-                </div>
-                <div className="ornamans-img">
-                  <img
-                    src="/thickbangle.png"
-                    color="red"
-                    className="img-fluid w-250 h-50 "
-                    alt="Image1"
-                  />
-                </div>
-              </div>
-            </Col>
-          </Row>
+          <div className="ornamans-imgg">
+            <Row gutter={{ xs: 2, sm: 4, md: 6, lg: 20, xl: 10 }}>
+              <Col md={6} sm={6} lg={6}>
+                <img
+                  src="/bangle.png"
+                  color="red"
+                  className="oranamens-img"
+                  alt="Image1"
+                />
+              </Col>
+              <Col md={6} sm={6} lg={6}>
+                <img
+                  src="/chainn.png"
+                  color="red"
+                  className="oranamens-img"
+                  alt="Image1"
+                />
+              </Col>
+              <Col md={6} sm={6} lg={6}>
+                <img
+                  src="/neclease.png"
+                  color="red"
+                  className="oranamens-img"
+                  alt="Image1"
+                />
+              </Col>
+              <Col md={6} sm={6} lg={6}>
+                <img
+                  src="/thickbangle.png"
+                  color="red"
+                  className="oranamens-img"
+                  alt="Image1"
+                />
+              </Col>
+            </Row>
+          </div>
         </Container>
-        <div className=" custemize-btn ">
-          <a href="https://customize.luckystargold.com/" target="_blank">
-            <button className="defult-btn " ref={buttonRef}>
-              Customize jewellery
-            </button>
-          </a>
-        </div>
+        <br />
+        <button
+          className="custemize-btn-section-1 "
+          onClick={() =>
+            window.open("https://customize.luckystargold.com/", "_blank")
+          }
+        >
+          Customize jewellery
+        </button>
       </div>
     </section>
   );

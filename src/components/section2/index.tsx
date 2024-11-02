@@ -1,12 +1,8 @@
-import React, { useEffect, useRef } from "react";
-import img1 from "../../assets/images/box.png";
-import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import ModelViewer from "../3d/view";
-import { BraceletModel } from "../3d/Bracelet";
-import { Canvas } from "@react-three/fiber";
-import { Container, Row, Col } from "react-bootstrap";
+import { useEffect, useRef } from "react";
+import { Col, Container, Row } from "react-bootstrap";
+import "./style.scss";
 gsap.registerPlugin(ScrollTrigger);
 function Section2() {
   const imgRef = useRef(null);
@@ -84,24 +80,18 @@ function Section2() {
         autoPlay={true}
         playsInline
         muted
-        className="full-width-video align-bottom"
-        style={{ height: "100vh", objectFit: "cover", width: "100%" }}
+        className="section-2-video align-bottom"
       >
         <source src="/section2bgvideo.mp4" type="video/mp4" />
       </video>
-      <div
-        className="sectin2-div"
-        onClick={() =>
-          window.open("https://customize.luckystargold.com/", "_blank")
-        }
-      >
+      <div className="sectin2-div">
+        <div className="heading-div">
+          <h3>Make your Own Jewellery</h3>
+        </div>
+        <br />
         <Container>
           <Row>
-            <div className="heading-div">
-              <h3>make your own jewellery</h3>
-            </div>
-            <br />
-            <Col sm={12} lg={6} md={6}>
+            <Col xs={0} sm={12} lg={6} md={6}>
               <div className="main-img1">
                 <video
                   loop
@@ -109,57 +99,83 @@ function Section2() {
                   playsInline
                   muted
                   className="full-width-video align-bottom"
-                  style={{ height: "70vh", objectFit: "cover", width: "100%" }}
+                  style={{ height: "100%", objectFit: "cover", width: "100%" }}
                 >
                   <source src="/ladynecklaisvideo.mp4" type="video/mp4" />
                 </video>
               </div>
             </Col>
-            <Col sm={12} md={6} lg={6}>
-              <div className="main-img2">
-                <div className="text-div">
-                  <h4>Lets see how you can make your own</h4>
-                  <p>
-                    If you've ever seen a piece of Jewellery in an old photo or
-                    online that you wished you could own, now you can make it a
-                    reality. Simply send us the image, and we'll craft the
-                    Jewellery exactly to your liking.{" "}
-                  </p>
-                  <p>
-                    Whether it's a vintage design, a modern piece, or something
-                    entirely unique, we'll bring your vision to life, ensuring
-                    it fits your style and needs perfectly.
-                  </p>
-                  <p>
-                    With our custom service, you can wear the Jewellery you've
-                    always dreamed of, tailored just for you.
-                  </p>
-                </div>
-                <div className="sub-img-in-main-div">
-                  <img src="/ladyphoto.png" className="w-50 h-100 " alt="" />
-                  <img
-                    src="/ladyphoto2.png"
-                    className="img-fluid img-dual w-50 h-100 "
-                    alt=""
-                  />
-                </div>
-                <p className="last-text">
-                  Do you have a design in mind? We’d love to hear all about it!
-                  Share your ideas with us, and we’ll get back to you shortly.
-                </p> 
+            <Col xs={12} sm={12} md={6} lg={6}>
+              <div className="text-div">
+                <h4>Lets see how you can make your own</h4>
+                <p>
+                  If you've ever seen a piece of Jewellery in an old photo or
+                  online that you wished you could own, now you can make it a
+                  reality. Simply send us the image, and we'll craft the
+                  Jewellery exactly to your liking.{" "}
+                </p>
+                <p>
+                  Whether it's a vintage design, a modern piece, or something
+                  entirely unique, we'll bring your vision to life, ensuring it
+                  fits your style and needs perfectly.
+                </p>
+                <p>
+                  With our custom service, you can wear the Jewellery you've
+                  always dreamed of, tailored just for you.
+                </p>
               </div>
-            </Col>
-            <div className="section2-btn">
-              <button
-                className="defult-btn "
-                // ref={buttonRef}
-                onClick={() =>
-                  window.open("https://customize.luckystargold.com/", "_blank")
-                }
+              <div className="deskPicture-section-2">
+                <Row className="g-2">
+                  <Col xs={6} sm={6} lg={6}>
+                    <img
+                      src="/ladyphoto.png"
+                      alt=""
+                      style={{
+                        height: "100%",
+                        width: "100%",
+                        objectFit: "fill",
+                      }}
+                    />
+                  </Col>
+                  <Col xs={6} sm={6} lg={6}>
+                    <img
+                      src="/ladyphoto2.png"
+                      alt=""
+                      style={{
+                        height: "100%",
+                        width: "100%",
+                        objectFit: "fill",
+                      }}
+                    />
+                  </Col>
+                </Row>
+              </div>
+              <Row
+                style={{ alignItems: "center", marginTop: "10px" }}
+                className="text-div"
               >
-                Send Your Design
-              </button>
-            </div>
+                <Col xs={12} sm={5} md={6} lg={6} xl={5}>
+                  <button
+                    className="defult-btn-section-2 "
+                    style={{ flex: 0.75, padding: "10px" }}
+                    onClick={() =>
+                      window.open(
+                        "https://customize.luckystargold.com/",
+                        "_blank"
+                      )
+                    }
+                  >
+                    Send Your Design
+                  </button>
+                </Col>
+                <Col xs={12} sm={7} md={6} lg={6} xl={7}>
+                  <div className="last-text">
+                    Have a design in mind? Share it with us,
+                    <br /> and we'll get back to you shortly!.
+                  </div>
+                </Col>
+              </Row>
+            </Col>
           </Row>
         </Container>
       </div>

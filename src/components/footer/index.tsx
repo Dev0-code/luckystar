@@ -1,182 +1,179 @@
-
-import { Container, Row, Col } from "react-bootstrap";
-import "./style.scss";
-import { FaWhatsapp } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
+import { Col, Container, Row } from "react-bootstrap";
+import { BiLogoInstagram } from "react-icons/bi";
 import {
-  SlSocialFacebook,
-  SlSocialInstagram,
-} from "react-icons/sl";
-import {
-  FaCcVisa,
+  FaCcApplePay,
   FaCcMastercard,
   FaCcPaypal,
-  FaCcApplePay,
+  FaCcVisa,
 } from "react-icons/fa";
-
+import { FaXTwitter } from "react-icons/fa6";
+import { LiaWhatsapp } from "react-icons/lia";
+import { TiSocialFacebook } from "react-icons/ti";
+import "./style.scss";
 
 function Footer() {
+  const handleLinkClick = (link: string) => {
+    window.open(link, "_blank");
+  };
   return (
-    <footer className="main-div">
-      <div>
-        <Container>
+    <div className="footer">
+      <br />
+      <Container>
+        <main className="footer-container">
           <Row>
-            <Col md={3}>
-              <div className="contact-us">
-                <div className="sub-div-contact mt-0 ">
-                  <div className="major-texts">CONTACT US</div>
-                  
-                  <h4>Phone</h4>
-                  <p>+971 54 581 6161</p>  
-                 
-                  <h4>Email</h4>
-                  <p>sales@luckystargold.com</p>
-                  
-                  <h4>Address:</h4>
-                  <p>LSG Digital Gold, Dalmook 3 Building Shop No5,
-                   Dubai, UAE</p>
-                </div>
-              </div>
-            </Col>
-            <Col  md={3}>
-              <div className="usefull-links">
-                <div className="sub-usefull">
-                  <div className="major-texts">USEFUL LINKS</div>
-                  <h5
-                    onClick={() =>
-                      window.open(
-                        "https://store.luckystargold.com/about",
-                        "_blank"
-                      )
-                    }
-                  >
-                    About
-                  </h5>
-                  <h5 onClick={() =>
-                      window.open(
-                        "https://store.luckystargold.com/Contactus",
-                        "_blank"
-                      )
-                    }
-                  >Contact Us</h5>
-                  <h5
-                    onClick={() =>
-                      window.open("https://store.luckystargold.com/", "_blank")
-                    }
-                  >
-                    Store
-                  </h5>
-
-                  <h5
-                    onClick={() =>
-                      window.open(
-                        "https://customize.luckystargold.com/",
-                        "_blank"
-                      )
-                    }
-                  >
-                    Customization
-                  </h5>
-
-                  <h5
-                    onClick={() =>
-                      window.open(
-                        "https://digigold.luckystargold.com/",
-                        "_blank"
-                      )
-                    }
-                  >
-                    Digital Gold
-                  </h5>
-                </div>
-              </div>
-            </Col>
-            <Col md={3}>
-
-              <div className="social-media-div">
-                {/* <div className="major-texts"></div> */}
-                <div className="major-texts" > Payment Methrd </div>
-<br />
-                <div className="Payment-cards">
-                  <FaCcVisa size={40}  />
-                  <FaCcMastercard size={40} />
-                  <FaCcPaypal size={40}  />
-                  <FaCcApplePay size={40}  />
-                </div>
-                {/* #b48c15 */}
-              </div>
-            </Col>
-            <Col  md={3}>
-              <div className="social-media-div">
-                <div className="sub-social">
-                  <div className="major-texts"> WE ARE social </div>
-                  <br />
-                  <div className="social-icon-div-main">
-                    <div className="social-icons-div">
-                      <SlSocialInstagram size={30} 
-                        onClick={() =>
-                          window.open(
-                            "https://www.instagram.com/luckystargoldgcc/?hl=en",
-                            "_blank"
-                          )
-                        }/>
-                    </div>
-                    <div className="social-icons-div">
-                      <SlSocialFacebook size={30} 
-                        onClick={() =>
-                          window.open(
-                            "https://www.facebook.com/luckystargoldllc",
-                            "_blank"
-                          )
-                        }
-                      />
-                    </div>
-                    <div className="social-icons-div">
-                      <FaWhatsapp size={30} 
-                        onClick={() =>
-                          window.open(
-                            "https://wa.me/+971565084747",
-                            "_blank"
-                          )
-                        }
-                      />
-                    </div>
-                    <div className="social-icons-div">
-                      <FaXTwitter  size={30} 
-                        onClick={() =>
-                          window.open(
-                            "https://twitter.com/Luckystargold",
-                            "_blank"
-                          )
-                        }/>
-                    </div>
+            <Col xs={12} md={3}>
+              <div className="logoContainer">
+                <img
+                  className="listFooter-logo"
+                  src="/applogo.png"
+                  alt="App Logo"
+                />
+                <br />
+                <div className="social-cards">
+                  <div className="social-cards-Box">
+                    <TiSocialFacebook
+                      onClick={() =>
+                        window.open(
+                          "https://www.facebook.com/luckystargoldllc",
+                          "_blank"
+                        )
+                      }
+                      size={15}
+                    />
                   </div>
-                  <br /><br /><br />
-                
-                  <div className="app-log-footer">
-                    <img
-                      src="/applogo.png"
-                      className="img-fluid w-75 align-self-center filter-green hover"
-                      alt="Image1"
+                  <div className="social-cards-Box">
+                    <BiLogoInstagram
+                      onClick={() =>
+                        handleLinkClick(
+                          "https://www.instagram.com/luckystargoldgcc/?hl=en"
+                        )
+                      }
+                      size={15}
+                    />
+                  </div>
+                  <div className="social-cards-Box">
+                    <FaXTwitter
+                      onClick={() =>
+                        handleLinkClick("https://twitter.com/Luckystargold")
+                      }
+                      size={15}
+                    />
+                  </div>
+                  <div className="social-cards-Box">
+                    <LiaWhatsapp
+                      onClick={() =>
+                        handleLinkClick("https://wa.me/+971565084747")
+                      }
+                      size={15}
                     />
                   </div>
                 </div>
-                
-                
+              </div>
+            </Col>
+
+            <Col md={3}>
+              <div className="list-container">
+                <div className="list-heading">Assistance</div>
+                <ul>
+                  <li>
+                    <div className="custom-div">Store</div>
+                  </li>
+
+                  <li>
+                    <div className="custom-div">Customization</div>
+                  </li>
+                  <li>
+                    <div className="custom-div">Digital Gold</div>
+                  </li>
+                  <li>
+                    <div className="custom-div">Auction</div>
+                  </li>
+                  <li>
+                    <div className="custom-div">Upload your design</div>
+                  </li>
+                </ul>
+              </div>
+            </Col>
+            <Col md={3}>
+              <div className="list-container ">
+                <div className="list-heading">Company</div>
+                <ul>
+                  <li>
+                    <div className="custom-div">About</div>
+                  </li>
+                  <li>
+                    <div className="custom-div">Contact Us</div>
+                  </li>
+                  <li>
+                    <div className="custom-div">Terms & Conditions</div>
+                  </li>
+
+                  <li>
+                    <div className="custom-div">Help & Support</div>
+                  </li>
+                  <li>
+                    <div className="custom-div">Privacy Policy</div>
+                  </li>
+                </ul>
+              </div>
+            </Col>
+            <Col md={3}>
+              <div className="list-container">
+                <div className="list-heading">Location</div>
+                <ul>
+                  <li>
+                    <div></div>
+                  </li>
+                  <li>
+                    <div className="custom-div">
+                      <strong className="custom-div-Head">Address:</strong>
+                      &nbsp;&nbsp;LSG Digital Gold,
+                      <br /> Dalmook 3 Building Shop No5,
+                      <br /> Dubai, UAE
+                    </div>
+                  </li>
+                  <li
+                    onClick={() =>
+                      (window.location.href = `tel:+971 54 581 6161`)
+                    }
+                  >
+                    <div className="custom-div" style={{ cursor: "pointer" }}>
+                      <strong className="custom-div-Head">Phone:</strong> &nbsp;
+                      +971 54 581 6161
+                    </div>
+                  </li>
+                  <li
+                    onClick={() =>
+                      (window.location.href = `mailto:sales@luckystargold.com`)
+                    }
+                  >
+                    <div className="custom-div" style={{ cursor: "pointer" }}>
+                      <strong className="custom-div-Head">Email:</strong>{" "}
+                      &nbsp;sales@luckystargold.com
+                    </div>
+                  </li>
+                </ul>
               </div>
             </Col>
           </Row>
-       
-        </Container>
-        <br />
-        <div className="poweredby-div">
-          <div className="text-powerd">
-            <div>Powerd By:Semikolen</div>
-            <div>© 2024 Luckystargold. All rights reserved </div>
+        </main>
+      </Container>
+      <div className="final-footer">
+        <Container>
+          <div className="final-footer-inner">
+            <span className="copyright-txt">
+              COPYRIGHT © 2024 Luckystargold. All rights reserved
+            </span>
+            <span className="Payment-cards copyright-txt-2">
+              <FaCcVisa size={40} color="#fff" />
+              <FaCcMastercard size={40} color="#fff" />
+              <FaCcPaypal size={40} color="#fff" />
+              <FaCcApplePay size={40} color="#fff" />
+            </span>
           </div>
-        </div>
+        </Container>
       </div>
-    </footer>
+    </div>
   );
 }
 

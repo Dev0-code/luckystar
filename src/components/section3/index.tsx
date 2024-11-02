@@ -63,67 +63,73 @@ function Section3() {
   }, []);
   return (
     <section className="section-3">
-      <div
-        className="section2-bg"
-        onClick={() =>
-          window.open("https://digigold.luckystargold.com/", "_blank")
-        }
-      >
+      <div>
         <video
           loop
           muted
           autoPlay={true}
           playsInline
-          className="full-width-video align-bottom"
-          style={{ height: "100vh", objectFit: "cover", width: "100%" }}
+          className="section-3-Video"
         >
-          <source src="/sec3bgvideo.mp4" type="video/mp4" />
+          <source src="/sec3bgvideo2.mp4" type="video/mp4" />
         </video>
-        <Container>
-          <Row>
-            <Col xs={12} md={6}>
-              <div className="section3-main-div ">
-                <div className="heder-text"> 
+        <div className="sectin3-div">
+          <Container>
+            <Row>
+              <Col lg={6}></Col>
+              <Col lg={6}>
+                <div className="Content-Txt1">
                   {" "}
-                  invest in gold
-                  physically </div><br />
-                <div className="sub-heder-text"> Lets see the Gold Investment</div>
-                <br/>
-                <div className="content-text">
-                With our platform, you have the opportunity to purchase digital gold that's directly backed by real,
-                 physical gold. When you buy digital gold through our website, you're not just completing a virtual 
-                 transaction—you're securing ownership of actual, physical gold that we safely store for you in trusted,
-                  high-security vaults. </div><br/>
+                  Invest in Gold
+                  <br /> Physically{" "}
+                </div>
+                <div className="Content-Txt2">
+                  {" "}
+                  Lets see the Gold Investment
+                </div>
+                <p style={{ fontSize: "13px" }}>
+                  With our platform, you have the opportunity to purchase
+                  digital gold that's directly backed by real, physical gold.
+                  When you buy digital gold through our website, you're not just
+                  completing a virtual transaction—you're securing ownership of
+                  actual, physical gold that we safely store for you in trusted,
+                  high-security vaults{" "}
+                </p>
 
-                <div className="content-text">
+                <p>
                   {" "}
-                  We understand how important it is to balance the convenience of modern technology with the security of 
-                  traditional assets. That's why our service provides you with the best of both worlds—enabling easy, hassle-free 
-                  digital transactions while giving you the peace of mind that comes with owning tangible gold. 
-                </div><br/>
-               
-                <div className="content-text">
+                  We understand how important it is to balance the convenience
+                  of modern technology with the security of traditional assets.
+                  That's why our service provides you with the best of both
+                  worlds—enabling easy, hassle-free digital transactions while
+                  giving you the peace of mind that comes with owning tangible
+                  gold.
+                </p>
+                <p>
                   {" "}
-                  Whether you're looking to trade your digital gold or eventually convert it into physical gold bars or 
-                  coins, we've designed our platform to offer you maximum flexibility
-                  and control over your investments. You can trust us to make managing your gold simple, secure, and transparent. 
-                </div><br/>
-                <br />
+                  Whether you're looking to trade your digital gold or
+                  eventually convert it into physical gold bars or coins, we've
+                  designed our platform to offer you maximum flexibility and
+                  control over your investments. You can trust us to make
+                  managing your gold simple, secure, and transparent.
+                </p>
                 <div className="invest-btn">
                   <button
                     className="defult-btn "
-                    // ref={buttonRef}
                     onClick={() =>
-                      window.open("https://digigold.luckystargold.com/", "_blank")
+                      window.open(
+                        "https://digigold.luckystargold.com/",
+                        "_blank"
+                      )
                     }
                   >
                     Investment In Gold
                   </button>
                 </div>
-              </div>
-            </Col>
-          </Row>
-        </Container>
+              </Col>
+            </Row>
+          </Container>
+        </div>
       </div>
     </section>
   );

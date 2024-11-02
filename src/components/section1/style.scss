@@ -1,51 +1,97 @@
 @use "../../config/veriable.scss" as global;
 
 .section-1 {
-  height: 100vh;
+  height: 150vh;
   position: relative;
-  // overflow: hidden;
   z-index: 999;
-  font-size: 3rem;
   background-size: cover;
+  @media screen and (max-width: 576px) {
+    height: 100vh;
+  }
+}
+.section-1-Video {
+  height: 100%;
+  width: 100%;
+  object-fit: fill;
+  @media (max-width: 768px) {
+    object-fit: cover;
+  }
+}
+.section1-secondDiv {
+  position: absolute;
+  width: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 1) 5%,
+    rgba(0, 0, 0, 0.5) 50%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  height: 20%;
+  top: 0%;
 }
 .section1-bg {
   width: 100%;
-  height: 100vh;
+  height: 150vh;
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: baseline;
   position: absolute;
   top: 0%;
+  @media screen and (max-width: 576px) {
+    height: 100vh;
+    width: 100%;
+  }
 }
-
 .heading-div1 {
   width: 100%;
-  // height: vh;
-  // background-color: red;
   display: flex;
   align-items: center;
   justify-content: center;
-}
-.heding-text {
-  font-size: 2.5rem;
-  color: #f5d568 !important;
-  font-family: global.$Black;
-  @media (max-width:1024px) {
-    font-size: 2rem;
+  margin-top: 50px;
+  z-index: 999;
+  @media (max-width: 576px) {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 }
+.heding-text {
+  font-size: 3rem;
+  color: #f5d568 !important;
+  font-family: global.$Bold2;
+  line-height: 4rem;
+  @media screen and (min-width: 576px) and (max-width: 768px) {
+    font-size: 2.5rem;
+    line-height: 0rem;
+  }
+  @media (max-width: 576px) {
+    font-size: 1.25rem !important;
+    line-height: 0rem;
+  }
+}
+
+.EmtyDiv {
+  height: 75px;
+  @media (max-width: 768px) {
+    height: 50px;
+  }
+}
+
 .ornamans-mai-div {
   width: 100%;
   height: 25vh;
   display: flex;
+  @media (max-width: 576-x) {
+  }
 }
 
 .ornamans {
   width: 100%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  // background-color: orange;
 }
 .ornamans:hover {
   color: #f5d568;
@@ -58,63 +104,45 @@
 }
 .ornamans-imgg {
   width: 100%;
-  height: 45vh;
+  margin-top: 75px;
   display: flex;
-  align-items: center;
   justify-content: space-evenly;
-  gap: 5px;
-  // background-color: orange;
-  @media (max-width:576px) {
+  @media (max-width: 576px) {
     display: none;
-    
-    
   }
 }
 .oranamens-img {
-  width: 25%;
-  // position: absolute;
-  // top: 50%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  // background-color: yellow;
+  width: 100% !important;
+  object-fit: fill;
 }
 
-.custemize-btn {
-  width: 100%;
-  // height: 5vh;
-  position: absolute;
-  // background-color: red;
-  bottom: 3%;
-  right: 0%;
-  display: flex;
-  // align-items: center;
-  justify-content: center;
-  @media (max-width:576px) {
-bottom: 15%;    
-    
-  }
-}
-.defult-btn {
-  width:11.4rem;
+.custemize-btn-section-1 {
+  width: 12.4rem;
   height: 51px;
   font-size: 16px;
   border-radius: 8px;
   border: 1px solid #f5d568;
-  background-color: #f5d56833;
-  font-family: global.$RegularRale;
+  background-color: #f5d46857;
+  font-family: global.$Regular2;
   color: white;
   cursor: pointer;
+
+  @media screen and (max-width: 576px) {
+    width: 10.4rem;
+    height: 41px;
+  }
 }
-.defult-btn:hover {
+.custemize-btn-section-1::before {
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(245, 212, 104, 0.5);
+  filter: blur(500px);
+  border-radius: 8px;
+  z-index: -1;
+}
+.custemize-btn-section-1:hover {
   background-color: #f5d568;
   color: black;
-}
-
-.chat-icon {
-  width: 96%;
-  height: auto;
-  display: flex;
-  justify-content: end;
-  // background-color: red;
 }

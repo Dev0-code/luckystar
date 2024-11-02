@@ -1,77 +1,92 @@
 @use "../../config/veriable.scss" as global;
 
 .section-3 {
-  height: 100vh;
+  width: 100%;
+  height: 120vh;
   background-size: cover;
   position: relative;
-  .img1 {
-    margin-top: 7rem;
-  }
-  
-}
-.section3-main-div {
-  width: 35%;
-  // height: 72vh;
-  position: absolute;
-  right: 10%;
-  top: 10%;
-  // background-color: black;
-  font-weight: 400;
-  @media (max-width:1300px) {
-    right: 10%;
-    width: 80%;
-   
-  }
-
-  .heder-text{
-    font-size: 2.4rem;
-    line-height: 2.5rem;
-    color: #f5d568;
-    display: flex;
-    justify-content: end;
-    font-family: global.$Regular;
-    @media  (max-width:576px) {
-      font-size: 1.5rem;
-      line-height: 1.4rem;
-    }
-  }
- .sub-heder-text {
-    line-height: 2.4rem;
-    color: #f5d568;
-    font-size: 1.50rem;
-    font-weight: 500;
-    font-family: global.$RegularRale;
-    @media (max-width:576px) {
-      font-size: 1.5rem;
-      line-height: 1.4rem;
-
-    }
-  }
-  .content-text {
-    color: white;
-    font-size: 14px;
-    line-height: 1.50rem;
-    font-family: global.$RegularRale;
-    @media (max-width: 768px) {
-      font-size: 12px;
-      line-height: 1.50rem;
-    }
-    @media (max-width: 576px) {
-      font-size: 12px;
-      line-height: 1.50rem;
-    }
-    @media (max-width: 478px) {
-      font-size: 12px;
-      line-height: 1.50rem;
-    }
+  z-index: 999;
+  overflow: hidden;
+  @media (max-width: 576px) {
+    height: 130vh;
   }
 }
-.invest-btn{
+.section-3-Video {
+  height: 100% !important;
+  width: 100% !important;
+  object-fit: cover;
+  @media screen and (min-width: 576px) and (max-width: 992px) {
+    height: 130vh !important;
+    object-fit: fill !important;
+  }
+  @media (max-width: 576px) {
+    object-fit: fill !important;
+    height: 130vh !important;
+    backdrop-filter: blur(5px);
+  }
+}
+
+.sectin3-div {
   width: 100%;
-  // background-color: red;
-  @media (max-width:1300px) {
-    display: flex;
-    justify-content: center;
-    
+  height: 100%;
+  overflow: hidden;
+  position: absolute;
+  top: 10%;
+  @media (max-width: 576px) {
+    padding-left: 16px;
+    top: 3%;
+  }
+}
+.invest-btn {
+  width: 100%;
+}
+.defult-btn {
+  width: 12.4rem;
+  height: 51px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #f5d568;
+  background-color: #f5d46857;
+  font-family: global.$Regular2;
+  color: white;
+  cursor: pointer;
+}
+.default-btn::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(245, 212, 104, 0.5);
+  filter: blur(500px);
+  border-radius: 8px;
+  z-index: -1;
+}
+.defult-btn:hover {
+  background-color: #f5d568;
+  color: black;
+}
+.Content-Txt1 {
+  font-size: 3rem;
+  color: #f5d568 !important;
+  font-family: global.$Bold2;
+  line-height: 4rem;
+  @media screen and (min-width: 576px) and (max-width: 768px) {
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+  }
+  @media (max-width: 576px) {
+    font-size: 1.25rem !important;
+    line-height: 1.7rem;
+  }
+}
+.Content-Txt2 {
+  font-family: global.$SemiBold;
+  font-size: 1.5rem;
+  color: #f5d568 !important;
+  line-height: 4rem;
+  @media (max-width: 576px) {
+    font-size: 1rem;
+    line-height: 1.7rem;
   }
 }

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import "./style.scss";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -7,9 +7,11 @@ import { Col, Container, Row } from "react-bootstrap";
 gsap.registerPlugin(ScrollTrigger);
 
 function Section4() {
+  const ref = useRef<any>();
   const imgRef = useRef(null);
   const textRef = useRef(null);
   const buttonRef = useRef(null);
+
   useEffect(() => {
     gsap.fromTo(
       imgRef.current,
@@ -61,6 +63,29 @@ function Section4() {
       }
     );
   }, []);
+
+  let storeData = [
+    {
+      img: "/neck-lace.png",
+      header: "Halo No.1 – a full set ring.",
+      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+    },
+    {
+      img: "/mothiram.png",
+      header: "Halo No.1 – a full set ring.",
+      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+    },
+    {
+      img: "/kammal.png",
+      header: "Halo No.1 – a full set ring.",
+      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+    },
+    {
+      img: "/vala.png",
+      header: "Halo No.1 – a full set ring.",
+      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+    },
+  ];
   return (
     <section className="section-4 ">
       <video
@@ -68,110 +93,52 @@ function Section4() {
         muted
         autoPlay={true}
         playsInline
-        className="full-width-video align-bottom"
-        style={{ height: "100vh", objectFit: "cover", width: "100%" }}
+        className="section-4-video full-width-video align-bottom"
       >
-        <source src="/section4bgvideo.mp4" type="video/mp4" />
+        <source src="/section4bgvideo-vmake.mp4" type="video/mp4" />
       </video>
       <div className="section4-bg">
-      <div className="heading-textt">
-              <h2 className="purchase-text"> purchase our collection </h2>
-            </div>
+        <div className="heading-textt">
+          <h3> Purchase our Collection </h3>
+        </div>
+        <br />
         <Container>
-          <Row className="g-0">
-           
-    
-            <Col lg={6}>
-              {/* <br /> */}
-              <div
-                className="contect-main-div"
-                onClick={() =>
-                  window.open("https://store.luckystargold.com/", "_blank")
-                }
-              >
+          <Row className="content-sub-divs-Desk g-0 ">
+            {storeData.map((item: any) => (
+              <Col xs={12} sm={3} lg={3}>
                 <div className="content-sub-divs">
-                  <img
-                    src="/card-img4.png"
-                    className="img-fluid  align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                  {/* <br /> */}
-
-                  <h3>Halo No.2 – a set earrings</h3>
-
-                  <h3>
-                    Solitaire ring with a 1-carat brilliant-cut diamond on white
-                    gold.
-                  </h3>
+                  <img src={item?.img} alt="Image1" />
+                  <div className="content-txt1">{item.header}</div>
+                  <div className="content-txt2">{item.desc}</div>
                 </div>
-
-                <div className="content-sub-divs">
-                  <img
-                    src="/card-img2.png"
-                    className="img-fluid  align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                  {/* <br /> */}
-
-                  <h3>Halo No.2 – a set earrings</h3>
-
-                  <h3>
-                    Solitaire ring with a 1-carat brilliant-cut diamond on white
-                    gold.
-                  </h3>
-                </div>
-              </div>
-            </Col>
-            <Col  lg={6}>
-              <div className="contect-main-div"
-               onClick={() =>
-                window.open("https://store.luckystargold.com/", "_blank")
-              }>
-                <div
-                  className="content-sub-divs"
-                 
-                >
-                  <img
-                    src="/card-img3.png"
-                    className="img-fluid   align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-
-                  <h3>Halo No.3 – a set Bracelets</h3>
-
-                  <h3>
-                    Solitaire ring with a 1-carat brilliant-cut diamond on white
-                    gold.
-                  </h3>
-                </div>
-
-                <div className="content-sub-divs">
-                  <img
-                    src="/card-img1.png"
-                    className="img-fluid   align-self-center filter-green hover"
-                    alt="Image1"
-                  />
-                  {/* <br /> */}
-
-                  <h3>Halo No.1 – a set Necklace</h3>
-
-                  <h3>
-                    Solitaire ring with a 1-carat brilliant-cut diamond on white
-                    gold.
-                  </h3>
-                </div>
-              </div>
-            </Col>
+              </Col>
+            ))}
           </Row>
-          <br />
-          <div className="section4-btn">
-            <a href="https://store.luckystargold.com/" target="_blank">
-              <button className="defult-btn " ref={buttonRef}>
-                Vist Our Store{" "}
-              </button>
-            </a>
-          </div>
+          <Row className="content-sub-divs-Mob ">
+            <div className="Horizontal_PscrollBox" ref={ref}>
+              {storeData?.map((item: any) => {
+                return (
+                  <Col xs={11} sm={6}>
+                    <div
+                      className="Horizontal_item"
+                      style={{ backgroundImage: `url(${item?.img})` }}
+                    >
+                      <div className="content-txt1">{item.header}</div>
+                      <div className="content-txt2">{item.desc}</div>
+                    </div>
+                  </Col>
+                );
+              })}
+            </div>
+          </Row>
         </Container>
+        <div className="section4-btn">
+          <a href="https://store.luckystargold.com/" target="_blank">
+            <button className="defult-btn " ref={buttonRef}>
+              Vist Our Store{" "}
+            </button>
+          </a>
+        </div>
       </div>
     </section>
   );
