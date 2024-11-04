@@ -51,6 +51,24 @@
   color: white;
   cursor: pointer;
 }
+.sectin3-div-Image {
+  display: flex;
+
+  @media screen and (max-width: 992px) {
+    display: none;
+  }
+}
+.sectin3-Image {
+  width: 100%;
+  object-fit: fill;
+  height: 300px;
+  margin-bottom: 30px;
+}
+.sectin3-Image2 {
+  width: 100%;
+  object-fit: fill;
+  height: 200px;
+}
 .default-btn::before {
   position: absolute;
   top: 0;

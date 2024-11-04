@@ -76,7 +76,21 @@ function Section3() {
         <div className="sectin3-div">
           <Container>
             <Row>
-              <Col lg={6}></Col>
+              <Col sm={0} xs={0} lg={6}>
+                <div className="sectin3-div-Image">
+                  <Row>
+                    <Col lg={12}>
+                      <img className="sectin3-Image" src="/invest1.jpg" />
+                    </Col>
+                    <Col lg={6}>
+                      <img className="sectin3-Image2" src="/invest2.jpg" />
+                    </Col>
+                    <Col lg={6}>
+                      <img className="sectin3-Image2" src="/invest3.jpg" />
+                    </Col>
+                  </Row>
+                </div>
+              </Col>
               <Col lg={6}>
                 <div className="Content-Txt1">
                   {" "}
