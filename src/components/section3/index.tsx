@@ -101,7 +101,7 @@ function Section3() {
                   {" "}
                   Lets see the Gold Investment
                 </div>
-                <p style={{ fontSize: "13px" }}>
+                <p style={{ fontSize: "14px" }}>
                   With our platform, you have the opportunity to purchase
                   digital gold that's directly backed by real, physical gold.
                   When you buy digital gold through our website, you're not just

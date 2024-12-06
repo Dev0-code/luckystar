@@ -67,23 +67,23 @@ function Section4() {
   let storeData = [
     {
       img: "/neck-lace.png",
-      header: "Halo No.1 – a full set ring.",
-      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+      header: "Eternal Grace – Necklace Collection",
+      desc: "Elegant necklaces with radiant diamonds and gemstones set in gold and platinum.",
     },
     {
       img: "/mothiram.png",
-      header: "Halo No.1 – a full set ring.",
-      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+      header: "Luxe Circles – Ring Collection",
+      desc: "Exquisite rings featuring flawless gemstones and timeless designs.",
     },
     {
       img: "/kammal.png",
-      header: "Halo No.1 – a full set ring.",
-      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+      header: "Golden Embrace – Bangle Collection",
+      desc: "Beautiful bangles blending elegance with masterful craftsmanship.",
     },
     {
       img: "/vala.png",
-      header: "Halo No.1 – a full set ring.",
-      desc: "40 beautiful, colourless, triple excellent cut diamonds set in a slim band of solid gold.",
+      header: "Radiant Glow – Earring Collection",
+      desc: "Dazzling earrings, from subtle studs to statement pieces.",
     },
   ];
   return (

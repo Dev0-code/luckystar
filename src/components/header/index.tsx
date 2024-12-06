@@ -91,24 +91,24 @@ function Header() {
             <li className="nav-item">
               <a
                 className="nav-link head-text-color px-1 px-lg-3 small text-nowrap"
-                href=""
+                href="https://customize.luckystargold.com/"
                 target="_blank"
                 onClick={handleLinkClick}
               >
                 Customize
               </a>
             </li>
-            <li className="nav-item">
+            {/* <li className="nav-item">
               <a
                 className="nav-link head-text-color px-1 px-lg-3 small text-nowrap"
                 aria-current="page"
-                href="https://customize.luckystargold.com/"
+                href="#"
                 target="_blank"
-                onClick={handleLinkClick}
+                // onClick={handleLinkClick}
               >
                 Upload your design
               </a>
-            </li>
+            </li> */}
             <li className="nav-item">
               <a
                 className="nav-link head-text-color px-1 px-lg-3 small text-nowrap"

@@ -151,7 +151,7 @@ function Section2() {
                 </Row>
               </div>
               <Row
-                style={{ alignItems: "center", marginTop: "10px" }}
+                style={{ alignItems: "center", marginTop: "20px" }}
                 className="text-div"
               >
                 <Col xs={12} sm={5} md={6} lg={6} xl={5}>

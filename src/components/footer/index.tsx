@@ -72,53 +72,107 @@ function Footer() {
             </Col>
 
             <Col md={3}>
-              <div className="list-container">
+              <div
+                className="list-container"
+                style={{
+                  zIndex: "1",
+                }}
+              >
                 <div className="list-heading">Assistance</div>
                 <ul>
                   <li>
-                    <div className="custom-div">Store</div>
+                    <a
+                      className="custom-div"
+                      href="https://store.luckystargold.com/"
+                      target="_blank"
+                    >
+                      Store
+                    </a>
                   </li>
 
                   <li>
-                    <div className="custom-div">Customization</div>
+                    <a
+                      className="custom-div"
+                      href="https://customize.luckystargold.com/"
+                      target="_blank"
+                    >
+                      Customization
+                    </a>
                   </li>
                   <li>
-                    <div className="custom-div">Digital Gold</div>
+                    <a
+                      className="custom-div"
+                      href="https://digigold.luckystargold.com/"
+                      target="_blank"
+                    >
+                      Digital Gold
+                    </a>
                   </li>
                   <li>
-                    <div className="custom-div">Auction</div>
+                    <a
+                      className="custom-div"
+                      href="https://auction.luckystargold.com/"
+                      target="_blank"
+                    >
+                      Auction
+                    </a>
                   </li>
-                  <li>
+                  {/* <li>
                     <div className="custom-div">Upload your design</div>
-                  </li>
-                </ul>
-              </div>
-            </Col>
-            <Col md={3}>
-              <div className="list-container ">
-                <div className="list-heading">Company</div>
-                <ul>
-                  <li>
-                    <div className="custom-div">About</div>
-                  </li>
-                  <li>
-                    <div className="custom-div">Contact Us</div>
-                  </li>
-                  <li>
-                    <div className="custom-div">Terms & Conditions</div>
-                  </li>
-
-                  <li>
-                    <div className="custom-div">Help & Support</div>
-                  </li>
-                  <li>
-                    <div className="custom-div">Privacy Policy</div>
-                  </li>
+                  </li> */}
                 </ul>
               </div>
             </Col>
             <Col md={3}>
               <div className="list-container">
+                <div className="list-heading">Company</div>
+                <ul>
+                  <li>
+                    <a
+                      className="custom-div"
+                      href="https://store.luckystargold.com/about"
+                      target="_blank"
+                    >
+                      About
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      className="custom-div"
+                      href="https://store.luckystargold.com/Contactus"
+                      target="_blank"
+                    >
+                      Contact Us
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      className="custom-div"
+                      href="https://store.luckystargold.com/terms-and-conditions"
+                      target="_blank"
+                    >
+                      Terms & Conditions
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      className="custom-div"
+                      href="https://store.luckystargold.com/privacy-policy"
+                      target="_blank"
+                    >
+                      Privacy Policy
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </Col>
+            <Col md={3}>
+              <div
+                className="list-container"
+                style={{
+                  zIndex: "1",
+                }}
+              >
                 <div className="list-heading">Location</div>
                 <ul>
                   <li>

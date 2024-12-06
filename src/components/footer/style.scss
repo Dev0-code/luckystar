@@ -14,6 +14,7 @@
 }
 .custom-div {
   color: #fff;
+  z-index: 9;
   font-size: 16px;
   font-weight: 0 !important;
   font-family: global.$Regular2;
@@ -23,6 +24,7 @@
 }
 
 .list-container {
+  z-index: 1;
   @media screen and (max-width: 576px) {
     margin-bottom: 20px;
   }
