@@ -61,10 +61,12 @@ function Footer() {
                   </div>
                   <div className="social-cards-Box">
                     <LiaWhatsapp
-                      onClick={() =>
-                        handleLinkClick("https://wa.me/+971565084747")
-                      }
-                      size={15}
+                        onClick={() =>
+                          handleLinkClick(
+                            "https://wa.me/+971565084747"
+                          )
+                        }
+                      size={20}
                     />
                   </div>
                 </div>

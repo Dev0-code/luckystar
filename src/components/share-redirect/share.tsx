@@ -1,11 +1,11 @@
-import React from 'react';
+import React, { useEffect } from "react";
 
 const ShareRedirect = () => {
-  React.useEffect(() => {
-    window.location.href = "https://store.luckystargold.com/share";
+  useEffect(() => {
+    window.location.replace("https://store.luckystargold.com/share");
   }, []);
 
-  return null;
+  return null; 
 };
 
 export default ShareRedirect;
